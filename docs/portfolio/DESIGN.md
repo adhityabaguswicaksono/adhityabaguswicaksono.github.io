@@ -149,6 +149,8 @@ Gunakan logo navy 100 px dan jarak 12 px ke heading. Paragraf pertama memakai 24
 
 Gunakan bento responsif sesuai frame. Desktop memuat kartu dengan lebar bervariasi, tablet menyesuaikan ruang, dan mobile menyusun kartu vertikal. Kartu memiliki area cover berwarna, judul, pill kategori, dan aksi View project. Modal menampilkan proyek yang dipilih.
 
+Pola desktop mengikuti urutan tiga, dua, tiga, dan dua kartu untuk 10 proyek. Tablet memakai dua kolom dan mobile satu kolom, dengan jarak antarkartu 24 px. Heading memakai logo ink dan judul Projects.
+
 ### Work Experience and Skills
 
 Work Experience menampilkan riwayat terbaru terlebih dahulu dalam kartu. Skills & Tools memakai kelompok kartu dengan pill yang membungkus sesuai ruang. Nama kelompok mengikuti CONTENT_SPEC.md dan frame Penpot.

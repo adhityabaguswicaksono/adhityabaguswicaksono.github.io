@@ -62,6 +62,8 @@ Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModa
 - Navigation berada di `src/lib/sections/Navigation.svelte`, memakai header sticky, tautan hash, `aria-current="location"`, indikator aktif, dan fokus keyboard. Gunakan `scroll-padding-top` sesuai tinggi navbar agar tujuan tidak tertutup.
 - Introduction dan About berada di `src/lib/sections/` dengan ID `home` dan `about`. Tujuan lain memakai `projects`, `experience`, `skills`, dan `contact` saat section terkait tersedia.
 - Selama section lanjutan belum dibuat, `vite.config.ts` mengizinkan sementara ID tujuan yang direncanakan melalui `handleMissingId`. Hapus pengecualian setelah semua section tersedia agar prerender kembali menolak anchor yang hilang.
+- Projects berada di `src/lib/sections/Projects.svelte` dengan ID `projects`. Grid memakai pola tiga dan dua kartu bergantian pada desktop, dua kolom pada tablet, serta satu kolom pada mobile.
+- Kartu membuka `ProjectModal` dengan data proyek terpilih. Dialog menampilkan Overview, Features, Layout, dan Tools. Fokus kembali ke tombol pemicu ketika ditutup.
 - Modal menerima proyek yang dipilih. Gunakan elemen dialog native atau pola dialog aksesibel yang setara. Kelola fokus, Escape, penguncian scroll bila diperlukan, serta pengembalian fokus ke pemicu.
 - Gunakan heading berurutan, landmark, fokus terlihat, teks alternatif, serta dukungan reduced motion.
 - Tautan email memakai mailto. Tautan LinkedIn mengarah ke URL HTTPS yang terverifikasi. Back to top menuju awal halaman.
