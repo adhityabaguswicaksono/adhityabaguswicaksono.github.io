@@ -50,7 +50,7 @@ Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModa
 - Simpan token warna, gradient, font Outfit, spacing, radius, dan border di CSS variables sesuai DESIGN.md dan frame Penpot final.
 - Gunakan CSS Grid untuk bento dan Flexbox untuk kelompok konten serta pills yang wrap.
 - Gunakan SVG dari sumber yang disetujui untuk ikon dan logo. Simpan atribusi atau lisensi yang diperlukan.
-- Button mendukung primary, secondary, dan ghost, dengan ukuran serta ikon opsional. Ghost pada aksi kartu tidak memakai padding visual tambahan. Pastikan area interaksi tetap memadai.
+- Button mendukung primary, secondary, inverse, dan ghost dengan ukuran S/M/L. `iconLeft` dan `iconRight` merupakan ikon opsional independen berukuran 16 px. Lebar mengikuti konten, dengan padding horizontal 12 px dan gap 8 px. Ghost pada aksi kartu tidak memakai padding visual tambahan. Pastikan area interaksi tetap memadai.
 - Grid putih pada Introduction dan Contact memakai opacity 10%. Hindari perubahan token tanpa pemeriksaan terhadap Penpot.
 - Introduction memakai `min-height: calc(100svh - var(--navigation-height))` dengan fallback `100vh`. Tinggi konten tetap dapat bertambah pada layar pendek atau saat zoom.
 - Logo memiliki varian blue, white, dan ink. Varian ink untuk About Me diekspor dari Penpot ke `static/logos/abw-ink.svg`.

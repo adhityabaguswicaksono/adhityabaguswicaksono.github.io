@@ -7,10 +7,13 @@
     children,
     variant = 'primary',
     size = 'md',
-    icon,
-    iconPosition = 'end',
+    iconLeft,
+    iconRight,
     href,
     target,
+    replaceState = false,
+    ariaLabel,
+    ariaHaspopup,
     disabled = false,
     type = 'button',
     onclick
@@ -18,10 +21,13 @@
     children: Snippet;
     variant?: 'primary' | 'secondary' | 'inverse' | 'ghost';
     size?: 'sm' | 'md' | 'lg';
-    icon?: IconName;
-    iconPosition?: 'start' | 'end';
+    iconLeft?: IconName;
+    iconRight?: IconName;
     href?: string;
     target?: '_self' | '_blank';
+    replaceState?: boolean;
+    ariaLabel?: string;
+    ariaHaspopup?: 'dialog' | 'menu' | 'listbox' | 'tree' | 'grid';
     disabled?: boolean;
     type?: 'button' | 'submit' | 'reset';
     onclick?: (event: MouseEvent) => void;
@@ -29,21 +35,21 @@
 </script>
 
 {#snippet content()}
-  {#if icon && iconPosition === 'start'}
-    <Icon name={icon} size={size === 'lg' ? 24 : 16} />
+  {#if iconLeft}
+    <Icon name={iconLeft} size={16} />
   {/if}
   {@render children()}
-  {#if icon && iconPosition === 'end'}
-    <Icon name={icon} size={size === 'lg' ? 24 : 16} />
+  {#if iconRight}
+    <Icon name={iconRight} size={16} />
   {/if}
 {/snippet}
 
 {#if href && !disabled}
-  <a class="control {variant} {size}" {href} {target} rel={target === '_blank' ? 'noopener noreferrer' : undefined} {onclick}>
+  <a class="control {variant} {size}" {href} {target} data-sveltekit-replacestate={replaceState ? '' : undefined} aria-label={ariaLabel} aria-haspopup={ariaHaspopup} rel={target === '_blank' ? 'noopener noreferrer' : undefined} {onclick}>
     {@render content()}
   </a>
 {:else}
-  <button class="control {variant} {size}" {type} {disabled} {onclick}>
+  <button class="control {variant} {size}" {type} {disabled} aria-label={ariaLabel} aria-haspopup={ariaHaspopup} {onclick}>
     {@render content()}
   </button>
 {/if}
@@ -51,6 +57,8 @@
 <style>
   .control {
     display: inline-flex;
+    width: fit-content;
+    max-width: 100%;
     align-items: center;
     justify-content: center;
     gap: var(--space-2);
@@ -70,9 +78,9 @@
     .control:active:not(:disabled) { transform: scale(0.97); }
   }
 
-  .sm { padding: 8px 16px; font-size: 0.875rem; }
-  .md { min-height: 48px; padding: 10px 20px; font-size: 1rem; }
-  .lg { min-height: 56px; padding: 12px 24px; font-size: 1.25rem; }
+  .sm { padding: 8px var(--space-3); font-size: 0.875rem; }
+  .md { min-height: 48px; padding: 10px var(--space-3); font-size: 1rem; }
+  .lg { min-height: 56px; padding: 12px var(--space-3); font-size: 1.25rem; }
   .primary { background: var(--color-primary); color: var(--color-on-primary); }
   .primary:hover:not(:disabled) { background: var(--color-action-hover); }
   .primary:active:not(:disabled) { background: var(--color-action-active); }
@@ -80,7 +88,24 @@
   .secondary:hover:not(:disabled) { background: var(--color-surface-ice); }
   .inverse { border-color: currentColor; color: var(--color-on-primary); background: transparent; --focus-color: white; }
   .inverse:hover:not(:disabled) { background: rgb(255 255 255 / 15%); }
-  .ghost { color: var(--color-primary); background: transparent; }
-  .ghost:hover:not(:disabled) { background: var(--color-surface-ice); }
+  .ghost {
+    position: relative;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    color: var(--color-primary);
+    background: transparent;
+  }
+  .ghost::after {
+    position: absolute;
+    inset: -14px 0;
+    content: '';
+  }
+  .ghost:hover:not(:disabled) {
+    color: var(--color-action-hover);
+    background: transparent;
+  }
+  .ghost:active:not(:disabled) { color: var(--color-action-active); }
   .control:disabled { opacity: 0.55; cursor: not-allowed; }
 </style>

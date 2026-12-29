@@ -13,8 +13,8 @@
     <h2 id="contact-title">Contact</h2>
     <p>{profile.contactMessage}</p>
     <div class="actions">
-      <Button variant="inverse" href="mailto:{profile.email}" icon="envelope">Email</Button>
-      <Button variant="inverse" href={profile.linkedin} target="_blank" icon="linkedin-in">LinkedIn</Button>
+      <Button variant="inverse" href="mailto:{profile.email}" iconLeft="envelope">Email</Button>
+      <Button variant="inverse" href={profile.linkedin} target="_blank" iconLeft="linkedin-in">LinkedIn</Button>
     </div>
   </div>
 </section>
@@ -33,7 +33,6 @@
   h2 { font-size: 2.5rem; font-weight: 700; line-height: var(--line-height-tight); }
   p { max-width: 600px; font-size: 1.125rem; line-height: 1.2; }
   .actions { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); }
-  .actions :global(.control) { width: 172px; }
 
   @media (min-width: 768px) {
     .contact { padding-block: var(--space-12); }

@@ -41,6 +41,7 @@ Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan
 | V12 | Periksa Introduction dan About pada desktop, tablet, dan mobile. | Setiap section bersama navbar memenuhi minimal satu layar. Hover navbar hanya mengubah warna teks dengan transisi halus. |
 | V13 | Buka dan tutup menu mobile serta modal melalui tombol, Escape, dan backdrop modal. | Animasi masuk dan keluar halus. Dengan reduced motion, perubahan langsung tampil dan fokus kembali ke pemicu modal. |
 | V14 | Pindah dari Home ke About dan section lain, lalu resize viewport. | Garis aktif bergerak halus dan tetap berada di bawah tautan aktif. Reduced motion menonaktifkan animasi. |
+| V15 | Periksa Button tanpa ikon, dengan ikon kiri, kanan, dan keduanya melalui `?components`. Periksa juga Projects dan Contact. | Ikon berukuran 16 px, jarak 8 px, lebar mengikuti konten, dan padding horizontal tombol berbingkai 12 px. View project memakai panah kanan. |
 
 ## 4. Aksesibilitas
 

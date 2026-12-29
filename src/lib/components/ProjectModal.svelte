@@ -235,7 +235,6 @@
     padding-top: var(--space-3);
     border-top: 1px solid var(--color-border);
   }
-  footer :global(.control) { min-width: 148px; }
 
   @media (max-width: 600px) {
     .modal-content { padding: var(--space-4); }

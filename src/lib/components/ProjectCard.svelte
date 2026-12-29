@@ -2,7 +2,7 @@
   import type { Project } from '#lib/types/portfolio';
   import { projectCovers } from '#lib/project-covers';
   import CoverAccent from './CoverAccent.svelte';
-  import Icon from './Icon.svelte';
+  import Button from './Button.svelte';
   import Pill from './Pill.svelte';
 
   let { project, index, onOpen }: {
@@ -33,10 +33,13 @@
         <Pill label={category} />
       {/each}
     </div>
-    <button type="button" class="view" aria-haspopup="dialog" aria-label="View project: {project.title}"
-      onclick={(event) => onOpen(project, event.currentTarget)}>
-      View project <Icon name="arrow-right" size={16} />
-    </button>
+    <div class="view">
+      <Button variant="ghost" iconRight="arrow-right" ariaHaspopup="dialog"
+        ariaLabel="View project: {project.title}"
+        onclick={(event) => onOpen(project, event.currentTarget as HTMLButtonElement)}>
+        View project
+      </Button>
+    </div>
   </div>
 </article>
 
@@ -102,21 +105,8 @@
   .categories { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 
   .view {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-2);
-    min-height: 44px;
     margin-top: auto;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    color: var(--color-primary);
-    font-weight: 600;
-    cursor: pointer;
   }
-
-  .view:hover { color: var(--color-action-hover); text-decoration: underline; }
-  .view:active { color: var(--color-action-active); }
 
   @container project-card (max-width: 320px) {
     .brand { font-size: 1.75rem; }

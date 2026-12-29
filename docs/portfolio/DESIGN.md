@@ -72,7 +72,7 @@ components:
     typography: "{typography.label}"
     rounded: "{rounded.control}"
     height: 48px
-    padding: 20px
+    padding: 12px
   button-primary-hover:
     backgroundColor: "{colors.action-hover}"
     textColor: "{colors.on-primary}"
@@ -85,7 +85,7 @@ components:
     typography: "{typography.label}"
     rounded: "{rounded.control}"
     height: 48px
-    padding: 20px
+    padding: 12px
   project-entry:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.ink}"
@@ -167,7 +167,7 @@ Pada desktop, periode dan jenis kerja berada di kolom kiri selebar 180 px, denga
 
 Contact rata tengah dengan logo, heading, ringkasan, Email, dan LinkedIn pada latar gelap. Footer putih memuat logo, tahun, dan Back to Top dengan garis gradien merek.
 
-Contact memakai tombol inverse 172 × 48 px dengan ikon. Tombol sejajar pada desktop dan tablet, lalu tersusun vertikal pada mobile. Jarak antarelemen utama 24 px. Footer menempatkan logo di kiri, tahun di tengah, dan Back to Top di kanan pada desktop dan tablet. Pada mobile ketiganya rata tengah secara vertikal.
+Contact memakai tombol inverse setinggi 48 px dengan ikon kiri 16 px dan lebar mengikuti konten. Tombol sejajar pada desktop dan tablet, lalu tersusun vertikal pada mobile. Jarak antarelemen utama 24 px. Footer menempatkan logo di kiri, tahun di tengah, dan Back to Top di kanan pada desktop dan tablet. Pada mobile ketiganya rata tengah secara vertikal.
 
 Contact memiliki tinggi minimum satu viewport setelah dikurangi tinggi navbar sticky. Logo, heading, ringkasan, dan tombol berada di tengah bidang. Grid putih 10% memakai ukuran 48 px. Ringkasan mencakup peluang Front End Web Developer, UI/UX Designer, dan kolaborasi UX Research.
 
@@ -188,6 +188,8 @@ Gunakan bahasa Inggris yang ringkas dan konkret. Jelaskan masalah, kontribusi, d
 ### Buttons and links
 
 Primary memakai blue dan teks putih. Secondary pada bidang terang memakai outline navy. Pada navy gunakan varian inverse dengan outline putih. Tinggi tombol 48 px, teks dan ikon terpusat. Hover dan active harus terlihat, dengan focus-visible berupa outline 2 px dan offset 2 px. Tautan teks memiliki indikator yang jelas.
+
+Button mengikuti lebar konten dengan padding horizontal 12 px. Ikon kiri dan kanan dapat diaktifkan secara independen, masing-masing 16 px dengan jarak 8 px dari teks. Aksi proyek memakai ghost dengan Arrow Right di kanan.
 
 ### Navigation
 

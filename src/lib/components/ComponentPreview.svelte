@@ -27,8 +27,9 @@
     <Icon name="envelope" />
   </div>
   <div class="samples">
-    <Button size="lg" icon="arrow-right">Primary</Button>
-    <Button variant="secondary">Secondary</Button>
+    <Button size="lg" iconRight="arrow-right">Primary</Button>
+    <Button variant="secondary" iconLeft="envelope">Secondary</Button>
+    <Button variant="ghost" iconLeft="arrow-left" iconRight="arrow-right">Ghost</Button>
     <div class="dark-logo"><Button variant="inverse">Inverse</Button></div>
     <Button size="sm" disabled>Disabled</Button>
     <Pill label="UI Design" />

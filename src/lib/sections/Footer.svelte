@@ -1,6 +1,6 @@
 <script lang="ts">
   import { reveal } from '#lib/motion/reveal';
-  import Icon from '#lib/components/Icon.svelte';
+  import Button from '#lib/components/Button.svelte';
   import Logo from '#lib/components/Logo.svelte';
 
   const year = new Date().getFullYear();
@@ -11,7 +11,7 @@
   <div class="footer-content" data-reveal-at-edge {@attach reveal}>
     <a class="logo-link" href="#home" data-sveltekit-replacestate aria-label="ABW home"><Logo width={96} alt="" /></a>
     <p>© {year}</p>
-    <a class="back-to-top" href="#home" data-sveltekit-replacestate>Back to Top <Icon name="arrow-up" size={16} /></a>
+    <div class="back-to-top"><Button variant="ghost" href="#home" replaceState iconRight="arrow-up">Back to Top</Button></div>
   </div>
 </footer>
 
@@ -28,19 +28,9 @@
   }
   .logo-link { display: inline-flex; min-height: 44px; align-items: center; }
   p { font-size: 0.875rem; line-height: 1.2; }
-  .back-to-top {
-    display: inline-flex;
-    min-height: 44px;
-    align-items: center;
-    gap: var(--space-2);
-    color: var(--color-ink);
-    font-weight: 600;
-    text-decoration: none;
-  }
+  .back-to-top :global(.ghost) { color: var(--color-ink); }
+  .back-to-top :global(.ghost:hover) { color: var(--color-primary); }
   .back-to-top :global(svg) { color: var(--color-primary); }
-  .back-to-top:hover { color: var(--color-primary); text-decoration: underline; }
-  .back-to-top:active { color: var(--color-action-active); }
-
   @media (min-width: 768px) {
     .footer-content {
       display: grid;
