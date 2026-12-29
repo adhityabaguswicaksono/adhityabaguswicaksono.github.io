@@ -61,11 +61,13 @@ Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModa
 - Menu mobile memiliki tombol berlabel aksesibel, `aria-expanded`, dan `aria-controls`. Tutup saat tujuan dipilih atau Escape ditekan. Jangan tambahkan footer pada panel.
 - Navigation berada di `src/lib/sections/Navigation.svelte`, memakai header sticky, tautan hash, `aria-current="location"`, indikator aktif, dan fokus keyboard. Gunakan `scroll-padding-top` sesuai tinggi navbar agar tujuan tidak tertutup.
 - Introduction dan About berada di `src/lib/sections/` dengan ID `home` dan `about`. Tujuan lain memakai `projects`, `experience`, `skills`, dan `contact` saat section terkait tersedia.
-- Selama section lanjutan belum dibuat, `vite.config.ts` mengizinkan sementara ID tujuan yang direncanakan melalui `handleMissingId`. Hapus pengecualian setelah semua section tersedia agar prerender kembali menolak anchor yang hilang.
+- Semua tujuan navigasi kini tersedia. Prerender memakai pemeriksaan anchor bawaan SvelteKit tanpa pengecualian ID.
 - Projects berada di `src/lib/sections/Projects.svelte` dengan ID `projects`. Grid memakai pola tiga dan dua kartu bergantian pada desktop, dua kolom pada tablet, serta satu kolom pada mobile.
 - Kartu membuka `ProjectModal` dengan data proyek terpilih. Dialog menampilkan Overview, Features, Layout, dan Tools. Fokus kembali ke tombol pemicu ketika ditutup.
 - Work Experience berada di `src/lib/sections/WorkExperience.svelte` dengan ID `experience`. Data berasal dari `experience.json`, diurutkan berdasarkan `startDate` terbaru, dan tanggal akhir null ditampilkan sebagai Present. Format tanggal bulan dan tahun konsisten saat prerender.
 - Skills & Tools berada di `src/lib/sections/SkillsTools.svelte` dengan ID `skills`. Kelompok dan item berasal dari `skills.json`. Pill memakai Flexbox dengan wrap, sementara kartu memakai CSS Grid responsif.
+- Contact berada di `src/lib/sections/Contact.svelte` dengan ID `contact`. Email memakai mailto dan LinkedIn membuka tab baru dengan rel noopener noreferrer. Footer memakai tautan `#home` untuk Back to Top dan tahun saat build.
+- Contact memakai `min-height: calc(100svh - var(--navigation-height))` dengan fallback `100vh`. Tinggi dapat bertambah saat konten atau zoom memerlukannya.
 - Modal menerima proyek yang dipilih. Gunakan elemen dialog native atau pola dialog aksesibel yang setara. Kelola fokus, Escape, penguncian scroll bila diperlukan, serta pengembalian fokus ke pemicu.
 - Gunakan heading berurutan, landmark, fokus terlihat, teks alternatif, serta dukungan reduced motion.
 - Tautan email memakai mailto. Tautan LinkedIn mengarah ke URL HTTPS yang terverifikasi. Back to top menuju awal halaman.

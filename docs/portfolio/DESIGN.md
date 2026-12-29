@@ -163,6 +163,10 @@ Pada desktop, periode dan jenis kerja berada di kolom kiri selebar 180 px, denga
 
 Contact rata tengah dengan logo, heading, ringkasan, Email, dan LinkedIn pada latar gelap. Footer putih memuat logo, tahun, dan Back to Top dengan garis gradien merek.
 
+Contact memakai tombol inverse 172 × 48 px dengan ikon. Tombol sejajar pada desktop dan tablet, lalu tersusun vertikal pada mobile. Jarak antarelemen utama 24 px. Footer menempatkan logo di kiri, tahun di tengah, dan Back to Top di kanan pada desktop dan tablet. Pada mobile ketiganya rata tengah secara vertikal.
+
+Contact memiliki tinggi minimum satu viewport setelah dikurangi tinggi navbar sticky. Logo, heading, ringkasan, dan tombol berada di tengah bidang. Grid putih 10% memakai ukuran 48 px. Ringkasan mencakup peluang Front End Web Developer, UI/UX Designer, dan kolaborasi UX Research.
+
 ## Elevation & Depth
 
 Gunakan permukaan dan batas sesuai frame Penpot. Kartu Projects dan Skills memakai sudut membulat. Radius kartu utama 16 px, dengan radius elemen internal sesuai komponen. Pill kategori dan skill menggunakan bentuk kapsul. Gunakan bayangan hanya bila terlihat pada komponen acuan.

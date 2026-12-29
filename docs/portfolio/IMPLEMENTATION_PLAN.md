@@ -24,11 +24,11 @@ Migrasikan portofolio lama ke SvelteKit secara bertahap. PRD.md menjadi acuan ru
 - Tahap 5 memiliki komponen reusable dan pratinjau development sesuai [UI_COMPONENTS.md](UI_COMPONENTS.md).
 - Tahap 6 sudah diimplementasikan untuk Navigation, Introduction, dan About Me. Navigation mencakup menu mobile, state hover dan pressed, indikator aktif, serta dukungan keyboard.
 - Introduction dan navbar memiliki tinggi minimum gabungan satu viewport. About Me memakai data profil dan logo ink dari Penpot.
-- Tautan Contact sudah memiliki hash. Tujuannya mulai menggulir setelah section terkait dibuat.
+- Contact dan Footer sudah diimplementasikan pada tahap 8. Seluruh tujuan navigasi tersedia, termasuk `#contact` dan Back to Top.
 - Projects pada tahap 7 sudah diimplementasikan dengan 10 kartu dari JSON, grid responsif, dan modal detail.
 - Work Experience sudah diimplementasikan dengan riwayat terbaru terlebih dahulu, periode, jenis kerja, jabatan, perusahaan, dan kontribusi.
 - Skills & Tools sudah diimplementasikan dari skills.json dengan kartu kelompok dan pill responsif. Tahap 7 selesai pada tingkat implementasi.
-- Build statis berhasil pada implementasi About Me. Review browser, keyboard, dan verifikasi visual akhir tetap tercakup dalam tahap 9.
+- Build statis berhasil hingga Skills & Tools. Review browser, keyboard, dan verifikasi visual akhir tetap tercakup dalam tahap 9.
 
 ## 3. Strategi migrasi
 

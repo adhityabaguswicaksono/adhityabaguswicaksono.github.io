@@ -20,6 +20,7 @@ Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan
 | V08 | Arahkan pointer ke tautan navbar, tekan, dan pindah section. | Hover, pressed, dan indikator aktif terlihat. Judul tujuan tidak tertutup navbar sticky. |
 | V09 | Periksa Work Experience pada desktop, tablet, dan mobile. | Periode berada di kiri kartu pada desktop dan di atas kartu pada layar kecil. Kontribusi membungkus tanpa terpotong. |
 | V10 | Periksa Skills & Tools pada desktop, tablet, dan mobile. | Grid memakai tiga, dua, atau satu kolom. Pill membungkus tanpa overflow dan kartu terakhir membentang pada tablet. |
+| V11 | Periksa Contact dan Footer pada semua ukuran. | Contact dan navbar memenuhi minimal satu viewport. Tombol Contact tersusun vertikal pada mobile. Footer menampilkan logo, tahun, dan Back to Top dengan garis gradien. |
 
 ## 3. Skenario interaksi
 
@@ -33,6 +34,7 @@ Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan
 | F06 | Periksa proyek tanpa gambar layout atau URL. | Tampilan tetap rapi dan tidak ada tautan kosong atau rusak. |
 | F07 | Pilih Experience dari navbar. | Section Work Experience terbuka, indikator aktif mengikuti posisi, dan riwayat terurut terbaru terlebih dahulu. |
 | F08 | Pilih Skills dari navbar. | Section Skills & Tools terbuka dan indikator aktif mengikuti posisi scroll. |
+| F09 | Pilih Contact dari navbar, lalu gunakan Email, LinkedIn, dan Back to Top. | Email membuka aplikasi mail, LinkedIn membuka tab baru, dan Back to Top menuju Home. |
 
 ## 4. Aksesibilitas
 

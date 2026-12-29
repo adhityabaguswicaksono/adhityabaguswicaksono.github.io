@@ -28,8 +28,10 @@ Logo, ikon SVG, dan gambar disimpan sebagai aset. Catat sumber dan izin setiap g
 | name | string | Nama lengkap |
 | roles | string[] | Peran profesional untuk Introduction |
 | about | string[] | Paragraf About dalam bahasa Inggris |
+| introduction | string | Ringkasan untuk Introduction |
 | email | string | Alamat email yang disetujui untuk publikasi |
 | linkedin | string | URL HTTPS profil LinkedIn |
+| contactMessage | string | Ringkasan peluang Front End Web Developer, UI/UX Designer, dan kolaborasi UX Research pada Contact |
 | logo | string | Path aset SVG lokal |
 
 ### projects.json
