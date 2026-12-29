@@ -28,7 +28,8 @@
   .introduction {
     --brand-grid-size: 24px;
     display: grid;
-    min-height: 590px;
+    min-height: calc(100vh - var(--navigation-height));
+    min-height: calc(100svh - var(--navigation-height));
     align-items: center;
     padding-block: 96px 80px;
     text-align: center;
@@ -65,7 +66,6 @@
   @media (min-width: 768px) {
     .introduction {
       --brand-grid-size: 32px;
-      min-height: 520px;
       padding-block: var(--space-12);
     }
     h1 span { display: inline; }
@@ -75,7 +75,6 @@
   @media (min-width: 1024px) {
     .introduction {
       --brand-grid-size: 48px;
-      min-height: 600px;
     }
     .summary { max-width: 680px; }
   }
