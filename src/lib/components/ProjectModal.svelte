@@ -2,7 +2,6 @@
   import type { Project } from '#lib/types/portfolio';
   import Button from './Button.svelte';
   import Icon from './Icon.svelte';
-  import Pill from './Pill.svelte';
 
   let { project, onClose, returnFocus = null }: {
     project: Project | null;
@@ -37,7 +36,10 @@
   }
 
   function handleBackdrop(event: PointerEvent) {
-    if (event.target === dialog) onClose();
+    if (event.target !== dialog || !dialog) return;
+    const bounds = dialog.getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX > bounds.right ||
+      event.clientY < bounds.top || event.clientY > bounds.bottom) onClose();
   }
 </script>
 
@@ -51,7 +53,7 @@
         </button>
       </header>
 
-      <div class="details">
+      <div class="details" role="region" aria-label="Project information" tabindex="0">
         <section>
           <h3>Overview</h3>
           <p>{project.description}</p>
@@ -78,7 +80,11 @@
             </div>
           {:else}
             <div class="placeholder">
-              <Icon name="image" size={24} />
+              <svg width="48" height="40" viewBox="0 0 48 40" aria-hidden="true">
+                <rect x="2" y="3" width="44" height="33" rx="4" fill="none" stroke="currentColor" stroke-width="2" />
+                <circle cx="34" cy="13" r="3" fill="currentColor" />
+                <path d="M5 32 17 20l8 8 6-6 12 10Z" fill="currentColor" />
+              </svg>
               <span>Image placeholder</span>
             </div>
           {/if}
@@ -88,17 +94,13 @@
         {#if project.technologies.length}
           <section>
             <h3>Tools</h3>
-            <div class="tools">
-              {#each project.technologies as technology}
-                <Pill label={technology} variant="skill" />
-              {/each}
-            </div>
+            <p>{project.technologies.join(', ')}</p>
           </section>
         {/if}
       </div>
 
       <footer>
-        <Button variant="secondary" onclick={onClose}>Close</Button>
+        <Button onclick={onClose}>Close</Button>
       </footer>
     </div>
   {/if}
@@ -113,7 +115,7 @@
     max-height: calc(100dvh - 32px);
     margin: auto;
     padding: 0;
-    overflow: auto;
+    overflow: hidden;
     border: 0;
     border-radius: var(--radius-card);
     background: var(--color-surface);
@@ -121,19 +123,25 @@
   }
 
   dialog::backdrop { background: rgb(11 44 61 / 65%); }
-  .modal-content { padding: var(--space-6); }
+  .modal-content {
+    display: flex;
+    max-height: calc(100dvh - 32px);
+    flex-direction: column;
+    padding: var(--space-6);
+  }
 
   header {
     display: flex;
+    flex: none;
     align-items: flex-start;
     justify-content: space-between;
     gap: var(--space-4);
-    padding-bottom: var(--space-4);
+    padding-bottom: var(--space-3);
     border-bottom: 1px solid var(--color-border);
   }
 
   h2 { font-size: var(--font-size-modal); font-weight: 700; line-height: 1.2; }
-  h3 { font-size: 1.125rem; font-weight: 600; line-height: 1.2; }
+  h3 { color: var(--color-primary); font-size: 1rem; font-weight: 600; line-height: 1.2; }
   .close-icon {
     display: grid;
     flex: none;
@@ -148,7 +156,15 @@
   }
 
   .close-icon:hover { background: var(--color-surface-ice); }
-  .details { display: grid; gap: var(--space-5); padding-block: var(--space-5); }
+  .details {
+    display: grid;
+    min-height: 0;
+    gap: var(--space-4);
+    padding-block: var(--space-3);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    color: var(--color-muted);
+  }
   section { display: grid; gap: var(--space-2); }
   ul { margin: 0; padding-left: var(--space-6); }
   .placeholder {
@@ -161,11 +177,21 @@
     border-radius: var(--radius-panel);
     background: #eaf5fa;
     color: var(--color-muted);
+    font-size: 0.875rem;
+    font-weight: 500;
   }
 
-  .layouts, .tools { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .placeholder svg { color: #7097ae; }
+  .layouts { display: flex; flex-wrap: wrap; gap: var(--space-2); }
   .layouts img { width: 100%; height: auto; border-radius: var(--radius-panel); }
-  footer { display: flex; justify-content: flex-end; }
+  footer {
+    display: flex;
+    flex: none;
+    justify-content: flex-end;
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--color-border);
+  }
+  footer :global(.control) { min-width: 148px; }
 
   @media (max-width: 600px) {
     .modal-content { padding: var(--space-4); }

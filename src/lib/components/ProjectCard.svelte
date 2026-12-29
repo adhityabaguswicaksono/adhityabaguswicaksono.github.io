@@ -42,6 +42,7 @@
 
 <style>
   .card {
+    container: project-card / inline-size;
     display: flex;
     flex-direction: column;
     height: 100%;
@@ -53,26 +54,32 @@
   }
 
   .cover {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    position: relative;
+    flex: none;
     height: 144px;
     overflow: hidden;
-    padding-left: var(--space-6);
     color: white;
     background: linear-gradient(to bottom right, var(--cover-start), var(--cover-end));
   }
 
   .cover-text {
-    position: relative;
+    position: absolute;
+    bottom: var(--space-6);
+    left: var(--space-6);
     z-index: 1;
     display: grid;
-    gap: var(--space-2);
+    gap: 6px;
     min-width: 0;
   }
 
+  .cover :global(.accent) {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+  }
+
   .index { font-size: 0.75rem; font-weight: 600; line-height: 1.2; }
-  .brand { font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: 700; line-height: 1.1; }
+  .brand { font-size: 2.25rem; font-weight: 700; line-height: 1.2; }
 
   .information {
     display: flex;
@@ -80,7 +87,8 @@
     flex-direction: column;
     align-items: flex-start;
     gap: var(--space-2);
-    padding: var(--space-4) var(--space-6);
+    min-height: 156px;
+    padding: var(--space-4);
   }
 
   h3 { font-size: var(--font-size-project); font-weight: 600; line-height: 1.2; }
@@ -103,9 +111,7 @@
   .view:hover { color: var(--color-action-hover); text-decoration: underline; }
   .view:active { color: var(--color-action-active); }
 
-  @media (max-width: 480px) {
-    .cover { padding-left: var(--space-4); }
-    .information { padding-inline: var(--space-4); }
-    .cover :global(.accent) { margin-right: -24px; }
+  @container project-card (max-width: 320px) {
+    .brand { font-size: 1.75rem; }
   }
 </style>
