@@ -61,7 +61,8 @@
     line-height: var(--line-height-tight);
     text-decoration: none;
     cursor: pointer;
-    transition: background-color var(--motion-duration) var(--motion-easing),
+    transition: color var(--motion-duration) var(--motion-easing),
+      background-color var(--motion-duration) var(--motion-easing),
       border-color var(--motion-duration) var(--motion-easing);
   }
 

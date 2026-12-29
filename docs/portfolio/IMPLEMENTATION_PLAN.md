@@ -14,7 +14,7 @@ Migrasikan portofolio lama ke SvelteKit secara bertahap. PRD.md menjadi acuan ru
 | 4. Foundations | Terapkan token warna, gradient, Outfit, spacing, radius, border, dan gaya global sesuai frame Penpot dan DESIGN.md. | Token konsisten dan tampilan dasar diperiksa. |
 | 5. Komponen | Buat Logo, Icon, Button, Pill, ProjectCard, dan ProjectModal beserta state. | Varian dapat digunakan ulang dan interaksi keyboard berfungsi. |
 | 6. Section awal | Susun Navigation, Introduction, dan About Me. | Urutan, navigasi aktif, menu mobile, dan grid sesuai desain. |
-| 7. Section konten | Susun Projects, Work Experience, serta Skills & Tools dari JSON. | Bento responsif, modal menampilkan proyek yang benar, dan pills berpindah baris. |
+| 7. Section konten | Susun Skills & Tools, Work Experience, serta Projects dari JSON. | Bento responsif, modal menampilkan proyek yang benar, dan pills berpindah baris. |
 | 8. Section akhir | Susun Contact dan Footer. | Email, LinkedIn, dan Back to top berfungsi. |
 | 9. Verifikasi | Jalankan pemeriksaan tipe, build, dan skenario TEST_PLAN.md. Perbaiki temuan lalu ulangi tes terkait. | Tidak ada kegagalan kritis dan preview disetujui. |
 | 10. Rilis | Siapkan workflow Pages, periksa artefak, merge setelah persetujuan, lalu verifikasi URL production. | Situs baru tampil pada URL lama dan rencana rollback tersedia. |
@@ -23,7 +23,7 @@ Migrasikan portofolio lama ke SvelteKit secara bertahap. PRD.md menjadi acuan ru
 
 - Tahap 5 memiliki komponen reusable dan pratinjau development sesuai [UI_COMPONENTS.md](UI_COMPONENTS.md).
 - Tahap 6 sudah diimplementasikan untuk Navigation, Introduction, dan About Me. Navigation mencakup menu mobile, state hover dan pressed, indikator aktif, serta dukungan keyboard.
-- Introduction dan navbar memiliki tinggi minimum gabungan satu viewport. About Me memakai data profil dan logo ink dari Penpot.
+- Introduction dan About Me masing-masing memiliki tinggi minimum satu viewport bersama navbar. About Me memakai data profil dan logo ink dari Penpot.
 - Contact dan Footer sudah diimplementasikan pada tahap 8. Seluruh tujuan navigasi tersedia, termasuk `#contact` dan Back to Top.
 - Projects pada tahap 7 sudah diimplementasikan dengan 10 kartu dari JSON, grid responsif, dan modal detail.
 - Work Experience sudah diimplementasikan dengan riwayat terbaru terlebih dahulu, periode, jenis kerja, jabatan, perusahaan, dan kontribusi.

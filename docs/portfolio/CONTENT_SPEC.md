@@ -10,7 +10,7 @@ Menetapkan sumber, struktur, dan aturan konten untuk satu halaman portofolio. Se
 | --- | --- | --- | --- |
 | Navigation | Urutan section pada PRD | Konfigurasi navigasi di komponen | Siap dirancang |
 | Introduction | Identitas dan peran dari desain | profile.json | Verifikasi teks final |
-| About Me | Ringkasan profesional yang diberikan pemilik | profile.json | Adaptasi bahasa Inggris |
+| About Me | Ringkasan profesional yang diberikan pemilik | profile.json | Adaptasi bahasa Inggris, mencantumkan Figma dan Penpot |
 | Projects | Inventaris lama dan PDF proyek yang diberikan | projects.json | Isi PDF dan izin visual perlu diverifikasi |
 | Work Experience | data/index.js dan riwayat terbaru dari pemilik | experience.json | Data lama perlu diperbarui |
 | Skills & Tools | Daftar yang disetujui pada desain | skills.json | Verifikasi daftar final |

@@ -22,9 +22,9 @@
 <main>
   <Introduction {profile} />
   <About {profile} />
-  <Projects {projects} />
-  <WorkExperience {experience} />
   <SkillsTools {skills} />
+  <WorkExperience {experience} />
+  <Projects {projects} />
   <Contact {profile} />
 </main>
 <Footer />

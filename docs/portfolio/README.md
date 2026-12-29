@@ -14,7 +14,8 @@ Inventaris awal dan referensi commit tersedia di [PREPARATION.md](PREPARATION.md
 
 ## Keputusan penyelarasan
 
-- Urutan section mengikuti PRD dan halaman Penpot. About Me mendahului Projects.
+- Urutan section dan navbar mengikuti PRD, yaitu Introduction, About Me, Skills & Tools, Work Experience, Projects, dan Contact.
+- Introduction dan About Me memenuhi minimal satu layar bersama navbar.
 - Introduction dan Contact rata tengah dengan gradien gelap dan grid putih 10%.
 - Projects memakai bento dan modal. Skills memakai kartu kelompok dan pill.
 - Token dan ukuran mengikuti frame Penpot final. Jika ada perubahan desain, perbarui DESIGN.md dan catat temuan di DESIGN_REVIEW.md.

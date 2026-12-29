@@ -8,9 +8,9 @@
 <footer class="footer">
   <div class="brand-accent"></div>
   <div class="footer-content">
-    <a class="logo-link" href="#home" aria-label="ABW home"><Logo width={96} alt="" /></a>
+    <a class="logo-link" href="#home" data-sveltekit-replacestate aria-label="ABW home"><Logo width={96} alt="" /></a>
     <p>© {year}</p>
-    <a class="back-to-top" href="#home">Back to Top <Icon name="arrow-up" size={16} /></a>
+    <a class="back-to-top" href="#home" data-sveltekit-replacestate>Back to Top <Icon name="arrow-up" size={16} /></a>
   </div>
 </footer>
 

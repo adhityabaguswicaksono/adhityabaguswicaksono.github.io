@@ -32,12 +32,12 @@ Jangan menampilkan fitur opsional sebagai kontrol aktif sebelum konten dan peril
 
 ### Landing page
 
-1. Navigation — Logo menuju Home, tautan Projects, About, Experience, Skills, Contact.
+1. Navigation — Logo menuju Home, tautan Home, About, Skills, Experience, Projects, Contact.
 2. Introduction — Nama sebagai H1, role, ringkasan, dua CTA, logo besar di bidang navy.
 3. About Me — Ringkasan dan materi pendukung yang disetujui.
-4. Projects — Bento grid responsif dan modal detail proyek.
+4. Skills & Tools — Kartu kelompok dan pill sesuai CONTENT_SPEC.md.
 5. Experience — Periode, jabatan, organisasi, kontribusi.
-6. Skills & Tools — Kartu kelompok dan pill sesuai CONTENT_SPEC.md.
+6. Projects — Bento grid responsif dan modal detail proyek.
 7. Contact — Email dan profil profesional yang valid.
 8. Footer — Identitas, tautan profesional, dan kembali ke atas bila diperlukan.
 
@@ -117,6 +117,8 @@ Logo putih berada di atas nama, peran, ringkasan, serta CTA yang rata tengah. La
 Gunakan bento grid responsif sesuai Penpot dengan lebar kartu bervariasi. Cover menampilkan nama proyek dan aksen grafis sesuai frame. Detail dibuka melalui modal. Cover kartu mengikuti bidang warna pada frame Penpot. Layout proyek ditampilkan di modal jika tersedia. Metadata ringkas berisi peran dan teknologi yang terverifikasi. Pada detail, susun konteks, masalah, kontribusi, proses, hasil, dan keterbatasan sesuai bukti yang tersedia.
 
 ### About dan Experience
+
+Introduction dan About Me menggunakan tinggi minimum viewport dikurangi navbar pada seluruh ukuran. About menyebut Figma dan Penpot.
 
 About memakai gradien ice, logo dan heading di kiri serta paragraf di kanan pada desktop. Experience memakai kartu riwayat terbaru terlebih dahulu. Ikuti susunan vertikal pada mobile.
 

@@ -60,6 +60,10 @@ Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModa
 - Navigation memakai anchor section dan penanda aktif berdasarkan posisi scroll. Gunakan `aria-current` sesuai keadaan dan penanda visual selain warna.
 - Menu mobile memiliki tombol berlabel aksesibel, `aria-expanded`, dan `aria-controls`. Tutup saat tujuan dipilih atau Escape ditekan. Jangan tambahkan footer pada panel.
 - Navigation berada di `src/lib/sections/Navigation.svelte`, memakai header sticky, tautan hash, `aria-current="location"`, indikator aktif, dan fokus keyboard. Gunakan `scroll-padding-top` sesuai tinggi navbar agar tujuan tidak tertutup.
+- Urutan tautan dan section adalah Home, About, Skills, Experience, Projects, Contact. Anchor memakai navigasi browser dan SvelteKit. Penanda aktif diperbarui saat scroll, hash berubah, atau Back dan Forward digunakan.
+- Tautan navbar dan Back to Top memakai `data-sveltekit-replacestate` agar perpindahan section mengganti entri riwayat saat ini. Scroll berjalan halus dan mengikuti preferensi reduced motion.
+- Hover kontrol memakai transisi warna dan latar sesuai komponen dengan dukungan reduced motion. Hover navbar hanya mengubah warna teks.
+- Introduction dan About memakai tinggi minimum `100svh` dikurangi tinggi navbar, dengan fallback `100vh`.
 - Introduction dan About berada di `src/lib/sections/` dengan ID `home` dan `about`. Tujuan lain memakai `projects`, `experience`, `skills`, dan `contact` saat section terkait tersedia.
 - Semua tujuan navigasi kini tersedia. Prerender memakai pemeriksaan anchor bawaan SvelteKit tanpa pengecualian ID.
 - Projects berada di `src/lib/sections/Projects.svelte` dengan ID `projects`. Grid memakai pola tiga dan dua kartu bergantian pada desktop, dua kolom pada tablet, serta satu kolom pada mobile.

@@ -10,6 +10,7 @@ html {
   background: var(--color-surface);
   font-synthesis: none;
   scroll-padding-top: var(--navigation-height);
+  scroll-behavior: smooth;
 }
 
 body {
@@ -38,6 +39,13 @@ img, svg, video {
 
 a {
   color: var(--color-primary);
+}
+
+a, button {
+  transition: color var(--motion-duration) var(--motion-easing),
+    background-color var(--motion-duration) var(--motion-easing),
+    border-color var(--motion-duration) var(--motion-easing),
+    opacity var(--motion-duration) var(--motion-easing);
 }
 
 :focus-visible {

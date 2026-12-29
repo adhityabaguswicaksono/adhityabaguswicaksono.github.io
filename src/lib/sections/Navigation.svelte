@@ -1,14 +1,14 @@
 <script lang="ts">
-  import { onMount, tick } from 'svelte';
+  import { onMount } from 'svelte';
   import Icon from '#lib/components/Icon.svelte';
   import Logo from '#lib/components/Logo.svelte';
 
   const destinations = [
     { id: 'home', label: 'Home' },
     { id: 'about', label: 'About' },
-    { id: 'projects', label: 'Projects' },
-    { id: 'experience', label: 'Experience' },
     { id: 'skills', label: 'Skills' },
+    { id: 'experience', label: 'Experience' },
+    { id: 'projects', label: 'Projects' },
     { id: 'contact', label: 'Contact' }
   ] as const;
 
@@ -26,16 +26,8 @@
     return () => { document.body.style.overflow = previousOverflow; };
   });
 
-  async function selectDestination(id: Destination) {
-    const target = document.getElementById(id);
-    const wasOpen = menuOpen;
-    active = id;
+  function selectDestination() {
     menuOpen = false;
-    if (wasOpen && target) {
-      await tick();
-      if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
-      target.focus({ preventScroll: true });
-    }
   }
 
   function handleKeydown(event: KeyboardEvent) {
@@ -83,16 +75,6 @@
       if (!frame) frame = window.requestAnimationFrame(updateActive);
     }
 
-    function handleHashChange() {
-      const id = window.location.hash.slice(1);
-      const destination = destinations.find((item) => item.id === id);
-      if (destination && !document.getElementById(id)) {
-        active = destination.id;
-      } else {
-        scheduleUpdate();
-      }
-    }
-
     function handleBreakpoint() {
       if (desktop.matches) menuOpen = false;
       scheduleUpdate();
@@ -101,13 +83,17 @@
     updateActive();
     window.addEventListener('scroll', scheduleUpdate, { passive: true });
     window.addEventListener('resize', scheduleUpdate);
-    window.addEventListener('hashchange', handleHashChange);
+    window.addEventListener('hashchange', scheduleUpdate);
+    window.addEventListener('popstate', scheduleUpdate);
+    window.addEventListener('pageshow', scheduleUpdate);
     desktop.addEventListener('change', handleBreakpoint);
     return () => {
       if (frame) window.cancelAnimationFrame(frame);
       window.removeEventListener('scroll', scheduleUpdate);
       window.removeEventListener('resize', scheduleUpdate);
-      window.removeEventListener('hashchange', handleHashChange);
+      window.removeEventListener('hashchange', scheduleUpdate);
+      window.removeEventListener('popstate', scheduleUpdate);
+      window.removeEventListener('pageshow', scheduleUpdate);
       desktop.removeEventListener('change', handleBreakpoint);
     };
   });
@@ -120,18 +106,19 @@
     <a
       class={['nav-link', { active: active === destination.id }]}
       href="#{destination.id}"
+      data-sveltekit-replacestate
       aria-current={active === destination.id ? 'location' : undefined}
-      onclick={() => selectDestination(destination.id)}
+      onclick={selectDestination}
     >
       {destination.label}
     </a>
   {/each}
 {/snippet}
 
-<a class="skip-link" href="#home">Skip to content</a>
+<a class="skip-link" href="#home" data-sveltekit-replacestate>Skip to content</a>
 <header class="navigation">
   <div class="navigation-main portfolio-container">
-    <a class="logo-link" href="#home" aria-label="ABW home" onclick={() => selectDestination('home')}>
+    <a class="logo-link" href="#home" data-sveltekit-replacestate aria-label="ABW home" onclick={selectDestination}>
       <Logo width={96} alt="" />
     </a>
 
@@ -197,22 +184,18 @@
     align-items: center;
     justify-content: center;
     padding: 0 14px 6px;
-    border-radius: var(--radius-control);
     color: var(--color-ink);
     font-weight: 500;
     line-height: var(--line-height-tight);
     text-decoration: none;
-    transition: color var(--motion-duration) var(--motion-easing),
-      background-color var(--motion-duration) var(--motion-easing);
+    transition: color var(--motion-duration) var(--motion-easing);
   }
 
   .nav-link:hover {
     color: var(--color-primary);
-    background: var(--color-surface-ice);
   }
   .nav-link:active {
     color: var(--color-action-active);
-    background: #c7eafa;
   }
   .nav-link.active { color: var(--color-primary); font-weight: 600; }
   .nav-link.active::after {
@@ -253,10 +236,11 @@
       border: 0;
       border-radius: var(--radius-control);
       background: transparent;
+      transition: color var(--motion-duration) var(--motion-easing);
       cursor: pointer;
     }
-    .menu-toggle:hover { background: var(--color-surface-ice); }
-    .menu-toggle:active { background: #c7eafa; }
+    .menu-toggle:hover { color: var(--color-primary); }
+    .menu-toggle:active { color: var(--color-action-active); }
     .mobile-panel:not([hidden]) {
       position: fixed;
       inset: var(--navigation-height) 0 0;

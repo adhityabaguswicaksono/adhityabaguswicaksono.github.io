@@ -133,7 +133,7 @@ Frame referensi desktop 1440 px, tablet 768 px, dan mobile 430 px. Foundations m
 
 ### Navigation and Introduction
 
-Navigation putih setinggi 80 px pada desktop, 72 px pada tablet, dan 64 px pada mobile. Logo di kiri dan tautan Home, About, Projects, Experience, Skills, Contact di kanan pada desktop. Mobile memakai menu yang dapat dibuka dan ditutup.
+Navigation putih setinggi 80 px pada desktop, 72 px pada tablet, dan 64 px pada mobile. Logo di kiri dan tautan Home, About, Skills, Experience, Projects, Contact di kanan pada desktop. Mobile memakai menu yang dapat dibuka dan ditutup. Hover dan pressed mengubah warna teks dengan transisi halus tanpa kotak latar.
 
 Introduction berisi logo putih di atas nama, peran, ringkasan, dan CTA yang rata tengah. Gunakan grid putih 10% pada latar gradien gelap. CTA View Projects dan Contact Me menuju section terkait.
 
@@ -142,6 +142,8 @@ Introduction dan navbar mengisi minimal satu layar. Tinggi minimum Introduction 
 ### About Me
 
 Pada desktop, logo dan heading berada di kiri, ringkasan profesional di kanan. Ikuti susunan tablet dan mobile pada frame terkait. Gunakan latar gradien ice.
+
+About Me dan navbar memenuhi minimal satu viewport. Pusatkan konten secara vertikal dan izinkan section bertambah tinggi pada layar pendek. Ringkasan mencantumkan Figma dan Penpot.
 
 Gunakan logo navy 100 px dan jarak 12 px ke heading. Paragraf pertama memakai 24 px / 600 pada desktop dan 20 px / 600 pada tablet dan mobile. Paragraf berikutnya memakai 20 px desktop, 18 px tablet, dan 16 px mobile, dengan jarak 20 px. Pada tablet dan mobile, heading berada di atas paragraf dengan jarak 32 px.
 

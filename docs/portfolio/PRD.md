@@ -14,7 +14,7 @@ Membangun ulang portofolio pribadi sebagai situs satu halaman yang memperkenalka
 
 ## 3. Ruang lingkup
 
-Urutan halaman adalah Navigation, Introduction, About Me, Projects, Work Experience, Skills & Tools, Contact, dan Footer. Konten antarmuka menggunakan bahasa Inggris. Desain Penpot dan revisi terakhir yang disetujui menjadi acuan visual.
+Urutan halaman adalah Navigation, Introduction, About Me, Skills & Tools, Work Experience, Projects, Contact, dan Footer. Konten antarmuka menggunakan bahasa Inggris. Desain Penpot dan revisi terakhir yang disetujui menjadi acuan visual.
 
 | Bagian | Kebutuhan utama |
 | --- | --- |
@@ -36,6 +36,7 @@ Modal proyek menampilkan judul, deskripsi, fitur, teknologi, dan gambar layout j
 - Gunakan komponen reusable untuk tombol, ikon SVG, pill, kartu proyek, dan modal.
 - Navigasi dan footer membentang hingga tepi layar. Introduction rata tengah dengan logo di atas nama dan CTA. Menu mobile terbuka tidak menampilkan footer tambahan.
 - Pastikan layout terbaca pada desktop, tablet, dan mobile. Fokus keyboard terlihat dan penanda aktif tidak bergantung pada warna saja.
+- Introduction dan About Me masing-masing memiliki tinggi minimum satu layar setelah dikurangi navbar. Konten dapat memperpanjang section saat diperlukan.
 
 ## 5. Konten dan sumber
 

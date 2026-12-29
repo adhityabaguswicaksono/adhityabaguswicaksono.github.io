@@ -35,6 +35,8 @@ Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan
 | F07 | Pilih Experience dari navbar. | Section Work Experience terbuka, indikator aktif mengikuti posisi, dan riwayat terurut terbaru terlebih dahulu. |
 | F08 | Pilih Skills dari navbar. | Section Skills & Tools terbuka dan indikator aktif mengikuti posisi scroll. |
 | F09 | Pilih Contact dari navbar, lalu gunakan Email, LinkedIn, dan Back to Top. | Email membuka aplikasi mail, LinkedIn membuka tab baru, dan Back to Top menuju Home. |
+| F10 | Buka Skills, Experience, Projects, lalu Back to Top. Gunakan Back dan Forward. | Perpindahan navbar dan footer mengganti entri saat ini. Scroll halus, indikator mengikuti posisi, dan riwayat tidak menambah setiap section. |
+| V12 | Periksa Introduction dan About pada desktop, tablet, dan mobile. | Setiap section bersama navbar memenuhi minimal satu layar. Hover navbar hanya mengubah warna teks dengan transisi halus. |
 
 ## 4. Aksesibilitas
 

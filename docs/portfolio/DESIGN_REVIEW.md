@@ -8,6 +8,12 @@ Checklist di bawah mencakup pemeriksaan lanjutan. Penyelarasan token dan komposi
 
 ## Catatan implementasi tahap 6
 
+### Revisi urutan dan tinggi section
+
+- Navbar mengikuti Home, About, Skills, Experience, Projects, Contact. Hover dan pressed memakai perubahan warna teks.
+- Frame Introduction dan About Me pada desktop, tablet, dan mobile memakai tinggi minimum satu layar setelah dikurangi navbar.
+- About Me mencantumkan Figma dan Penpot. Verifikasi riwayat Back dan Forward serta tampilan browser tetap diperlukan.
+
 - Navigation mengikuti frame 03 Navigation dengan state hover dan pressed tambahan untuk interaksi pointer.
 - Introduction mengikuti frame 04 Introduction. Sesuai arahan pemilik, tinggi minimum disesuaikan dengan viewport setelah dikurangi tinggi navbar.
 - About Me mengikuti frame 05 About Me. Logo ink diekspor dari Penpot.

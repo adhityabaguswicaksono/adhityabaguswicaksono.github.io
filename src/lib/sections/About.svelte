@@ -23,8 +23,9 @@
 <style>
   .about {
     display: grid;
-    min-height: 620px;
-    align-items: start;
+    min-height: calc(100vh - var(--navigation-height));
+    min-height: calc(100svh - var(--navigation-height));
+    align-items: center;
     padding-block: 40px 64px;
   }
 
@@ -55,15 +56,12 @@
   }
 
   @media (min-width: 768px) {
-    .about { min-height: 500px; }
     .about-content { padding-inline: var(--grid-margin); }
     .copy { font-size: 1.125rem; }
   }
 
   @media (min-width: 1024px) {
     .about {
-      min-height: 470px;
-      align-items: center;
       padding-block: var(--space-16);
     }
     .about-content {
