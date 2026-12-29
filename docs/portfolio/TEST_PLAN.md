@@ -18,6 +18,7 @@ Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan
 | V06 | Periksa About, Work Experience, dan Skills & Tools. | Urutan benar, token konsisten, dan daftar terbaca di mobile. |
 | V07 | Buka Introduction pada desktop dan mobile dengan tinggi viewport berbeda. | Navbar dan Introduction memenuhi minimal satu layar. Konten tetap terbaca saat tinggi layar pendek atau zoom diperbesar. |
 | V08 | Arahkan pointer ke tautan navbar, tekan, dan pindah section. | Hover, pressed, dan indikator aktif terlihat. Judul tujuan tidak tertutup navbar sticky. |
+| V09 | Periksa Work Experience pada desktop, tablet, dan mobile. | Periode berada di kiri kartu pada desktop dan di atas kartu pada layar kecil. Kontribusi membungkus tanpa terpotong. |
 
 ## 3. Skenario interaksi
 
@@ -29,6 +30,7 @@ Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan
 | F04 | Tutup modal melalui tombol dan Escape. | Modal tertutup, scroll kembali normal, dan fokus kembali ke pemicu. |
 | F05 | Pilih email, LinkedIn, dan Back to top. | Email membuka handler mailto, LinkedIn menuju profil yang benar, dan halaman kembali ke atas. |
 | F06 | Periksa proyek tanpa gambar layout atau URL. | Tampilan tetap rapi dan tidak ada tautan kosong atau rusak. |
+| F07 | Pilih Experience dari navbar. | Section Work Experience terbuka, indikator aktif mengikuti posisi, dan riwayat terurut terbaru terlebih dahulu. |
 
 ## 4. Aksesibilitas
 
