@@ -1,0 +1,253 @@
+[
+  {
+    "id": "breezex",
+    "title": "BreezeX Fan Product Website",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer & Front End Website Developer",
+    "description": "A promotional website for the BreezeX fan, bringing product benefits, specifications, and purchasing information together.",
+    "features": [
+      "Product benefits",
+      "Fan specifications",
+      "Purchasing information"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "cover": {
+      "src": "/images/projects/breezex.png",
+      "alt": "Legacy BreezeX Fan Product Website project image"
+    },
+    "layouts": [],
+    "verified": false,
+    "layoutDescription": "The product page introduces BreezeX and organizes benefits, specifications, and purchasing information."
+  },
+  {
+    "id": "attendify",
+    "title": "Attendify",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "",
+    "description": "An employee attendance application covering check-in, check-out, monthly summaries, and absence requests.",
+    "features": [
+      "Check-in and check-out records",
+      "Monthly attendance summaries",
+      "Absence request forms"
+    ],
+    "technologies": [
+      "Figma",
+      "React",
+      "Capacitor"
+    ],
+    "cover": {
+      "src": "/images/projects/placeholder.svg",
+      "alt": "Project image pending"
+    },
+    "layouts": [],
+    "verified": false,
+    "layoutDescription": "The application groups attendance records, monthly summaries, and request forms."
+  },
+  {
+    "id": "rodja-donation",
+    "title": "Rodja Donation Website",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "",
+    "description": "A website that helps visitors access information about Rodja donations and their distribution.",
+    "features": [
+      "Donation information",
+      "Donation distribution updates"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "cover": {
+      "src": "/images/projects/placeholder.svg",
+      "alt": "Project image pending"
+    },
+    "layouts": [],
+    "verified": false,
+    "layoutDescription": "The information page groups donation details and distribution updates."
+  },
+  {
+    "id": "rodja-tv",
+    "title": "Rodja TV Website",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "",
+    "description": "A website for exploring Rodja TV programming, schedules, articles, careers, and live broadcasts.",
+    "features": [
+      "Programs and schedules",
+      "Articles, news, and careers",
+      "Live broadcasts"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "cover": {
+      "src": "/images/projects/placeholder.svg",
+      "alt": "Project image pending"
+    },
+    "layouts": [],
+    "verified": false,
+    "layoutDescription": "The site organizes programs, schedules, articles, careers, and live broadcasts into separate sections."
+  },
+  {
+    "id": "jod-indonesia",
+    "title": "JOD Indonesia Company Website",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "",
+    "description": "A company website introducing JOD Indonesia, a service connecting freelancers with businesses.",
+    "features": [
+      "Product information",
+      "Company profile",
+      "FAQs and contact information"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "cover": {
+      "src": "/images/projects/placeholder.svg",
+      "alt": "Project image pending"
+    },
+    "layouts": [],
+    "verified": false,
+    "layoutDescription": "The site groups service information, company details, FAQs, and contact information."
+  },
+  {
+    "id": "gocas",
+    "title": "GoCas Product Website",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "",
+    "description": "A website introducing GoCas power bank rentals and helping visitors find rental locations.",
+    "features": [
+      "Rental service information",
+      "Rental location map"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "cover": {
+      "src": "/images/projects/placeholder.svg",
+      "alt": "Project image pending"
+    },
+    "layouts": [],
+    "verified": false,
+    "layoutDescription": "The page combines a service introduction with a map of rental locations."
+  },
+  {
+    "id": "aclean",
+    "title": "AClean Blockchain Website",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "",
+    "description": "A web marketplace for AC maintenance services with MetaMask access and crypto wallet transactions.",
+    "features": [
+      "Sign in with MetaMask",
+      "Add AC maintenance services",
+      "Transact using a crypto wallet"
+    ],
+    "technologies": [
+      "Figma",
+      "React"
+    ],
+    "cover": {
+      "src": "/images/projects/placeholder.svg",
+      "alt": "Project image pending"
+    },
+    "layouts": [],
+    "verified": false,
+    "layoutDescription": "The interface covers account access, service listings, and the transaction flow."
+  },
+  {
+    "id": "si-domani",
+    "title": "SI DOMANI",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer & Front End Website Developer",
+    "description": "A web-based expert system that helps parents monitor toddler malnutrition using Forward Chaining.",
+    "features": [
+      "Child data form",
+      "Forward Chaining analysis",
+      "Results based on submitted data"
+    ],
+    "technologies": [
+      "Figma",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "cover": {
+      "src": "/images/projects/si-domani.png",
+      "alt": "Legacy SI DOMANI project image"
+    },
+    "layouts": [],
+    "verified": false,
+    "layoutDescription": "The flow starts with a data form and presents the analysis result based on user input."
+  },
+  {
+    "id": "fishku",
+    "title": "FISHKU Company Website",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "",
+    "description": "A company website for FISHKU with career listings, articles, a help center, and contact information.",
+    "features": [
+      "Career publishing",
+      "Articles by category",
+      "Help center and company contact"
+    ],
+    "technologies": [
+      "Figma",
+      "React",
+      "Firebase"
+    ],
+    "cover": {
+      "src": "/images/projects/placeholder.svg",
+      "alt": "Project image pending"
+    },
+    "layouts": [],
+    "verified": false,
+    "layoutDescription": "The company site includes dedicated areas for careers, articles, help, and contact."
+  },
+  {
+    "id": "spot",
+    "title": "SPOT Product Website",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "",
+    "description": "A product website for downloading SPOT, reading usage guides, and accessing application support.",
+    "features": [
+      "Desktop, Android, and iOS downloads",
+      "SPOT usage guides",
+      "Application support center"
+    ],
+    "technologies": [
+      "Figma",
+      "React"
+    ],
+    "cover": {
+      "src": "/images/projects/placeholder.svg",
+      "alt": "Project image pending"
+    },
+    "layouts": [],
+    "verified": false,
+    "layoutDescription": "The product page groups downloads, guides, and application support."
+  }
+]
