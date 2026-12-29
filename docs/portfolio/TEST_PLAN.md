@@ -44,6 +44,7 @@ Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan
 | V14 | Pindah dari Home ke About dan section lain, lalu resize viewport. | Garis aktif bergerak halus dan tetap berada di bawah tautan aktif. Reduced motion menonaktifkan animasi. |
 | V15 | Periksa Button tanpa ikon, dengan ikon kiri, kanan, dan keduanya melalui `?components`. Periksa juga Projects dan Contact. | Ikon berukuran 16 px, jarak 8 px, lebar mengikuti konten, dan padding horizontal tombol berbingkai 12 px. View project memakai panah kanan. |
 | V16 | Periksa tiga tombol Contact dengan pointer dan keyboard pada desktop, tablet, dan mobile. | Tombol sejajar pada desktop/tablet dan vertikal pada mobile, gap 12 px, ikon kiri 16 px. Hover, focus, dan pressed terlihat. |
+| V17 | Periksa halaman maintenance, 404, dan error umum pada desktop, tablet, dan mobile sesuai Penpot. | Aksen atas dan bawah 5 px, logo terpusat di atas ikon, judul tidak bertumpuk dengan deskripsi, ukuran judul error mobile 32 px, dan tombol kembali dapat difokuskan. |
 
 ## 4. Aksesibilitas
 

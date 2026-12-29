@@ -1,6 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
   import ComponentPreview from '#lib/components/ComponentPreview.svelte';
+  import StatusPage from '#lib/components/StatusPage.svelte';
   import { experience, profile, projects, skills } from '#lib/data/index';
   import About from '#lib/sections/About.svelte';
   import Contact from '#lib/sections/Contact.svelte';
@@ -12,6 +13,7 @@
   import WorkExperience from '#lib/sections/WorkExperience.svelte';
 
   const siteUrl = 'https://adhityabaguswicaksono.github.io/';
+  const maintenanceMode = import.meta.env.VITE_MAINTENANCE_MODE === 'true';
   const title = 'Adhitya Bagus Wicaksono | Front End Web Developer & UI/UX Designer';
   const description = 'Explore Adhitya Bagus Wicaksono’s portfolio of responsive web development, UI/UX design, UX research, projects, skills, and work experience.';
   const socialImage = `${siteUrl}og-portfolio.png`;
@@ -31,6 +33,7 @@
 </script>
 
 <svelte:head>
+  {#if !maintenanceMode}
   <title>{title}</title>
   <meta name="description" content={description} />
   <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -54,8 +57,12 @@
   <meta name="twitter:image" content={socialImage} />
   <meta name="twitter:image:alt" content="Adhitya Bagus Wicaksono portfolio" />
   {@html '<script type="application/ld+json">' + structuredData + '</script>'}
+  {/if}
 </svelte:head>
 
+{#if maintenanceMode}
+  <StatusPage kind="maintenance" />
+{:else}
 <Navigation />
 
 <main>
@@ -70,4 +77,5 @@
 
 {#if import.meta.env.DEV && page.url.searchParams.has('components')}
   <ComponentPreview />
+{/if}
 {/if}

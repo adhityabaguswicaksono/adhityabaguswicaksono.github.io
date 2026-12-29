@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      maintenance:
+        description: Publish the maintenance page
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -27,6 +32,8 @@ jobs:
       - run: npm ci
       - run: npm run check
       - run: npm run build
+        env:
+          VITE_MAINTENANCE_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.maintenance && 'true' || 'false' }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build

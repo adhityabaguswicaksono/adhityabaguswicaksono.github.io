@@ -67,9 +67,9 @@ Migrasikan portofolio lama ke SvelteKit secara bertahap. PRD.md menjadi acuan ru
 
 ### Halaman maintenance dan error
 
-- Siapkan desain Penpot untuk halaman maintenance serta halaman error sebelum implementasi.
-- Gunakan logo, warna, tipografi, dan tombol dari desain sistem. Tentukan pesan, aksi kembali, dan tampilan desktop serta mobile.
-- Tentukan jenis error yang perlu ditampilkan dan perilaku navigasinya. Periksa batasan respons HTTP pada hosting statis GitHub Pages.
+- Desain maintenance, 404, dan error umum tersedia pada halaman Penpot **11 Maintenance & Error** untuk desktop, tablet, dan mobile.
+- Error umum memakai judul “Something went wrong.”, ikon peringatan, dan tombol Back to home. Lebar judul desktop dan tablet diselaraskan agar tidak bertumpuk dengan deskripsi. Ukuran judul mobile 32 px.
+- `StatusPage` menangani tampilan bersama. GitHub Pages melayani 404 statis, sementara mode maintenance diaktifkan melalui build dan tetap mengembalikan HTTP 200. Error runtime SvelteKit menggunakan halaman error umum jika tersedia.
 
 ### Konten proyek
 

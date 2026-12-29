@@ -12,6 +12,7 @@ Referensi visual utama adalah halaman **02 UI Components** dan **06 Projects** d
 | `Pill` | Category untuk kategori proyek dan skill untuk teknologi atau keterampilan. |
 | `ProjectCard` | Menerima proyek, indeks berbasis nol, dan callback `onOpen` beserta tombol pemicu. |
 | `ProjectModal` | Menerima proyek terpilih atau null, callback `onClose`, dan opsional `returnFocus`. |
+| `StatusPage` | Menampilkan maintenance, 404, atau error umum. Logo berada di tengah di atas ikon dengan jarak 24 px. Aksen gradien atas dan bawah setebal 5 px. Judul error umum memakai lebar hingga 720 px dan ukuran 32 px pada mobile. |
 
 Modal menggunakan dialog native untuk pengelolaan fokus dan Escape. Saat ditutup, fokus kembali ke tombol pemicu. Layout yang belum tersedia ditampilkan sebagai placeholder.
 
