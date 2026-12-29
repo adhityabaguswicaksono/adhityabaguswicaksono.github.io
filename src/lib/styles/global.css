@@ -9,6 +9,7 @@ html {
   color: var(--color-ink);
   background: var(--color-surface);
   font-synthesis: none;
+  scroll-padding-top: var(--navigation-height);
 }
 
 body {

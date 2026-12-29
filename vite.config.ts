@@ -10,6 +10,14 @@ export default defineConfig({
   plugins: [
     sveltekit({
       preprocess: vitePreprocess(),
+      prerender: {
+        handleMissingId: ({ id, path, referrers }) => {
+          // Sections are being added incrementally in stages 6–8.
+          const plannedSections = ['about', 'projects', 'experience', 'skills', 'contact'];
+          if (path === '/' && plannedSections.includes(id)) return;
+          throw new Error(`Missing anchor #${id} on ${path}, linked from ${referrers.join(', ')}`);
+        }
+      },
       adapter: adapter({
         pages: 'build',
         assets: 'build',

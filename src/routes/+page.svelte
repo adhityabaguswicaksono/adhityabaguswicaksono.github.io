@@ -2,6 +2,7 @@
   import { page } from '$app/state';
   import ComponentPreview from '#lib/components/ComponentPreview.svelte';
   import { profile } from '#lib/data/index';
+  import Navigation from '#lib/sections/Navigation.svelte';
 </script>
 
 <svelte:head>
@@ -9,7 +10,9 @@
   <meta name="description" content="Portfolio of Adhitya Bagus Wicaksono, Front End Web Developer and UI/UX Designer." />
 </svelte:head>
 
-<main class="surface-dark brand-grid foundation-preview">
+<Navigation />
+
+<main id="home" tabindex="-1" class="surface-dark brand-grid foundation-preview">
   <div class="portfolio-container">
     <h1 class="type-display">{profile.name}</h1>
     <p class="type-role">{profile.roles.join(' & ')}</p>
