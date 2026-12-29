@@ -58,6 +58,9 @@ test('project dialog opens, keeps header and footer fixed, and restores focus', 
   await expect(dialog.getByRole('button', { name: 'Close project details' }).locator('svg')).toHaveAttribute('width', '16');
   const details = dialog.getByRole('region', { name: 'Project information' });
   const header = dialog.getByRole('heading', { level: 2 });
+  const titleBounds = await header.boundingBox();
+  const closeBounds = await dialog.getByRole('button', { name: 'Close project details' }).boundingBox();
+  expect(Math.abs((titleBounds!.y + titleBounds!.height / 2) - (closeBounds!.y + closeBounds!.height / 2))).toBeLessThan(1);
   const footer = dialog.getByRole('button', { name: 'Close', exact: true });
   const before = await header.boundingBox();
   const footerBefore = await footer.boundingBox();

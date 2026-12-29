@@ -175,7 +175,7 @@
   header {
     display: flex;
     flex: none;
-    align-items: flex-start;
+    align-items: center;
     justify-content: space-between;
     gap: var(--space-4);
     padding-bottom: var(--space-3);
