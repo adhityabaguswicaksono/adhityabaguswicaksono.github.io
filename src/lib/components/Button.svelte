@@ -10,6 +10,7 @@
     icon,
     iconPosition = 'end',
     href,
+    target,
     disabled = false,
     type = 'button',
     onclick
@@ -20,6 +21,7 @@
     icon?: IconName;
     iconPosition?: 'start' | 'end';
     href?: string;
+    target?: '_self' | '_blank';
     disabled?: boolean;
     type?: 'button' | 'submit' | 'reset';
     onclick?: (event: MouseEvent) => void;
@@ -37,7 +39,7 @@
 {/snippet}
 
 {#if href && !disabled}
-  <a class="control {variant} {size}" {href} {onclick}>
+  <a class="control {variant} {size}" {href} {target} rel={target === '_blank' ? 'noopener noreferrer' : undefined} {onclick}>
     {@render content()}
   </a>
 {:else}
