@@ -22,5 +22,5 @@
   }
 
   .category { min-height: 28px; padding: 4px 12px; font-size: 0.875rem; }
-  .skill { min-height: 32px; padding: 6px 16px; font-size: 1rem; }
+  .skill { min-height: 32px; padding: 6px 12px; font-size: 1rem; }
 </style>
