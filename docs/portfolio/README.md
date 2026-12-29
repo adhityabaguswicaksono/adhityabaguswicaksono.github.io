@@ -9,6 +9,7 @@
 - TECHNICAL_SPEC.md menetapkan SvelteKit, TypeScript, CSS, JSON, dan adapter-static.
 - CONTENT_SPEC.md mengatur skema data dan publikasi.
 - IMPLEMENTATION_PLAN.md mengatur tahapan migrasi. TEST_PLAN.md mengatur verifikasi dan rilis.
+- Kebutuhan multilingual tercatat di PRD.md, sumber terjemahan di CONTENT_SPEC.md, dan routing serta SEO di TECHNICAL_SPEC.md.
 
 Inventaris awal dan referensi commit tersedia di [PREPARATION.md](PREPARATION.md).
 
@@ -21,4 +22,4 @@ Inventaris awal dan referensi commit tersedia di [PREPARATION.md](PREPARATION.md
 - Token dan ukuran mengikuti frame Penpot final. Jika ada perubahan desain, perbarui DESIGN.md dan catat temuan di DESIGN_REVIEW.md.
 - Konten dan izin aset yang belum terverifikasi perlu dikonfirmasi sebelum publikasi.
 - Branch pengembangan adalah feature/portfolio-redesign.
-- Status implementasi per tahap dicatat di [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md). Navigation, Introduction, dan About Me sudah tersedia di branch pengembangan.
+- Status implementasi dicatat di [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md). Pengujian dan gerbang rilis dicatat di [TEST_PLAN.md](TEST_PLAN.md).

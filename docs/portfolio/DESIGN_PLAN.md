@@ -122,9 +122,11 @@ Introduction dan About Me menggunakan tinggi minimum viewport dikurangi navbar p
 
 About memakai gradien ice, logo dan heading di kiri serta paragraf di kanan pada desktop. Experience memakai kartu riwayat terbaru terlebih dahulu. Ikuti susunan vertikal pada mobile.
 
+Pemilih bahasa EN/ID mengikuti frame **03 Navigation** pada desktop, tablet, dan menu mobile expanded. State default, hover, focus, pressed, dan selected dicatat pada board **Language switcher / Interaction states** di **02 UI Components**. Gunakan label bahasa lengkap untuk nama aksesibel dan pertahankan penanda pilihan aktif.
+
 ### Skills, Contact, dan Footer
 
-Skills memakai pill sesuai kelompok pada CONTENT_SPEC.md tanpa persentase yang tidak terukur. Contact memakai gradien gelap dengan CTA Email dan LinkedIn. Footer tetap ringkas dan hanya memuat tautan yang tersedia.
+Skills memakai pill sesuai kelompok pada CONTENT_SPEC.md tanpa persentase yang tidak terukur. Contact memakai gradien gelap dengan CTA Email, LinkedIn, dan GitHub. Footer tetap ringkas dengan Back to Top.
 
 ## 9. Responsif dan aksesibilitas
 

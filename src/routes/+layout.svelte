@@ -2,8 +2,17 @@
   import '@fontsource-variable/outfit';
   import '#lib/styles/global.css';
   import type { Snippet } from 'svelte';
+  import { page } from '$app/state';
+  import { localeFromPath } from '#lib/i18n/locale';
+  import { provideI18n } from '#lib/i18n/context';
 
   let { children }: { children: Snippet } = $props();
+
+  provideI18n(() => localeFromPath(page.url.pathname));
+
+  $effect(() => {
+    document.documentElement.lang = localeFromPath(page.url.pathname);
+  });
 </script>
 
 <svelte:head>

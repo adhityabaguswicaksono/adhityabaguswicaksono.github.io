@@ -49,7 +49,8 @@ iconImages.forEach((image, index) => {
 });
 await writeFile('static/favicon.ico', Buffer.concat([icoHeader, ...iconImages]));
 
-const card = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+function socialCard(role, subtitle) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b2c3d"/><stop offset=".55" stop-color="#174d75"/><stop offset="1" stop-color="#345c75"/></linearGradient>
     <linearGradient id="accent"><stop stop-color="#1463e8"/><stop offset="1" stop-color="#40b3ff"/></linearGradient>
@@ -67,9 +68,16 @@ const card = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" 
   ${cardLogo}
   ${textPaths('Adhitya Bagus', 72, 253, 64, 700)}
   ${textPaths('Wicaksono', 72, 327, 64, 700)}
-  ${textPaths('Front End Web Developer & UI/UX Designer', 74, 390, 28, 500, '#dff6ff')}
-  ${textPaths('Responsive interfaces · UI/UX Design · UX Research', 74, 438, 22, 400, '#dff6ff')}
+  ${textPaths(role, 74, 390, 28, 500, '#dff6ff')}
+  ${textPaths(subtitle, 74, 438, 22, 400, '#dff6ff')}
   ${textPaths('adhityabaguswicaksono.github.io', 74, 557, 19, 500, '#dff6ff')}
   <rect x="0" y="622" width="1200" height="8" fill="url(#accent)"/>
 </svg>`;
-await sharp(Buffer.from(card)).png().toFile('static/og-portfolio.png');
+}
+
+for (const [file, role, subtitle] of [
+  ['og-portfolio.png', 'Front End Web Developer & UI/UX Designer', 'Responsive interfaces · UI/UX Design · UX Research'],
+  ['og-portfolio-id.png', 'Pengembang Web Front End & Desainer UI/UX', 'Antarmuka responsif · Desain UI/UX · Riset UX']
+]) {
+  await sharp(Buffer.from(socialCard(role, subtitle))).png().toFile(`static/${file}`);
+}

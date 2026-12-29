@@ -2,7 +2,9 @@
 
 ## 1. Tujuan
 
-Menetapkan sumber, struktur, dan aturan konten untuk satu halaman portofolio. Seluruh teks antarmuka menggunakan bahasa Inggris. Data disimpan dalam JSON di `src/lib/data/` dan diimpor saat build.
+Menetapkan sumber, struktur, dan aturan konten portofolio English dan Bahasa Indonesia. Data dasar disimpan dalam JSON di `src/lib/data/`. Terjemahan Indonesia berada di `src/lib/i18n/content.id.json` dan teks UI kedua bahasa di `src/lib/i18n/messages.ts`.
+
+Terjemahan proyek, pengalaman, dan kelompok keahlian dipetakan memakai ID. Nama, URL, path aset, tanggal mentah, dan nama produk tetap sama. Teks alternatif layout dipetakan menurut `src` melalui `layoutAlts` pada terjemahan proyek. Label kategori dan keahlian umum memakai pemetaan label.
 
 ## 2. Pemetaan konten
 
@@ -37,7 +39,7 @@ Logo, ikon SVG, dan gambar disimpan sebagai aset. Catat sumber dan izin setiap g
 
 ### projects.json
 
-Array proyek. Setiap objek memuat `id`, `title`, `categories`, `role`, `description`, `features`, `technologies`, `cover`, dan `layouts`. `id` berupa slug unik. Kategori, fitur, teknologi, dan layout berupa array. Setiap layout berisi `src` dan `alt`. Cover berisi `src` dan `alt`. URL proyek bersifat opsional dan hanya ditampilkan jika valid serta boleh dipublikasikan.
+Array proyek. Setiap objek memuat `id`, `title`, `categories`, `role`, `description`, `features`, `technologies`, `cover`, `layouts`, `layoutDescription`, dan `verified`. `id` berupa slug unik. Kategori, fitur, teknologi, dan layout berupa array. Setiap layout berisi `src` dan `alt`. Cover berisi `src` dan `alt`. URL proyek bersifat opsional dan hanya ditampilkan jika valid serta boleh dipublikasikan.
 
 Contoh berikut hanya untuk menguji struktur data.
 
@@ -61,7 +63,7 @@ Gunakan hingga 10 entri sesuai rancangan awal bila materi nyata tersedia. Jangan
 
 ### experience.json
 
-Array dengan `id`, `company`, `role`, `startDate`, `endDate`, `highlights`, dan `technologies`. Gunakan format YYYY-MM untuk tanggal dan null untuk pekerjaan yang masih berlangsung. Urutkan terbaru terlebih dahulu. Isi highlights hanya berdasarkan kontribusi yang terverifikasi.
+Array dengan `id`, `company`, `role`, `employmentType`, `startDate`, `endDate`, `highlights`, `technologies`, dan `verified`. Gunakan format YYYY-MM untuk tanggal dan null untuk pekerjaan yang masih berlangsung. Urutkan terbaru terlebih dahulu. Isi highlights hanya berdasarkan kontribusi yang terverifikasi.
 
 ### skills.json
 
@@ -74,3 +76,5 @@ Array kelompok dengan `id`, `label`, dan `items` berupa array string. Kelompok s
 - Gunakan data lama sebagai inventaris. Verifikasi peran, periode, dan kontribusi bersama pemilik.
 - Jangan memasukkan data rahasia perusahaan, data pribadi pihak lain, atau metrik tanpa bukti.
 - Perubahan JSON memerlukan build dan deployment baru agar tampil di situs.
+- Saat mengubah data atau terjemahan, periksa kesesuaian ID, panjang daftar, label, dan placeholder UI.
+- Peran yang belum diketahui tetap kosong. Profil, proyek, dan pengalaman yang berstatus `verified: false` serta izin aset perlu dikonfirmasi sebelum publikasi.

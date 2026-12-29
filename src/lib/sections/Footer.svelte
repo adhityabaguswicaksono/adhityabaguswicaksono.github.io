@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { useI18n } from '#lib/i18n/context';
+  const i18n = useI18n();
   import { reveal } from '#lib/motion/reveal';
   import Button from '#lib/components/Button.svelte';
   import Logo from '#lib/components/Logo.svelte';
@@ -9,9 +11,9 @@
 <footer class="footer">
   <div class="brand-accent"></div>
   <div class="footer-content" data-reveal-at-edge {@attach reveal}>
-    <a class="logo-link" href="#home" data-sveltekit-replacestate aria-label="ABW home"><Logo width={96} alt="" /></a>
+    <a class="logo-link" href="#home" data-sveltekit-replacestate aria-label={i18n.messages.navigation.homeLabel}><Logo width={96} alt="" /></a>
     <p>© {year}</p>
-    <div class="back-to-top"><Button variant="ghost" href="#home" replaceState iconRight="arrow-up">Back to Top</Button></div>
+    <div class="back-to-top"><Button variant="ghost" href="#home" replaceState iconRight="arrow-up">{i18n.messages.actions.backToTop}</Button></div>
   </div>
 </footer>
 

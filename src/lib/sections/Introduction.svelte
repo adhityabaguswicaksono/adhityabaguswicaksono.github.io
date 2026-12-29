@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { useI18n } from '#lib/i18n/context';
+  const i18n = useI18n();
   import Button from '#lib/components/Button.svelte';
   import Logo from '#lib/components/Logo.svelte';
   import type { PortfolioProfile } from '#lib/types/portfolio';
@@ -17,8 +19,8 @@
       <p class="type-role">{profile.roles.join(' & ')}</p>
       <p class="summary type-intro">{profile.introduction}</p>
       <div class="actions">
-        <Button href="#projects">View Projects</Button>
-        <Button href="#contact" variant="inverse">Contact Me</Button>
+        <Button href="#projects">{i18n.messages.actions.viewProjects}</Button>
+        <Button href="#contact" variant="inverse">{i18n.messages.actions.contactMe}</Button>
       </div>
     </div>
   </div>

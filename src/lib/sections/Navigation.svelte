@@ -5,14 +5,18 @@
   import { cubicOut } from 'svelte/easing';
   import IconButton from '#lib/components/IconButton.svelte';
   import Logo from '#lib/components/Logo.svelte';
+  import LanguageSwitcher from '#lib/components/LanguageSwitcher.svelte';
+  import { useI18n } from '#lib/i18n/context';
+
+  const i18n = useI18n();
 
   const destinations = [
-    { id: 'home', label: 'Home' },
-    { id: 'about', label: 'About' },
-    { id: 'skills', label: 'Skills' },
-    { id: 'experience', label: 'Experience' },
-    { id: 'projects', label: 'Projects' },
-    { id: 'contact', label: 'Contact' }
+    { id: 'home' },
+    { id: 'about' },
+    { id: 'skills' },
+    { id: 'experience' },
+    { id: 'projects' },
+    { id: 'contact' }
   ] as const;
 
   type Destination = (typeof destinations)[number]['id'];
@@ -151,24 +155,25 @@
     <a
       class={['nav-link', { active: active === destination.id }]}
       href="#{destination.id}"
-      data-label={destination.label}
+      data-label={i18n.messages.navigation[destination.id]}
       data-sveltekit-replacestate
       aria-current={active === destination.id ? 'location' : undefined}
       onclick={selectDestination}
     >
-      <span>{destination.label}</span>
+      <span>{i18n.messages.navigation[destination.id]}</span>
     </a>
   {/each}
 {/snippet}
 
-<a class="skip-link" href="#home" data-sveltekit-replacestate>Skip to content</a>
+<a class="skip-link" href="#home" data-sveltekit-replacestate>{i18n.messages.navigation.skip}</a>
 <header class="navigation" data-navigation-ready={ready}>
   <div class="navigation-main portfolio-container">
-    <a class="logo-link" href="#home" data-sveltekit-replacestate aria-label="ABW home" onclick={selectDestination}>
+    <a class="logo-link" href="#home" data-sveltekit-replacestate aria-label={i18n.messages.navigation.homeLabel} onclick={selectDestination}>
       <Logo width={96} alt="" />
     </a>
 
-    <nav class="desktop-links" aria-label="Main navigation"
+    <div class="desktop-controls">
+    <nav class="desktop-links" aria-label={i18n.messages.navigation.desktopLabel}
       {@attach (node) => {
         const tracker = trackIndicator(node, active);
         return () => tracker.destroy();
@@ -176,10 +181,12 @@
       {@render navigationLinks()}
       <span class="nav-indicator" aria-hidden="true"></span>
     </nav>
+    <LanguageSwitcher />
+    </div>
 
     <div class="menu-toggle">
       <IconButton bind:element={menuButton} variant="ghost" size="m" icon={menuOpen ? 'xmark' : 'bars'}
-        label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+        label={menuOpen ? i18n.messages.navigation.closeMenu : i18n.messages.navigation.openMenu}
         expanded={menuOpen} controls="mobile-navigation"
         onclick={() => { menuOpen = !menuOpen; }} />
     </div>
@@ -193,7 +200,7 @@
       class="mobile-panel"
       transition:fly={{ y: -12, duration: prefersReducedMotion.current ? 0 : 200, easing: cubicOut }}
     >
-      <nav class="mobile-links" aria-label="Mobile navigation"
+      <nav class="mobile-links" aria-label={i18n.messages.navigation.mobileLabel}
         {@attach (node) => {
           const tracker = trackIndicator(node, active);
           return () => tracker.destroy();
@@ -201,6 +208,7 @@
         {@render navigationLinks()}
         <span class="nav-indicator" aria-hidden="true"></span>
       </nav>
+      <div class="mobile-language"><LanguageSwitcher onSelect={selectDestination} /></div>
       <div class="watermark" aria-hidden="true"><Logo width={430} alt="" /></div>
     </div>
   {/if}
@@ -246,6 +254,7 @@
     align-items: center;
     gap: var(--space-1);
   }
+  .desktop-controls { display: flex; align-items: center; gap: var(--space-4); }
 
   .nav-link {
     position: relative;
@@ -294,6 +303,12 @@
 
   .menu-toggle, .mobile-panel { display: none; }
 
+  @media (min-width: 768px) and (max-width: 1023px) {
+    .navigation-main { padding-inline: 16px; }
+    .desktop-controls { gap: 8px; }
+    .nav-link { padding-inline: 8px; }
+  }
+
   .skip-link {
     position: fixed;
     top: 8px;
@@ -308,7 +323,7 @@
   .skip-link:focus { transform: translateY(0); }
 
   @media (max-width: 767px) {
-    .desktop-links { display: none; }
+    .desktop-controls { display: none; }
     .menu-toggle { display: flex; }
     .mobile-panel {
       position: fixed;
@@ -328,6 +343,7 @@
       justify-items: center;
       text-align: center;
     }
+    .mobile-language { position: relative; z-index: 1; display: flex; justify-content: center; }
     .watermark {
       position: absolute;
       right: 0;

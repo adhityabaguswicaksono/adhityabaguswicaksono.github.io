@@ -3,24 +3,17 @@
   import Icon from './Icon.svelte';
   import Logo from './Logo.svelte';
   import { profile } from '#lib/data/index';
+  import { useI18n } from '#lib/i18n/context';
+  import { localePath } from '#lib/i18n/locale';
 
+  const i18n = useI18n();
   let { kind }: { kind: 'maintenance' | 'not-found' | 'error' } = $props();
 
-  const messages = {
-    maintenance: {
-      title: 'Back soon.',
-      description: 'The portfolio is taking a short break for updates. Thanks for your patience.'
-    },
-    'not-found': {
-      title: 'Page not found.',
-      description: 'The page you’re looking for may have moved. Head back to the portfolio to keep exploring.'
-    },
-    error: {
-      title: 'Something went wrong.',
-      description: 'An unexpected issue interrupted the page. Return to the portfolio and try again.'
-    }
-  };
-  let message = $derived(messages[kind]);
+  let message = $derived({
+    maintenance: { title: i18n.messages.status.maintenanceTitle, description: i18n.messages.status.maintenanceDescription },
+    'not-found': { title: i18n.messages.status.notFoundTitle, description: i18n.messages.status.notFoundDescription },
+    error: { title: i18n.messages.status.errorTitle, description: i18n.messages.status.errorDescription }
+  }[kind]);
 </script>
 
 <svelte:head>
@@ -38,11 +31,11 @@
     <p>{message.description}</p>
     <div class="actions">
       {#if kind === 'maintenance'}
-        <Button href="mailto:{profile.email}" iconLeft="envelope">Email me</Button>
-        <Button href={profile.linkedin} target="_blank" iconLeft="linkedin-in">LinkedIn</Button>
-        <Button href={profile.github} target="_blank" iconLeft="github">GitHub</Button>
+        <Button href="mailto:{profile.email}" iconLeft="envelope">{i18n.messages.actions.emailMe}</Button>
+        <Button href={profile.linkedin} target="_blank" iconLeft="linkedin-in">{i18n.messages.actions.linkedin}</Button>
+        <Button href={profile.github} target="_blank" iconLeft="github">{i18n.messages.actions.github}</Button>
       {:else}
-        <Button href="/" iconLeft="house">Back to home</Button>
+        <Button href={localePath(i18n.locale)} iconLeft="house">{i18n.messages.actions.backToHome}</Button>
       {/if}
     </div>
   </div>

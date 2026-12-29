@@ -14,11 +14,11 @@ Membangun ulang portofolio pribadi sebagai situs satu halaman yang memperkenalka
 
 ## 3. Ruang lingkup
 
-Urutan halaman adalah Navigation, Introduction, About Me, Skills & Tools, Work Experience, Projects, Contact, dan Footer. Konten antarmuka menggunakan bahasa Inggris. Desain Penpot dan revisi terakhir yang disetujui menjadi acuan visual.
+Urutan halaman adalah Navigation, Introduction, About Me, Skills & Tools, Work Experience, Projects, Contact, dan Footer. Antarmuka dan konten tersedia dalam English dan Bahasa Indonesia. Desain Penpot dan revisi terakhir yang disetujui menjadi acuan visual.
 
 | Bagian | Kebutuhan utama |
 | --- | --- |
-| Navigation | Tautan ke section, penanda aktif, menu mobile yang dapat dibuka dan ditutup. |
+| Navigation | Tautan ke section, penanda aktif, menu mobile, dan pemilih bahasa EN/ID. |
 | Introduction | Logo ABW, peran profesional, dan CTA menuju Projects serta Contact. |
 | About Me | Ringkasan profesional yang menghubungkan pengembangan frontend, UI/UX, dan ketertarikan pada UX Research. |
 | Projects | Bento grid responsif, kategori berbentuk pill, serta detail proyek melalui modal. |
@@ -28,6 +28,8 @@ Urutan halaman adalah Navigation, Introduction, About Me, Skills & Tools, Work E
 | Footer | Logo, tahun hak cipta, dan tombol Back to top. |
 
 Modal proyek menampilkan judul, deskripsi, fitur, teknologi, dan gambar layout jika tersedia. Header dan footer memiliki pemisah dengan konten. Modal dapat ditutup melalui tombol dan Escape, dengan fokus kembali ke pemicu.
+
+English tersedia di `/` dan Bahasa Indonesia di `/id/`. URL menentukan bahasa tanpa pengalihan otomatis. Pemilih bahasa mempertahankan hash section dan mengganti entri history saat ini. Label aksesibel, tanggal, metadata sosial, serta halaman status mengikuti bahasa yang tersedia.
 
 ## 4. Arah visual dan responsif
 
@@ -61,6 +63,7 @@ Konten baru direncanakan dalam `profile.json`, `projects.json`, `experience.json
 5. Email, LinkedIn, GitHub, dan Back to top berfungsi. Aset serta font berhasil dimuat.
 6. Pemeriksaan tipe dan build statis berhasil, lalu hasil preview diperiksa sebelum dipublikasikan.
 7. Informasi yang dipublikasikan telah diverifikasi dan tidak memuat data rahasia.
+8. Kedua URL dapat dibuka langsung dengan bahasa, atribut `lang`, canonical, dan `hreflang` yang sesuai. Pemilih bahasa dapat digunakan dengan keyboard pada desktop dan mobile.
 
 ## 8. Keputusan yang masih terbuka
 

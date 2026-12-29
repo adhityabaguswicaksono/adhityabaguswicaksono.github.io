@@ -69,6 +69,22 @@ Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan
 
 ## 6. Otomasi Playwright
 
+### Pengujian multilingual
+
+| ID | Cakupan | Pemeriksaan |
+| --- | --- | --- |
+| I01 | Route dan bahasa | Memeriksa URL, atribut `lang`, dan profil. |
+| I02 | Pemilih bahasa | Memeriksa hash, menu mobile, dan penggantian entri history. |
+| I03 | Modal | Memeriksa teks dan label dialog Indonesia serta penutupan. |
+| I04 | SEO dan status | Memeriksa canonical, hreflang, Open Graph, dan maintenance. |
+| I05 | Layout dan fokus | Memeriksa lebar 320, 768, dan 1440 px, modal sempit, serta fokus keyboard. |
+
+Semua skenario browser berada di `tests/e2e/portfolio.spec.ts` dalam kelompok `Multilingual portfolio`.
+
+Sebelum rilis, periksa hasil `npm run build` untuk HTML kedua locale, metadata, halaman status, dan fallback `404.html`. Skenario browser dijalankan melalui `npm run test:e2e`.
+
+Build normal dan maintenance telah diperiksa secara lokal. Suite terakhir menghasilkan 29 tes lulus dan 1 dilewati menggunakan Chrome lokal. Hasil GitHub Actions perlu diperiksa setelah perubahan dikirim.
+
 Skenario di `tests/e2e/portfolio.spec.ts` berjalan pada Chromium desktop dan emulasi Pixel 7.
 
 | Area | Pemeriksaan otomatis |

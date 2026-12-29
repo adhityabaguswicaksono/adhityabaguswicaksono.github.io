@@ -53,11 +53,17 @@ Migrasikan portofolio lama ke SvelteKit secara bertahap. PRD.md menjadi acuan ru
 - Commit versi lama dan cara rollback tercatat.
 - Setelah deployment, periksa URL utama, aset, navigasi, modal, dan kontak. Jika gagal, kembalikan commit rilis yang bermasalah melalui revert dan jalankan workflow versi stabil.
 
-## Rencana lanjutan
+## Multilingual EN / ID
 
-- Pertimbangkan dukungan English dan Bahasa Indonesia. English tetap menjadi bahasa default yang diusulkan.
-- Jika disetujui, tambahkan pemilih bahasa EN / ID di navbar, terjemahkan seluruh section dan modal proyek, serta sesuaikan metadata SEO.
-- Siapkan dan tinjau kedua versi konten sebelum rilis. Implementasi dijadwalkan setelah keputusan pemilik.
+Implementasi dan verifikasi lokal selesai. Publikasi menunggu persetujuan konten dan hasil GitHub Actions setelah perubahan dikirim.
+
+1. Konten dasar tetap di `src/lib/data/`. Terjemahan Indonesia dipetakan menurut ID melalui `src/lib/i18n/content.ts` dan `content.id.json`. Teks UI bertipe berada di `messages.ts`.
+2. Route `/` dan `/id/` diprerender dengan komponen halaman bersama. URL menentukan locale. Atribut `lang` mengikuti route saat prerender dan navigasi client.
+3. Pemilih bahasa mempertahankan hash section dan memakai `goto(..., { replace: true })`. Menu mobile ditutup setelah pilihan berubah dan fokus keyboard dikembalikan ke kontrol navigasi.
+4. Metadata, canonical, Open Graph, Twitter Card, JSON-LD, dan sitemap mengikuti locale. Maintenance build-time tersedia untuk kedua bahasa. Fallback `404.html` menggunakan English.
+5. Jalankan `npm run check`, `npm run build`, dan `npm run test:e2e` sebelum rilis. Rincian skenario ada di TEST_PLAN.md.
+
+## Catatan implementasi lainnya
 
 ### Stabilitas lebar halaman
 

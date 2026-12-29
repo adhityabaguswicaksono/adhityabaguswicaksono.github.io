@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { useI18n } from '#lib/i18n/context';
+  const i18n = useI18n();
   import type { Project } from '#lib/types/portfolio';
   import Button from './Button.svelte';
   import IconButton from './IconButton.svelte';
@@ -65,20 +67,20 @@
     <div class="modal-content">
       <header>
         <h2 id={titleId}>{project.title}</h2>
-        <IconButton bind:element={closeButton} variant="ghost" size="m" icon="xmark" label="Close project details" onclick={requestClose} />
+        <IconButton bind:element={closeButton} variant="ghost" size="m" icon="xmark" label={i18n.messages.actions.closeProject} onclick={requestClose} />
       </header>
 
       <!-- The scrollable region needs keyboard focus. -->
       <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
-      <div class="details" role="region" aria-label="Project information" tabindex="0">
+      <div class="details" role="region" aria-label={i18n.messages.modal.information} tabindex="0">
         <section>
-          <h3>Overview</h3>
+          <h3>{i18n.messages.modal.overview}</h3>
           <p>{project.description}</p>
         </section>
 
         {#if project.features.length}
           <section>
-            <h3>Features</h3>
+            <h3>{i18n.messages.modal.features}</h3>
             <ul>
               {#each project.features as feature}
                 <li>{feature}</li>
@@ -88,7 +90,7 @@
         {/if}
 
         <section>
-          <h3>Layout</h3>
+          <h3>{i18n.messages.modal.layout}</h3>
           {#if project.layouts.length}
             <div class="layouts">
               {#each project.layouts as layout}
@@ -102,7 +104,7 @@
                 <circle cx="34" cy="13" r="3" fill="currentColor" />
                 <path d="M5 32 17 20l8 8 6-6 12 10Z" fill="currentColor" />
               </svg>
-              <span>Image placeholder</span>
+              <span>{i18n.messages.modal.placeholder}</span>
             </div>
           {/if}
           <p>{project.layoutDescription}</p>
@@ -110,14 +112,14 @@
 
         {#if project.technologies.length}
           <section>
-            <h3>Tools</h3>
+            <h3>{i18n.messages.modal.tools}</h3>
             <p>{project.technologies.join(', ')}</p>
           </section>
         {/if}
       </div>
 
       <footer>
-        <Button onclick={requestClose}>Close</Button>
+        <Button onclick={requestClose}>{i18n.messages.actions.close}</Button>
       </footer>
     </div>
   {/if}

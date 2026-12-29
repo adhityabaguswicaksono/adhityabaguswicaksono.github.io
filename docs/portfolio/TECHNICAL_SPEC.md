@@ -84,8 +84,11 @@ Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModa
 
 - Konfigurasi adapter-static dan prerender untuk rute utama. Build harus menghasilkan HTML dan aset statis tanpa kebutuhan server runtime.
 - Repository pengguna bernama `adhityabaguswicaksono.github.io`, sehingga target utama berada di root domain. Preview pada subpath memerlukan base path dan pemeriksaan URL aset.
-- Favicon ICO, SVG, PNG 32 dan 96 px serta Apple Touch Icon tersedia di `static/`. Kartu Open Graph dan Twitter memakai PNG 1200 × 630. Jalankan `npm run assets:social` untuk membuat ulang aset dari logo ABW.
+- Favicon ICO, SVG, PNG 32 dan 96 px serta Apple Touch Icon tersedia di `static/`. Kartu Open Graph dan Twitter memakai PNG 1200 × 630 yang disimpan di `static/`. Jalankan `node scripts/generate-social-assets.mjs` untuk membuat ulang aset.
 - Halaman memuat canonical, deskripsi, metadata sosial, dan JSON-LD ProfilePage. `robots.txt` dan `sitemap.xml` menunjuk ke domain produksi.
+- Route `/` dan `/id/` memiliki canonical dan metadata lokal masing-masing. Keduanya saling merujuk melalui `hreflang` dan tercantum di sitemap. Generator aset menghasilkan kartu sosial English dan Indonesia.
+- Locale ditentukan dari URL melalui `src/lib/i18n/locale.ts`. Pemilih bahasa menggunakan `goto` dengan opsi `replace: true` agar hash tetap terjaga tanpa menambah entri history.
+- Mode `VITE_MAINTENANCE_MODE=true` menampilkan halaman maintenance pada kedua route saat build. Hosting statis mengembalikan HTTP 200 untuk halaman tersebut. `404.html` berbahasa English menjadi fallback GitHub Pages untuk URL yang tidak ditemukan.
 - Gunakan npm dengan lockfile dan versi Node yang kompatibel dengan versi SvelteKit yang dipilih. Samakan versi lokal dan CI.
 - Workflow GitHub Actions menjalankan instalasi reproducible, pemeriksaan tipe, build, upload artefak, dan deployment Pages. Deployment production hanya dari branch yang disetujui.
 - Pertahankan riwayat versi lama. Rollback dilakukan dengan mengembalikan commit deployment yang terverifikasi dan menjalankan ulang workflow.

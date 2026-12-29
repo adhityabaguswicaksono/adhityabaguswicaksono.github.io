@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { useI18n, formatProjectLabel } from '#lib/i18n/context';
+  const i18n = useI18n();
   import type { Project } from '#lib/types/portfolio';
   import { projectCovers } from '#lib/project-covers';
   import CoverAccent from './CoverAccent.svelte';
@@ -21,7 +23,7 @@
 <article class="card">
   <div class="cover" style:--cover-start={cover.colors[0]} style:--cover-end={cover.colors[1]} aria-hidden="true">
     <div class="cover-text">
-      <span class="index">PORTFOLIO / {String(index + 1).padStart(2, '0')}</span>
+      <span class="index">{i18n.messages.projectCard.portfolio} / {String(index + 1).padStart(2, '0')}</span>
       <span class="brand">{cover.title}</span>
     </div>
     <CoverAccent variant={cover.accent} />
@@ -35,9 +37,9 @@
     </div>
     <div class="view">
       <Button variant="ghost" iconRight="arrow-right" ariaHaspopup="dialog"
-        ariaLabel="View project: {project.title}"
+        ariaLabel={formatProjectLabel(i18n.messages.actions.viewProjectLabel, project.title)}
         onclick={(event) => onOpen(project, event.currentTarget as HTMLButtonElement)}>
-        View project
+        {i18n.messages.actions.viewProject}
       </Button>
     </div>
   </div>

@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { useI18n } from '#lib/i18n/context';
+  const i18n = useI18n();
   import { reveal } from '#lib/motion/reveal';
   import Logo from '#lib/components/Logo.svelte';
   import type { PortfolioProfile } from '#lib/types/portfolio';
@@ -10,7 +12,7 @@
   <div class="about-content portfolio-container">
     <div class="heading" {@attach reveal}>
       <Logo variant="ink" width={100} alt="" />
-      <h2 id="about-title" class="type-about">About Me</h2>
+      <h2 id="about-title" class="type-about">{i18n.messages.sections.about}</h2>
     </div>
 
     <div class="copy" style:--reveal-delay="80ms" {@attach reveal}>

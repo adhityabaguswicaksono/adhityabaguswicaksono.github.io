@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { useI18n } from '#lib/i18n/context';
+  const i18n = useI18n();
   import { reveal } from '#lib/motion/reveal';
   import Logo from '#lib/components/Logo.svelte';
   import Pill from '#lib/components/Pill.svelte';
@@ -11,7 +13,7 @@
   <div class="portfolio-container">
     <div class="heading" {@attach reveal}>
       <Logo variant="ink" width={100} alt="" />
-      <h2 id="skills-title">Skills &amp; Tools</h2>
+      <h2 id="skills-title">{i18n.messages.sections.skills}</h2>
     </div>
 
     <div class="groups">
