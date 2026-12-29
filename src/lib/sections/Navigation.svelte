@@ -3,7 +3,7 @@
   import { fly } from 'svelte/transition';
   import { prefersReducedMotion } from 'svelte/motion';
   import { cubicOut } from 'svelte/easing';
-  import Icon from '#lib/components/Icon.svelte';
+  import IconButton from '#lib/components/IconButton.svelte';
   import Logo from '#lib/components/Logo.svelte';
 
   const destinations = [
@@ -177,17 +177,12 @@
       <span class="nav-indicator" aria-hidden="true"></span>
     </nav>
 
-    <button
-      bind:this={menuButton}
-      type="button"
-      class="menu-toggle"
-      aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-      aria-expanded={menuOpen}
-      aria-controls="mobile-navigation"
-      onclick={() => { menuOpen = !menuOpen; }}
-    >
-      <Icon name={menuOpen ? 'xmark' : 'bars'} size={menuOpen ? 20 : 24} />
-    </button>
+    <div class="menu-toggle">
+      <IconButton bind:element={menuButton} variant="ghost" size="m" icon={menuOpen ? 'xmark' : 'bars'}
+        label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+        expanded={menuOpen} controls="mobile-navigation"
+        onclick={() => { menuOpen = !menuOpen; }} />
+    </div>
   </div>
   <div class="brand-accent"></div>
 
@@ -314,20 +309,7 @@
 
   @media (max-width: 767px) {
     .desktop-links { display: none; }
-    .menu-toggle {
-      display: grid;
-      width: 44px;
-      height: 44px;
-      place-items: center;
-      padding: 0;
-      border: 0;
-      border-radius: var(--radius-control);
-      background: transparent;
-      transition: color var(--motion-duration) var(--motion-easing);
-      cursor: pointer;
-    }
-    .menu-toggle:hover { color: var(--color-primary); }
-    .menu-toggle:active { color: var(--color-action-active); }
+    .menu-toggle { display: flex; }
     .mobile-panel {
       position: fixed;
       inset: var(--navigation-height) 0 0;

@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Project } from '#lib/types/portfolio';
   import Button from './Button.svelte';
-  import Icon from './Icon.svelte';
+  import IconButton from './IconButton.svelte';
 
   let { project, onClose, returnFocus = null }: {
     project: Project | null;
@@ -65,9 +65,7 @@
     <div class="modal-content">
       <header>
         <h2 id={titleId}>{project.title}</h2>
-        <button bind:this={closeButton} type="button" class="close-icon" aria-label="Close project details" onclick={requestClose}>
-          <Icon name="xmark" size={20} />
-        </button>
+        <IconButton bind:element={closeButton} variant="ghost" size="m" icon="xmark" label="Close project details" onclick={requestClose} />
       </header>
 
       <!-- The scrollable region needs keyboard focus. -->
@@ -186,20 +184,6 @@
 
   h2 { font-size: var(--font-size-modal); font-weight: 700; line-height: 1.2; }
   h3 { color: var(--color-primary); font-size: 1rem; font-weight: 600; line-height: 1.2; }
-  .close-icon {
-    display: grid;
-    flex: none;
-    width: 44px;
-    height: 44px;
-    place-items: center;
-    margin: -8px -8px 0 0;
-    border: 0;
-    border-radius: var(--radius-control);
-    background: transparent;
-    cursor: pointer;
-  }
-
-  .close-icon:hover { background: var(--color-surface-ice); }
   .details {
     display: grid;
     min-height: 0;

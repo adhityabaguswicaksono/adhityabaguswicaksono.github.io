@@ -3,6 +3,7 @@
   import type { Project } from '#lib/types/portfolio';
   import Button from './Button.svelte';
   import Icon from './Icon.svelte';
+  import IconButton from './IconButton.svelte';
   import Logo from './Logo.svelte';
   import Pill from './Pill.svelte';
   import ProjectCard from './ProjectCard.svelte';
@@ -25,6 +26,12 @@
     <Icon name="arrow-up" />
     <Icon name="linkedin-in" />
     <Icon name="envelope" />
+  </div>
+  <div class="samples">
+    <IconButton icon="arrow-right" label="Primary icon button" variant="primary" size="s" />
+    <IconButton icon="arrow-right" label="Secondary icon button" variant="secondary" />
+    <IconButton icon="arrow-right" label="Ghost icon button" size="l" />
+    <IconButton icon="arrow-right" label="Disabled icon button" disabled />
   </div>
   <div class="samples">
     <Button size="lg" iconRight="arrow-right">Primary</Button>

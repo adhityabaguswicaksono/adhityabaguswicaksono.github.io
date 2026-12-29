@@ -37,6 +37,7 @@ test('mobile menu opens, closes and restores scrolling', async ({ page, isMobile
   const toggle = page.getByRole('button', { name: 'Open navigation menu' });
   await toggle.click();
   await expect(page.getByRole('button', { name: 'Close navigation menu' })).toHaveAttribute('aria-expanded', 'true');
+  await expect(page.getByRole('button', { name: 'Close navigation menu' }).locator('svg')).toHaveAttribute('width', '16');
   await expect(page.getByRole('navigation', { name: 'Mobile navigation' })).toBeVisible();
   await expect.poll(() => page.evaluate(() => document.body.style.overflow)).toBe('hidden');
   await page.keyboard.press('Escape');
@@ -53,6 +54,8 @@ test('project dialog opens, keeps header and footer fixed, and restores focus', 
   await expect(dialog).toBeVisible();
   await dialog.evaluate((element) => Promise.all(element.getAnimations().map((animation) => animation.finished)));
   await expect(dialog.getByRole('button', { name: 'Close project details' })).toBeFocused();
+  await expect(dialog.getByRole('button', { name: 'Close project details' })).toHaveCSS('width', '48px');
+  await expect(dialog.getByRole('button', { name: 'Close project details' }).locator('svg')).toHaveAttribute('width', '16');
   const details = dialog.getByRole('region', { name: 'Project information' });
   const header = dialog.getByRole('heading', { level: 2 });
   const footer = dialog.getByRole('button', { name: 'Close', exact: true });
@@ -108,4 +111,26 @@ test('reduced motion keeps content available and closes dialogs immediately', as
   await expect(page.getByRole('dialog')).toHaveCSS('animation-name', 'none');
   await page.keyboard.press('Escape');
   await expect(page.getByRole('dialog')).toBeHidden();
+});
+
+test('icon buttons use square sizes and share button states', async ({ page, isMobile }) => {
+  await page.goto('/?components');
+  const iconButton = page.getByRole('button', { name: 'Ghost icon button' });
+  await expect(iconButton).toBeVisible();
+  const bounds = await iconButton.boundingBox();
+  expect(bounds?.width).toBe(56);
+  expect(bounds?.height).toBe(56);
+  await expect(iconButton.locator('svg')).toHaveAttribute('width', '24');
+  await expect(page.getByRole('button', { name: 'Disabled icon button' })).toBeDisabled();
+  if (!isMobile) {
+    const button = page.getByRole('button', { name: 'Ghost', exact: true });
+    await button.hover();
+    await expect(button).toHaveCSS('color', 'rgb(16, 83, 196)');
+    const hoverColor = await button.evaluate((element) => getComputedStyle(element).color);
+    await iconButton.hover();
+    await expect(iconButton).toHaveCSS('color', hoverColor);
+    await page.mouse.down();
+    await expect(iconButton).toHaveCSS('transform', 'matrix(0.97, 0, 0, 0.97, 0, 0)');
+    await page.mouse.up();
+  }
 });

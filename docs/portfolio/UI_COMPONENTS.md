@@ -8,6 +8,7 @@ Referensi visual utama adalah halaman **02 UI Components** dan **06 Projects** d
 | --- | --- |
 | `Logo` | Varian blue, white, dan ink dari ekspor Penpot. Gunakan `alt=""` untuk logo dekoratif. |
 | `Icon` | Ikon SVG dengan warna mengikuti teks. Isi `label` jika ikon menyampaikan informasi sendiri. |
+| `IconButton` | Tombol ikon persegi dengan varian Primary, Secondary, Ghost dan ukuran S 40, M 48, L 56 px. Ikon S/M 16 px dan L 24 px. Label aksesibel wajib diisi. Dipakai untuk menu navigasi dan penutup modal. |
 | `Button` | Varian primary, secondary, inverse, dan ghost. Mendukung ukuran, ikon kiri/kanan independen, tautan, dan state disabled. |
 | `Pill` | Category untuk kategori proyek dan skill untuk teknologi atau keterampilan. |
 | `ProjectCard` | Menerima proyek, indeks berbasis nol, dan callback `onOpen` beserta tombol pemicu. |
@@ -17,6 +18,8 @@ Referensi visual utama adalah halaman **02 UI Components** dan **06 Projects** d
 Modal menggunakan dialog native untuk pengelolaan fokus dan Escape. Saat ditutup, fokus kembali ke tombol pemicu. Layout yang belum tersedia ditampilkan sebagai placeholder.
 
 `Button` memakai `iconLeft` dan `iconRight` dengan nama dari `IconName`. Keduanya opsional dan dapat dipakai bersamaan. Ikon berukuran 16 px pada semua ukuran tombol. Lebar tombol mengikuti konten, padding horizontal 12 px untuk tombol berbingkai, dan jarak ikon ke teks 8 px. Ghost tampil tanpa kotak dan padding visual. Area klik diperluas secara vertikal tanpa mengubah tata letak. Aksi View project memakai ghost dengan Arrow Right di kanan. Email, LinkedIn, dan GitHub memakai ikon di kiri.
+
+`IconButton` mengikuti perilaku `Button` untuk warna varian, hover, pressed, disabled, transisi, dan fokus keyboard. Efek skala saat ditekan mengikuti preferensi reduced motion.
 
 Gunakan `href` untuk tautan dan `onclick` untuk aksi. `replaceState` mengganti entri riwayat SvelteKit pada tautan. `ariaLabel` dan `ariaHaspopup` tersedia untuk aksi yang memerlukan nama atau informasi dialog aksesibel. Back to Top di Footer memakai Ghost dengan Arrow Up di kanan.
 
