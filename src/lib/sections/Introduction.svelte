@@ -74,8 +74,6 @@
     margin-top: var(--space-4);
   }
 
-  .actions :global(.control) { min-width: 148px; }
-
   @media (min-width: 768px) {
     .introduction {
       --brand-grid-size: 32px;
