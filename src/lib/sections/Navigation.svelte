@@ -19,6 +19,7 @@
 
   let active = $state<Destination>('home');
   let menuOpen = $state(false);
+  let ready = $state(false);
   let menuButton = $state<HTMLButtonElement>();
   let mobilePanel = $state<HTMLDivElement>();
 
@@ -93,6 +94,7 @@
   }
 
   onMount(() => {
+    ready = true;
     let frame = 0;
     const desktop = window.matchMedia('(min-width: 768px)');
 
@@ -160,7 +162,7 @@
 {/snippet}
 
 <a class="skip-link" href="#home" data-sveltekit-replacestate>Skip to content</a>
-<header class="navigation">
+<header class="navigation" data-navigation-ready={ready}>
   <div class="navigation-main portfolio-container">
     <a class="logo-link" href="#home" data-sveltekit-replacestate aria-label="ABW home" onclick={selectDestination}>
       <Logo width={96} alt="" />

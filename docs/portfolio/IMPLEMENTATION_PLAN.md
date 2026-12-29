@@ -79,9 +79,9 @@ Migrasikan portofolio lama ke SvelteKit secara bertahap. PRD.md menjadi acuan ru
 
 ### Pengujian Playwright
 
-- Tambahkan Playwright untuk pengujian browser otomatis pada desktop dan mobile.
-- Prioritaskan navigasi, menu mobile, modal proyek, Back to Top, animasi, dan kestabilan lebar halaman saat modal terbuka.
-- Jalankan pengujian di GitHub Actions setelah konfigurasi dan skenario disepakati.
+- Playwright tersedia dengan proyek Chromium desktop dan emulasi Pixel 7.
+- Skenario mencakup navigasi, menu mobile, modal proyek, Back to Top, animasi, reduced motion, dan kestabilan lebar halaman.
+- Workflow Playwright berjalan pada pull request ke main, push ke main atau feature/portfolio-redesign, serta pemicu manual. Lihat TEST_PLAN.md untuk cara menjalankan dan membaca laporan.
 
 ### Tombol GitHub di Contact
 

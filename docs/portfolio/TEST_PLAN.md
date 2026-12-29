@@ -67,6 +67,21 @@ Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan
 | B03 | Sajikan hasil build melalui server statis lokal. | Halaman, font, gambar, dan interaksi berfungsi. |
 | B04 | Jalankan workflow Pages setelah rilis disetujui. | Deployment berhasil dan URL utama menampilkan versi yang diharapkan. |
 
-## 6. Kriteria rilis
+## 6. Otomasi Playwright
+
+Skenario di `tests/e2e/portfolio.spec.ts` berjalan pada Chromium desktop dan emulasi Pixel 7.
+
+| Area | Pemeriksaan otomatis |
+| --- | --- |
+| Navigasi | Tautan menuju section, hash, dan penanda aktif. |
+| Menu mobile | Buka, tutup dengan Escape, fokus kembali, dan scroll dipulihkan. |
+| Modal proyek | Fokus awal dan kembali ke pemicu, penutupan, serta header tetap saat isi digulir. |
+| Lebar halaman | Lebar viewport, body, dan navbar sebelum, selama, serta setelah modal. |
+| Back to Top | Kembali ke Introduction. |
+| Animasi | Reveal saat masuk viewport dan dukungan reduced motion. |
+
+Jalankan `npm ci`, lalu `npx playwright install chromium` dan `npm run test:e2e`. Gunakan `npm run test:e2e:ui` untuk mode interaktif. Workflow `playwright.yml` memasang dependensi browser dan mengunggah laporan HTML sebagai artifact. Buka laporan yang diunduh dengan `npx playwright show-report`.
+
+## 7. Kriteria rilis
 
 Semua skenario fungsi utama, aksesibilitas keyboard, validasi konten, dan build harus lulus. Catat masalah visual yang tersisa beserta dampaknya untuk ditinjau pemilik. Jika deployment gagal, gunakan commit stabil sebelumnya sesuai TECHNICAL_SPEC.md.
