@@ -1,0 +1,73 @@
+# Content Specification — ABW Portfolio
+
+## 1. Tujuan
+
+Menetapkan sumber, struktur, dan aturan konten untuk satu halaman portofolio. Seluruh teks antarmuka menggunakan bahasa Inggris. Data disimpan dalam JSON di `src/lib/data/` dan diimpor saat build.
+
+## 2. Pemetaan konten
+
+| Section | Sumber | Berkas | Status |
+| --- | --- | --- | --- |
+| Navigation | Urutan section pada PRD | Konfigurasi navigasi di komponen | Siap dirancang |
+| Introduction | Identitas dan peran dari desain | profile.json | Verifikasi teks final |
+| About Me | Ringkasan profesional yang diberikan pemilik | profile.json | Adaptasi bahasa Inggris |
+| Projects | Inventaris lama dan PDF proyek yang diberikan | projects.json | Isi PDF dan izin visual perlu diverifikasi |
+| Work Experience | data/index.js dan riwayat terbaru dari pemilik | experience.json | Data lama perlu diperbarui |
+| Skills & Tools | Daftar yang disetujui pada desain | skills.json | Verifikasi daftar final |
+| Contact | Email dan LinkedIn milik pemilik | profile.json | Verifikasi alamat |
+| Footer | Identitas ABW dan tahun saat ini | profile.json dan tahun saat render | Tidak memerlukan data tambahan |
+
+Logo, ikon SVG, dan gambar disimpan sebagai aset. Catat sumber dan izin setiap gambar sebelum publikasi.
+
+## 3. Skema data
+
+### profile.json
+
+| Field | Tipe | Aturan |
+| --- | --- | --- |
+| name | string | Nama lengkap |
+| roles | string[] | Peran profesional untuk Introduction |
+| about | string[] | Paragraf About dalam bahasa Inggris |
+| email | string | Alamat email yang disetujui untuk publikasi |
+| linkedin | string | URL HTTPS profil LinkedIn |
+| logo | string | Path aset SVG lokal |
+
+### projects.json
+
+Array proyek. Setiap objek memuat `id`, `title`, `categories`, `role`, `description`, `features`, `technologies`, `cover`, dan `layouts`. `id` berupa slug unik. Kategori, fitur, teknologi, dan layout berupa array. Setiap layout berisi `src` dan `alt`. Cover berisi `src` dan `alt`. URL proyek bersifat opsional dan hanya ditampilkan jika valid serta boleh dipublikasikan.
+
+Contoh berikut hanya untuk menguji struktur data.
+
+```json
+[
+  {
+    "id": "example-project",
+    "title": "Example Project",
+    "categories": ["Front End"],
+    "role": "Front End Developer",
+    "description": "An example responsive interface.",
+    "features": ["Responsive layout"],
+    "technologies": ["SvelteKit"],
+    "cover": { "src": "/images/placeholder.webp", "alt": "Project cover placeholder" },
+    "layouts": []
+  }
+]
+```
+
+Gunakan hingga 10 entri sesuai rancangan awal bila materi nyata tersedia. Jangan membuat proyek atau pencapaian untuk memenuhi jumlah tersebut. Untuk preview, gambar placeholder harus ditandai. Modal menampilkan data proyek yang dipilih, termasuk deskripsi, fitur, teknologi, dan layout yang tersedia.
+
+### experience.json
+
+Array dengan `id`, `company`, `role`, `startDate`, `endDate`, `highlights`, dan `technologies`. Gunakan format YYYY-MM untuk tanggal dan null untuk pekerjaan yang masih berlangsung. Urutkan terbaru terlebih dahulu. Isi highlights hanya berdasarkan kontribusi yang terverifikasi.
+
+### skills.json
+
+Array kelompok dengan `id`, `label`, dan `items` berupa array string. Kelompok sesuai Penpot meliputi Languages, Frameworks, UI Libraries, Runtime, Design & Version Control, Build Tools, Development Skills, Design Skills, dan Project Management Tools. Tampilkan nama sebagai pill yang dapat berpindah baris. Svelte, Penpot, Chakra UI, Git, Plane, Trello, dan Jira termasuk daftar yang diminta. Electron, Docusaurus, Next.js, GitHub, MongoDB, SQL, dan jQuery dikecualikan dari daftar tampilan awal.
+
+## 4. Validasi dan publikasi
+
+- Pastikan ID unik, field wajib terisi, tanggal valid, dan tanggal akhir tidak mendahului tanggal awal.
+- Periksa keberadaan aset, teks alternatif, dan URL. Jangan render tautan kosong.
+- Gunakan data lama sebagai inventaris. Verifikasi peran, periode, dan kontribusi bersama pemilik.
+- Jangan memasukkan data rahasia perusahaan, data pribadi pihak lain, atau metrik tanpa bukti.
+- Perubahan JSON memerlukan build dan deployment baru agar tampil di situs.

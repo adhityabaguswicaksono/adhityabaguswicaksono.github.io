@@ -1,0 +1,22 @@
+# Dokumentasi portofolio ABW
+
+## Acuan kerja
+
+- Penpot ABW Portfolio — Design System adalah acuan visual final untuk komposisi, token, ukuran, dan state.
+- PRD.md menetapkan lingkup dan urutan section.
+- DESIGN.md mencatat token dan arah visual Penpot.
+- DESIGN_PLAN.md dan DESIGN_REVIEW.md mengatur handoff serta review desain.
+- TECHNICAL_SPEC.md menetapkan SvelteKit, TypeScript, CSS, JSON, dan adapter-static.
+- CONTENT_SPEC.md mengatur skema data dan publikasi.
+- IMPLEMENTATION_PLAN.md mengatur tahapan migrasi. TEST_PLAN.md mengatur verifikasi dan rilis.
+
+Inventaris awal dan referensi commit tersedia di [PREPARATION.md](PREPARATION.md).
+
+## Keputusan penyelarasan
+
+- Urutan section mengikuti PRD dan halaman Penpot. About Me mendahului Projects.
+- Introduction dan Contact rata tengah dengan gradien gelap dan grid putih 10%.
+- Projects memakai bento dan modal. Skills memakai kartu kelompok dan pill.
+- Token dan ukuran mengikuti frame Penpot final. Jika ada perubahan desain, perbarui DESIGN.md dan catat temuan di DESIGN_REVIEW.md.
+- Konten dan izin aset yang belum terverifikasi perlu dikonfirmasi sebelum publikasi.
+- Branch pengembangan adalah feature/portfolio-redesign.

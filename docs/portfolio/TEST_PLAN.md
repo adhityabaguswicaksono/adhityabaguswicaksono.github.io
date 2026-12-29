@@ -1,0 +1,54 @@
+# Test Plan — ABW Portfolio
+
+## 1. Tujuan dan lingkungan
+
+Memverifikasi kriteria penerimaan PRD.md, kesesuaian Penpot, validitas konten, dan kesiapan deployment statis. Pengujian dilakukan pada preview lokal dan hasil build statis. Ulangi pemeriksaan utama pada GitHub Pages setelah rilis.
+
+Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan Firefox bila tersedia, dengan keyboard dan pointer. Catat browser, ukuran layar, commit, hasil, dan bukti saat menemukan masalah.
+
+## 2. Skenario visual
+
+| ID | Langkah | Hasil yang diharapkan |
+| --- | --- | --- |
+| V01 | Buka halaman pada setiap viewport. | Tidak ada scroll horizontal, teks terpotong, atau elemen bertumpuk. |
+| V02 | Bandingkan Introduction dan Contact dengan Penpot. | Outfit, logo, gradient, serta grid putih opacity 10% sesuai token. |
+| V03 | Periksa Navigation dan Footer. | Latar membentang ke tepi layar. Border navbar di bawah dan footer di atas. |
+| V04 | Periksa Projects pada semua ukuran. | Bento menyesuaikan lebar, kartu mengikuti konten, dan pills dapat wrap. |
+| V05 | Buka modal proyek. | Header, konten, dan footer terpisah dengan border pada batas yang benar. Gambar tidak terdistorsi. |
+| V06 | Periksa About, Work Experience, dan Skills & Tools. | Urutan benar, token konsisten, dan daftar terbaca di mobile. |
+
+## 3. Skenario interaksi
+
+| ID | Langkah | Hasil yang diharapkan |
+| --- | --- | --- |
+| F01 | Pilih setiap tautan navigasi lalu scroll manual. | Section tujuan terbuka dan penanda aktif mengikuti posisi. |
+| F02 | Buka menu mobile, pilih tujuan, lalu buka dan tutup dengan tombol atau Escape. | Menu menutup sesuai aksi dan tidak menampilkan footer tambahan. |
+| F03 | Buka kartu proyek pertama dan kartu lain. | Judul, deskripsi, fitur, teknologi, dan gambar sesuai proyek yang dipilih. |
+| F04 | Tutup modal melalui tombol dan Escape. | Modal tertutup, scroll kembali normal, dan fokus kembali ke pemicu. |
+| F05 | Pilih email, LinkedIn, dan Back to top. | Email membuka handler mailto, LinkedIn menuju profil yang benar, dan halaman kembali ke atas. |
+| F06 | Periksa proyek tanpa gambar layout atau URL. | Tampilan tetap rapi dan tidak ada tautan kosong atau rusak. |
+
+## 4. Aksesibilitas
+
+- A01. Navigasikan dengan Tab dan Shift+Tab. Fokus terlihat dan urutannya masuk akal.
+- A02. Saat modal terbuka, fokus berada di dalam dialog dan tidak berpindah ke latar.
+- A03. Tombol ikon memiliki nama aksesibel. Menu mengumumkan state terbuka dan tertutup.
+- A04. Periksa heading, landmark, bahasa dokumen, serta teks alternatif gambar.
+- A05. Periksa kontras teks normal minimal 4,5:1 dan teks besar minimal 3:1. Penanda aktif juga terbaca tanpa bergantung pada warna.
+- A06. Aktifkan reduced motion. Transisi yang tidak penting berkurang atau dinonaktifkan.
+
+## 5. Data dan build
+
+| ID | Pemeriksaan | Hasil yang diharapkan |
+| --- | --- | --- |
+| D01 | Validasi seluruh JSON. | Field wajib tersedia, ID unik, tanggal valid dan berurutan. |
+| D02 | Periksa seluruh aset dan URL. | File tersedia, alt sesuai, dan tautan yang ditampilkan valid. |
+| D03 | Tinjau konten bersama pemilik. | Peran, periode, kontribusi, dan izin gambar terverifikasi. Tidak ada data rahasia. |
+| B01 | Jalankan pemeriksaan tipe dan lint yang dikonfigurasi. | Tidak ada error yang menghalangi build. |
+| B02 | Jalankan build dengan adapter-static. | HTML dan aset dihasilkan tanpa server runtime. |
+| B03 | Sajikan hasil build melalui server statis lokal. | Halaman, font, gambar, dan interaksi berfungsi. |
+| B04 | Jalankan workflow Pages setelah rilis disetujui. | Deployment berhasil dan URL utama menampilkan versi yang diharapkan. |
+
+## 6. Kriteria rilis
+
+Semua skenario fungsi utama, aksesibilitas keyboard, validasi konten, dan build harus lulus. Catat masalah visual yang tersisa beserta dampaknya untuk ditinjau pemilik. Jika deployment gagal, gunakan commit stabil sebelumnya sesuai TECHNICAL_SPEC.md.

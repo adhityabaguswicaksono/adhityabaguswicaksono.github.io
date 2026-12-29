@@ -1,0 +1,74 @@
+# Technical Specification — ABW Portfolio
+
+## 1. Keputusan teknis
+
+Gunakan SvelteKit, TypeScript, Vite, CSS, dan JSON lokal. Output berupa situs statis untuk GitHub Pages. Tidak ada database, autentikasi, CMS, atau server aplikasi saat runtime. Detail proyek dibuka dalam modal di halaman yang sama.
+
+Gunakan `@sveltejs/adapter-static` dan prerender halaman utama. Konfigurasi mengikuti versi SvelteKit yang terpasang. Pertahankan rendering HTML dan hidrasi untuk interaksi. Dokumentasi resmi tersedia di https://svelte.dev/docs/kit/adapter-static dan https://svelte.dev/docs/kit/page-options.
+
+## 2. Struktur target
+
+```text
+src/
+  routes/
+    +layout.svelte
+    +layout.ts
+    +page.svelte
+  lib/
+    components/
+    sections/
+    data/
+      profile.json
+      projects.json
+      experience.json
+      skills.json
+    types/
+    styles/
+      tokens.css
+      global.css
+static/
+  images/
+  logos/
+  icons/
+  fonts/
+docs/
+.github/workflows/
+```
+
+Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModal. Section meliputi Navigation, Introduction, About, Projects, WorkExperience, SkillsTools, Contact, dan Footer. Nama folder dapat disesuaikan selama tanggung jawab tetap jelas.
+
+## 3. Data dan rendering
+
+- Impor JSON saat build dan definisikan tipe TypeScript yang sesuai dengan CONTENT_SPEC.md.
+- Render section dari `+page.svelte` dengan ID stabil untuk tautan hash.
+- Render kartu, pengalaman, dan kelompok skills dari array. Gunakan ID stabil untuk daftar dinamis.
+- Hindari akses `window`, `document`, atau observer saat prerender. Inisialisasi di browser melalui lifecycle yang sesuai dan bersihkan listener ketika komponen dilepas.
+- Semua data yang masuk ke hasil build dapat diakses publik.
+
+## 4. Tampilan
+
+- Simpan token warna, gradient, font Outfit, spacing, radius, dan border di CSS variables sesuai DESIGN.md dan frame Penpot final.
+- Gunakan CSS Grid untuk bento dan Flexbox untuk kelompok konten serta pills yang wrap.
+- Gunakan SVG dari sumber yang disetujui untuk ikon dan logo. Simpan atribusi atau lisensi yang diperlukan.
+- Button mendukung primary, secondary, dan ghost, dengan ukuran serta ikon opsional. Ghost pada aksi kartu tidak memakai padding visual tambahan. Pastikan area interaksi tetap memadai.
+- Grid putih pada Introduction dan Contact memakai opacity 10%. Hindari perubahan token tanpa pemeriksaan terhadap Penpot.
+
+## 5. Interaksi dan aksesibilitas
+
+- Navigation memakai anchor section dan penanda aktif berdasarkan posisi scroll. Gunakan `aria-current` sesuai keadaan dan penanda visual selain warna.
+- Menu mobile memiliki tombol berlabel aksesibel, `aria-expanded`, dan `aria-controls`. Tutup saat tujuan dipilih atau Escape ditekan. Jangan tambahkan footer pada panel.
+- Modal menerima proyek yang dipilih. Gunakan elemen dialog native atau pola dialog aksesibel yang setara. Kelola fokus, Escape, penguncian scroll bila diperlukan, serta pengembalian fokus ke pemicu.
+- Gunakan heading berurutan, landmark, fokus terlihat, teks alternatif, serta dukungan reduced motion.
+- Tautan email memakai mailto. Tautan LinkedIn mengarah ke URL HTTPS yang terverifikasi. Back to top menuju awal halaman.
+
+## 6. Build dan deployment
+
+- Konfigurasi adapter-static dan prerender untuk rute utama. Build harus menghasilkan HTML dan aset statis tanpa kebutuhan server runtime.
+- Repository pengguna bernama `adhityabaguswicaksono.github.io`, sehingga target utama berada di root domain. Preview pada subpath memerlukan base path dan pemeriksaan URL aset.
+- Gunakan npm dengan lockfile dan versi Node yang kompatibel dengan versi SvelteKit yang dipilih. Samakan versi lokal dan CI.
+- Workflow GitHub Actions menjalankan instalasi reproducible, pemeriksaan tipe, build, upload artefak, dan deployment Pages. Deployment production hanya dari branch yang disetujui.
+- Pertahankan riwayat versi lama. Rollback dilakukan dengan mengembalikan commit deployment yang terverifikasi dan menjalankan ulang workflow.
+
+## 7. Batas migrasi
+
+Repo lama memakai Next.js, React, Tailwind, dan workflow Next.js. Simpan versi lama dalam riwayat Git. Migrasi kode dilakukan pada branch terpisah. Jangan menjalankan workflow deployment baru ke production sebelum preview disetujui.
