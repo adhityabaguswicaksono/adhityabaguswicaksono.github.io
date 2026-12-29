@@ -82,6 +82,8 @@ Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModa
 
 - Konfigurasi adapter-static dan prerender untuk rute utama. Build harus menghasilkan HTML dan aset statis tanpa kebutuhan server runtime.
 - Repository pengguna bernama `adhityabaguswicaksono.github.io`, sehingga target utama berada di root domain. Preview pada subpath memerlukan base path dan pemeriksaan URL aset.
+- Favicon SVG dan PNG serta Apple Touch Icon tersedia di `static/`. Kartu Open Graph dan Twitter memakai PNG 1200 × 630. Jalankan `npm run assets:social` untuk membuat ulang aset dari logo ABW.
+- Halaman memuat canonical, deskripsi, metadata sosial, dan JSON-LD ProfilePage. `robots.txt` dan `sitemap.xml` menunjuk ke domain produksi.
 - Gunakan npm dengan lockfile dan versi Node yang kompatibel dengan versi SvelteKit yang dipilih. Samakan versi lokal dan CI.
 - Workflow GitHub Actions menjalankan instalasi reproducible, pemeriksaan tipe, build, upload artefak, dan deployment Pages. Deployment production hanya dari branch yang disetujui.
 - Pertahankan riwayat versi lama. Rollback dilakukan dengan mengembalikan commit deployment yang terverifikasi dan menjalankan ulang workflow.
