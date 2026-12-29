@@ -12,7 +12,7 @@ Menetapkan sumber, struktur, dan aturan konten untuk satu halaman portofolio. Se
 | Introduction | Identitas dan peran dari desain | profile.json | Verifikasi teks final |
 | About Me | Ringkasan profesional yang diberikan pemilik | profile.json | Adaptasi bahasa Inggris, mencantumkan Figma dan Penpot |
 | Projects | Inventaris lama dan PDF proyek yang diberikan | projects.json | Isi PDF dan izin visual perlu diverifikasi |
-| Work Experience | data/index.js dan riwayat terbaru dari pemilik | experience.json | Data lama perlu diperbarui |
+| Work Experience | Riwayat kerja yang diberikan pemilik | experience.json | Periksa pembaruan riwayat bersama pemilik |
 | Skills & Tools | Daftar yang disetujui pada desain | skills.json | Verifikasi daftar final |
 | Contact | Email dan LinkedIn milik pemilik | profile.json | Verifikasi alamat |
 | Footer | Identitas ABW dan tahun saat ini | profile.json dan tahun saat render | Tidak memerlukan data tambahan |

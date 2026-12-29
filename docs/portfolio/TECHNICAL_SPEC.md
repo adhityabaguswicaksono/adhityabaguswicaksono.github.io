@@ -91,4 +91,4 @@ Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModa
 
 ## 7. Batas migrasi
 
-Repo lama memakai Next.js, React, Tailwind, dan workflow Next.js. Simpan versi lama dalam riwayat Git. Migrasi kode dilakukan pada branch terpisah. Jangan menjalankan workflow deployment baru ke production sebelum preview disetujui.
+Versi Next.js, React, dan Tailwind tersedia dalam riwayat Git. Kode aktif memakai SvelteKit dengan aset di `static/` dan workflow Pages di `.github/workflows/pages.yml`. Deployment production dilakukan setelah preview disetujui.

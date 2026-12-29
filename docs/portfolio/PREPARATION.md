@@ -1,11 +1,13 @@
 # Persiapan migrasi portofolio
 
+Dokumen ini mencatat inventaris sebelum migrasi. File Next.js dan aset lama sudah dibersihkan dari branch aktif. Riwayat Git menyimpan sumber awal pada commit yang tercatat di bawah.
+
 ## Referensi Git
 
 - Branch pengembangan `feature/portfolio-redesign`.
 - Commit awal dan `main` lokal `9d955ea74bbd72e621dba1413239d014b7491cba` (Minor Update - Data and Font Package).
 - `main` tercatat mengikuti `origin/main` pada pemeriksaan lokal. Commit ini menjadi acuan pemulihan versi lama.
-- Workflow `.github/workflows/nextjs.yml` menerbitkan Next.js dari main atau melalui pemicu manual. Pertahankan selama migrasi. Ganti saat rilis disetujui dan pastikan hanya satu workflow menerbitkan Pages.
+- Workflow aktif berada di `.github/workflows/pages.yml` dan membangun SvelteKit untuk GitHub Pages.
 
 ## Inventaris sumber
 

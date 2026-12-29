@@ -40,7 +40,7 @@ Modal proyek menampilkan judul, deskripsi, fitur, teknologi, dan gambar layout j
 
 ## 5. Konten dan sumber
 
-Konten lama di `data/index.js` dan aset `public/picture/` dapat dipakai sebagai inventaris awal. Data lama perlu diverifikasi sebelum diterbitkan. PDF proyek yang diberikan menjadi referensi setelah detailnya dapat dibaca dan materi publikasinya disetujui.
+Inventaris versi lama tercatat di [PREPARATION.md](PREPARATION.md) dan tersedia dalam riwayat Git. Konten aktif berada di `src/lib/data/`. Data perlu diverifikasi sebelum diterbitkan. PDF proyek menjadi referensi setelah detail dan izin publikasinya dikonfirmasi.
 
 Konten baru direncanakan dalam `profile.json`, `projects.json`, `experience.json`, dan `skills.json`. Isi proyek yang belum diketahui tetap ditandai untuk dilengkapi. Jangan mengarang hasil, metrik, tanggal, tautan, atau kontribusi. Gunakan placeholder gambar bila diperlukan dan hindari materi rahasia perusahaan.
 
