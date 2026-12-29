@@ -3,7 +3,7 @@
     variant = 'blue',
     width = 96,
     alt = 'ABW'
-  }: { variant?: 'blue' | 'white'; width?: number; alt?: string } = $props();
+  }: { variant?: 'blue' | 'white' | 'ink'; width?: number; alt?: string } = $props();
 </script>
 
 <img src="/logos/abw-{variant}.svg" {alt} {width} class="logo" />

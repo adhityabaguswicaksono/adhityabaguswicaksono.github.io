@@ -1,0 +1,77 @@
+<script lang="ts">
+  import Logo from '#lib/components/Logo.svelte';
+  import type { PortfolioProfile } from '#lib/types/portfolio';
+
+  let { profile }: { profile: PortfolioProfile } = $props();
+</script>
+
+<section id="about" tabindex="-1" class="about surface-ice" aria-labelledby="about-title">
+  <div class="about-content portfolio-container">
+    <div class="heading">
+      <Logo variant="ink" width={100} alt="" />
+      <h2 id="about-title" class="type-about">About Me</h2>
+    </div>
+
+    <div class="copy">
+      {#each profile.about as paragraph, index}
+        <p class={index === 0 ? 'lead' : undefined}>{paragraph}</p>
+      {/each}
+    </div>
+  </div>
+</section>
+
+<style>
+  .about {
+    display: grid;
+    min-height: 620px;
+    align-items: start;
+    padding-block: 40px 64px;
+  }
+
+  .about-content {
+    display: grid;
+    gap: var(--space-8);
+    padding-inline: 24px;
+  }
+
+  .heading {
+    display: grid;
+    justify-items: start;
+    gap: var(--space-3);
+  }
+
+  .copy {
+    display: grid;
+    gap: var(--space-5);
+    color: var(--color-muted);
+    font-size: 1rem;
+    line-height: var(--line-height-body);
+  }
+
+  .lead {
+    color: var(--color-ink);
+    font-size: 1.25rem;
+    font-weight: var(--font-weight-semibold);
+  }
+
+  @media (min-width: 768px) {
+    .about { min-height: 500px; }
+    .about-content { padding-inline: var(--grid-margin); }
+    .copy { font-size: 1.125rem; }
+  }
+
+  @media (min-width: 1024px) {
+    .about {
+      min-height: 470px;
+      align-items: center;
+      padding-block: var(--space-16);
+    }
+    .about-content {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 58%);
+      align-items: center;
+      gap: var(--space-6);
+    }
+    .copy { font-size: 1.25rem; }
+    .lead { font-size: 1.5rem; }
+  }
+</style>
