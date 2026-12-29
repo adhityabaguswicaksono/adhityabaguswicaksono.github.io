@@ -53,6 +53,8 @@
         </button>
       </header>
 
+      <!-- The scrollable region needs keyboard focus. -->
+      <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
       <div class="details" role="region" aria-label="Project information" tabindex="0">
         <section>
           <h3>Overview</h3>

@@ -13,7 +13,7 @@ export default defineConfig({
       prerender: {
         handleMissingId: ({ id, path, referrers }) => {
           // Sections are being added incrementally in stages 6–8.
-          const plannedSections = ['experience', 'skills', 'contact'];
+          const plannedSections = ['skills', 'contact'];
           if (path === '/' && plannedSections.includes(id)) return;
           throw new Error(`Missing anchor #${id} on ${path}, linked from ${referrers.join(', ')}`);
         }
