@@ -87,7 +87,7 @@ Implementasi dan verifikasi lokal selesai. Publikasi menunggu persetujuan konten
 
 - Playwright tersedia dengan proyek Chromium desktop dan emulasi Pixel 7.
 - Skenario mencakup navigasi, menu mobile, modal proyek, Back to Top, animasi, reduced motion, dan kestabilan lebar halaman.
-- Workflow Playwright berjalan pada pull request ke main, push ke main atau feature/portfolio-redesign, serta pemicu manual. Lihat TEST_PLAN.md untuk cara menjalankan dan membaca laporan.
+- Workflow Playwright berjalan saat push ke `main`, pull request menuju `main`, atau dipicu manual dari branch mana pun. Lihat TEST_PLAN.md untuk cara menjalankan dan membaca laporan.
 
 ### Tombol GitHub di Contact
 

@@ -83,7 +83,7 @@ Semua skenario browser berada di `tests/e2e/portfolio.spec.ts` dalam kelompok `M
 
 Sebelum rilis, periksa hasil `npm run build` untuk HTML kedua locale, metadata, halaman status, dan fallback `404.html`. Skenario browser dijalankan melalui `npm run test:e2e`.
 
-Build normal dan maintenance telah diperiksa secara lokal. Suite terakhir menghasilkan 29 tes lulus dan 1 dilewati menggunakan Chrome lokal. Hasil GitHub Actions perlu diperiksa setelah perubahan dikirim.
+Build normal dan maintenance telah diperiksa secara lokal. Suite terakhir menghasilkan 35 tes lulus dan 1 dilewati menggunakan Chrome lokal. Hasil GitHub Actions perlu diperiksa setelah perubahan dikirim.
 
 Skenario di `tests/e2e/portfolio.spec.ts` berjalan pada Chromium desktop dan emulasi Pixel 7.
 
@@ -95,8 +95,11 @@ Skenario di `tests/e2e/portfolio.spec.ts` berjalan pada Chromium desktop dan emu
 | Lebar halaman | Lebar viewport, body, dan navbar sebelum, selama, serta setelah modal. |
 | Back to Top | Kembali ke Introduction. |
 | Animasi | Reveal saat masuk viewport dan dukungan reduced motion. |
+| Kontak | Email, LinkedIn, dan GitHub memiliki URL serta atribut tautan yang sesuai pada kedua bahasa. |
+| Riwayat navigasi | Perpindahan section dan Back to Top mengganti entri history. |
+| Detail proyek | Dua proyek berbeda membuka dialog yang sesuai dan dapat ditutup melalui backdrop. |
 
-Jalankan `npm ci`, lalu `npx playwright install chromium` dan `npm run test:e2e`. Gunakan `npm run test:e2e:ui` untuk mode interaktif. Workflow `playwright.yml` memasang dependensi browser dan mengunggah laporan HTML sebagai artifact. Buka laporan yang diunduh dengan `npx playwright show-report`.
+Jalankan `npm ci`, lalu `npx playwright install chromium` dan `npm run test:e2e`. Gunakan `npm run test:e2e:ui` untuk mode interaktif. Workflow `playwright.yml` berjalan saat push ke `main`, pull request menuju `main`, atau dipicu manual dari branch mana pun. Workflow memasang dependensi browser dan mengunggah laporan HTML sebagai artifact. Buka laporan yang diunduh dengan `npx playwright show-report`.
 
 ## 7. Kriteria rilis
 

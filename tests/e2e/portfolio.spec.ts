@@ -97,6 +97,53 @@ test.describe('Portfolio interactions', () => {
     await expect.poll(() => page.evaluate(() => window.scrollY)).toBeLessThan(5);
   });
 
+  test('contact links point to the owner profiles in both languages', async ({ page }) => {
+    for (const path of ['/', '/id/']) {
+      await page.goto(path);
+      const contact = page.locator('#contact');
+      await expect(contact.getByRole('link', { name: 'Email', exact: true }))
+        .toHaveAttribute('href', 'mailto:adhityabw0703@gmail.com');
+      for (const [name, href] of [
+        ['LinkedIn', 'https://www.linkedin.com/in/adhitya-bagus-wicaksono/'],
+        ['GitHub', 'https://github.com/adhityabaguswicaksono']
+      ]) {
+        const link = contact.getByRole('link', { name, exact: true });
+        await expect(link).toHaveAttribute('href', href);
+        await expect(link).toHaveAttribute('target', '_blank');
+        await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+      }
+    }
+  });
+
+  test('navigation and Back to Top replace section history entries', async ({ page, isMobile }) => {
+    await page.goto('/#about');
+    await expect(page.locator('header.navigation')).toHaveAttribute('data-navigation-ready', 'true');
+    for (const name of ['Skills', 'Experience', 'Projects', 'Contact']) {
+      if (isMobile) await page.getByRole('button', { name: 'Open navigation menu' }).click();
+      const navigation = page.getByRole('navigation', { name: isMobile ? 'Mobile navigation' : 'Main navigation' });
+      await navigation.getByRole('link', { name, exact: true }).click();
+      await expect(page).toHaveURL(new RegExp(`#${name.toLowerCase()}$`));
+    }
+    await page.getByRole('link', { name: 'Back to Top' }).click();
+    await expect(page).toHaveURL(/#home$/);
+    await page.goBack();
+    await expect(page).toHaveURL('/');
+  });
+
+  test('different project dialogs show the selected project and close on backdrop', async ({ page }) => {
+    await openProjects(page);
+    for (const title of ['BreezeX Fan Product Website', 'Attendify']) {
+      const trigger = page.getByRole('button', { name: `View project: ${title}`, exact: true });
+      await trigger.click();
+      const dialog = page.getByRole('dialog', { name: title });
+      await expect(dialog).toBeVisible();
+      await expect(dialog.getByRole('heading', { name: 'Overview' })).toBeVisible();
+      await page.mouse.click(2, 2);
+      await expect(dialog).toBeHidden();
+      await expect(trigger).toBeFocused();
+    }
+  });
+
   test('reveal animation runs when content enters the viewport', async ({ page }) => {
     const card = page.locator('#projects .grid-item').last();
     await expect(card).toHaveAttribute('data-reveal', 'pending');
