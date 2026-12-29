@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { page } from '$app/state';
+  import ComponentPreview from '#lib/components/ComponentPreview.svelte';
   import { profile } from '#lib/data/index';
 </script>
 
@@ -13,6 +15,10 @@
     <p class="type-role">{profile.roles.join(' & ')}</p>
   </div>
 </main>
+
+{#if import.meta.env.DEV && page.url.searchParams.has('components')}
+  <ComponentPreview />
+{/if}
 
 <style>
   .foundation-preview {
