@@ -5,6 +5,7 @@ export interface PortfolioProfile {
   about: string[];
   email: string;
   linkedin: string;
+  github: string;
   contactMessage: string;
   logo: string;
   verified: boolean;

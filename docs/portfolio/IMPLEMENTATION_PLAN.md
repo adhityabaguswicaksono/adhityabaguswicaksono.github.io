@@ -61,8 +61,8 @@ Migrasikan portofolio lama ke SvelteKit secara bertahap. PRD.md menjadi acuan ru
 
 ### Stabilitas lebar halaman
 
-- Saat modal proyek atau menu mobile dibuka, kode saat ini mengatur `body.style.overflow` menjadi `hidden`. Pada sistem dengan scrollbar klasik, ruang scrollbar dapat hilang dan layout bergeser.
-- CSS `scrollbar-gutter: stable` sudah diterapkan pada `html` untuk mempertahankan ruang scrollbar. Periksa posisi navbar sticky, dialog, dan menu sebelum serta sesudah dibuka pada desktop dan mobile. Scrollbar overlay tidak memakai ruang layout yang sama.
+- Selesai pada commit `30228f9`. CSS `scrollbar-gutter: stable` diterapkan pada `html` untuk mempertahankan ruang scrollbar klasik saat modal proyek atau menu mobile mengunci scroll melalui `body.style.overflow`.
+- Skenario regresi F11 dan F12 di TEST_PLAN.md mencakup posisi navbar, dialog, menu, serta scrollbar klasik dan overlay sebelum dan sesudah scroll dikunci.
 - Rujukan [MDN tentang scrollbar-gutter](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scrollbar-gutter).
 
 ### Halaman maintenance dan error
@@ -85,6 +85,6 @@ Migrasikan portofolio lama ke SvelteKit secara bertahap. PRD.md menjadi acuan ru
 
 ### Tombol GitHub di Contact
 
-- Tambahkan tombol GitHub yang menuju profil pemilik setelah URL dikonfirmasi.
-- Perbarui desain Contact di Penpot untuk desktop, tablet, dan mobile. Sesuaikan jarak, susunan tombol, ikon, serta state hover, focus, dan pressed.
-- Setelah desain disetujui, terapkan tombol di kode, perbarui dokumentasi, dan tambahkan pemeriksaan tautan pada rencana pengujian.
+- Selesai. Tombol GitHub mengarah ke profil pemilik yang terverifikasi.
+- Desain Contact di Penpot untuk desktop, tablet, dan mobile telah diperbarui dan disetujui. State hover, focus, dan pressed tersedia.
+- Tombol telah diterapkan di kode dan dokumentasi diperbarui. Pemeriksaan tautan tercatat pada F13 dan V16 di TEST_PLAN.md.

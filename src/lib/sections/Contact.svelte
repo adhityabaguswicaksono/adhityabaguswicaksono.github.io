@@ -15,6 +15,7 @@
     <div class="actions">
       <Button variant="inverse" href="mailto:{profile.email}" iconLeft="envelope">Email</Button>
       <Button variant="inverse" href={profile.linkedin} target="_blank" iconLeft="linkedin-in">LinkedIn</Button>
+      <Button variant="inverse" href={profile.github} target="_blank" iconLeft="github">GitHub</Button>
     </div>
   </div>
 </section>

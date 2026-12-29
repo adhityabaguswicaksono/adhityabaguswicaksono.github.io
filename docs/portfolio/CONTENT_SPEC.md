@@ -14,7 +14,7 @@ Menetapkan sumber, struktur, dan aturan konten untuk satu halaman portofolio. Se
 | Projects | Inventaris lama dan PDF proyek yang diberikan | projects.json | Isi PDF dan izin visual perlu diverifikasi |
 | Work Experience | Riwayat kerja yang diberikan pemilik | experience.json | Periksa pembaruan riwayat bersama pemilik |
 | Skills & Tools | Daftar yang disetujui pada desain | skills.json | Verifikasi daftar final |
-| Contact | Email dan LinkedIn milik pemilik | profile.json | Verifikasi alamat |
+| Contact | Email, LinkedIn, dan GitHub milik pemilik | profile.json | URL GitHub cocok dengan profil pemilik dan situs portofolio |
 | Footer | Identitas ABW dan tahun saat ini | profile.json dan tahun saat render | Tidak memerlukan data tambahan |
 
 Logo, ikon SVG, dan gambar disimpan sebagai aset. Catat sumber dan izin setiap gambar sebelum publikasi.
@@ -31,6 +31,7 @@ Logo, ikon SVG, dan gambar disimpan sebagai aset. Catat sumber dan izin setiap g
 | introduction | string | Ringkasan untuk Introduction |
 | email | string | Alamat email yang disetujui untuk publikasi |
 | linkedin | string | URL HTTPS profil LinkedIn |
+| github | string | URL HTTPS profil GitHub pemilik |
 | contactMessage | string | Ringkasan peluang Front End Web Developer, UI/UX Designer, dan kolaborasi UX Research pada Contact |
 | logo | string | Path aset SVG lokal |
 

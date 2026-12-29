@@ -24,7 +24,7 @@ Urutan halaman adalah Navigation, Introduction, About Me, Skills & Tools, Work E
 | Projects | Bento grid responsif, kategori berbentuk pill, serta detail proyek melalui modal. |
 | Work Experience | Riwayat kerja dalam urutan terbaru terlebih dahulu, dengan jabatan, perusahaan, periode, dan kontribusi yang tersedia. |
 | Skills & Tools | Kelompok keahlian berupa teks dalam pill yang dapat berpindah baris. |
-| Contact | Tautan email dan LinkedIn yang telah diverifikasi. |
+| Contact | Tautan email, LinkedIn, dan GitHub milik pemilik. |
 | Footer | Logo, tahun hak cipta, dan tombol Back to top. |
 
 Modal proyek menampilkan judul, deskripsi, fitur, teknologi, dan gambar layout jika tersedia. Header dan footer memiliki pemisah dengan konten. Modal dapat ditutup melalui tombol dan Escape, dengan fokus kembali ke pemicu.
@@ -58,7 +58,7 @@ Konten baru direncanakan dalam `profile.json`, `projects.json`, `experience.json
 2. Tautan navigasi mengarah ke section yang benar dan status aktif mengikuti posisi halaman.
 3. Menu mobile dapat dibuka, ditutup, dan menutup setelah tujuan dipilih.
 4. Setiap kartu proyek membuka detail yang sesuai. Modal dapat digunakan dengan keyboard dan fokus kembali ke pemicu setelah ditutup.
-5. Email, LinkedIn, dan Back to top berfungsi. Aset serta font berhasil dimuat.
+5. Email, LinkedIn, GitHub, dan Back to top berfungsi. Aset serta font berhasil dimuat.
 6. Pemeriksaan tipe dan build statis berhasil, lalu hasil preview diperiksa sebelum dipublikasikan.
 7. Informasi yang dipublikasikan telah diverifikasi dan tidak memuat data rahasia.
 

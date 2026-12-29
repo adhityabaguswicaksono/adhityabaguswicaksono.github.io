@@ -38,10 +38,12 @@ Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan
 | F10 | Buka Skills, Experience, Projects, lalu Back to Top. Gunakan Back dan Forward. | Perpindahan navbar dan footer mengganti entri saat ini. Scroll halus, indikator mengikuti posisi, dan riwayat tidak menambah setiap section. |
 | F11 | Catat posisi horizontal dan lebar navbar serta konten sebelum, saat, dan setelah modal dibuka. Ulangi dengan menu mobile. | Lebar dan posisi horizontal tetap sama. Scroll halaman kembali normal setelah ditutup. |
 | F12 | Ulangi F11 dengan scrollbar klasik dan overlay, termasuk Escape dan perubahan ukuran layar. | Tidak ada pergeseran layout saat scroll dikunci atau dilepas. Fokus kembali ke pemicu modal. |
+| F13 | Pilih GitHub di Contact, lalu periksa URL, tab tujuan, dan atribut tautan. | Profil `https://github.com/adhityabaguswicaksono` terbuka di tab baru dengan `noopener noreferrer`. |
 | V12 | Periksa Introduction dan About pada desktop, tablet, dan mobile. | Setiap section bersama navbar memenuhi minimal satu layar. Hover navbar hanya mengubah warna teks dengan transisi halus. |
 | V13 | Buka dan tutup menu mobile serta modal melalui tombol, Escape, dan backdrop modal. | Animasi masuk dan keluar halus. Dengan reduced motion, perubahan langsung tampil dan fokus kembali ke pemicu modal. |
 | V14 | Pindah dari Home ke About dan section lain, lalu resize viewport. | Garis aktif bergerak halus dan tetap berada di bawah tautan aktif. Reduced motion menonaktifkan animasi. |
 | V15 | Periksa Button tanpa ikon, dengan ikon kiri, kanan, dan keduanya melalui `?components`. Periksa juga Projects dan Contact. | Ikon berukuran 16 px, jarak 8 px, lebar mengikuti konten, dan padding horizontal tombol berbingkai 12 px. View project memakai panah kanan. |
+| V16 | Periksa tiga tombol Contact dengan pointer dan keyboard pada desktop, tablet, dan mobile. | Tombol sejajar pada desktop/tablet dan vertikal pada mobile, gap 12 px, ikon kiri 16 px. Hover, focus, dan pressed terlihat. |
 
 ## 4. Aksesibilitas
 

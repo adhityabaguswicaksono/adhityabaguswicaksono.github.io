@@ -74,11 +74,11 @@ Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModa
 - Kartu membuka `ProjectModal` dengan data proyek terpilih. Dialog menampilkan Overview, Features, Layout, dan Tools. Fokus kembali ke tombol pemicu ketika ditutup.
 - Work Experience berada di `src/lib/sections/WorkExperience.svelte` dengan ID `experience`. Data berasal dari `experience.json`, diurutkan berdasarkan `startDate` terbaru, dan tanggal akhir null ditampilkan sebagai Present. Format tanggal bulan dan tahun konsisten saat prerender.
 - Skills & Tools berada di `src/lib/sections/SkillsTools.svelte` dengan ID `skills`. Kelompok dan item berasal dari `skills.json`. Pill memakai Flexbox dengan wrap, sementara kartu memakai CSS Grid responsif.
-- Contact berada di `src/lib/sections/Contact.svelte` dengan ID `contact`. Email memakai mailto dan LinkedIn membuka tab baru dengan rel noopener noreferrer. Footer memakai tautan `#home` untuk Back to Top dan tahun saat build.
+- Contact berada di `src/lib/sections/Contact.svelte` dengan ID `contact`. Email memakai mailto. LinkedIn dan GitHub membuka profil di tab baru dengan rel noopener noreferrer. Footer memakai tautan `#home` untuk Back to Top dan tahun saat build.
 - Contact memakai `min-height: calc(100svh - var(--navigation-height))` dengan fallback `100vh`. Tinggi dapat bertambah saat konten atau zoom memerlukannya.
 - Modal menerima proyek yang dipilih. Gunakan elemen dialog native atau pola dialog aksesibel yang setara. Kelola fokus, Escape, penguncian scroll bila diperlukan, serta pengembalian fokus ke pemicu.
 - Gunakan heading berurutan, landmark, fokus terlihat, teks alternatif, serta dukungan reduced motion.
-- Tautan email memakai mailto. Tautan LinkedIn mengarah ke URL HTTPS yang terverifikasi. Back to top menuju awal halaman.
+- Tautan email memakai mailto. Tautan LinkedIn dan GitHub mengarah ke URL HTTPS profil pemilik. Back to top menuju awal halaman.
 
 ## 6. Build dan deployment
 

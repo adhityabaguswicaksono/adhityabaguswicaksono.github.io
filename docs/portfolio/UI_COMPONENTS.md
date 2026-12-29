@@ -15,7 +15,7 @@ Referensi visual utama adalah halaman **02 UI Components** dan **06 Projects** d
 
 Modal menggunakan dialog native untuk pengelolaan fokus dan Escape. Saat ditutup, fokus kembali ke tombol pemicu. Layout yang belum tersedia ditampilkan sebagai placeholder.
 
-`Button` memakai `iconLeft` dan `iconRight` dengan nama dari `IconName`. Keduanya opsional dan dapat dipakai bersamaan. Ikon berukuran 16 px pada semua ukuran tombol. Lebar tombol mengikuti konten, padding horizontal 12 px untuk tombol berbingkai, dan jarak ikon ke teks 8 px. Ghost tampil tanpa kotak dan padding visual. Area klik diperluas secara vertikal tanpa mengubah tata letak. Aksi View project memakai ghost dengan Arrow Right di kanan. Email dan LinkedIn memakai ikon di kiri.
+`Button` memakai `iconLeft` dan `iconRight` dengan nama dari `IconName`. Keduanya opsional dan dapat dipakai bersamaan. Ikon berukuran 16 px pada semua ukuran tombol. Lebar tombol mengikuti konten, padding horizontal 12 px untuk tombol berbingkai, dan jarak ikon ke teks 8 px. Ghost tampil tanpa kotak dan padding visual. Area klik diperluas secara vertikal tanpa mengubah tata letak. Aksi View project memakai ghost dengan Arrow Right di kanan. Email, LinkedIn, dan GitHub memakai ikon di kiri.
 
 Gunakan `href` untuk tautan dan `onclick` untuk aksi. `replaceState` mengganti entri riwayat SvelteKit pada tautan. `ariaLabel` dan `ariaHaspopup` tersedia untuk aksi yang memerlukan nama atau informasi dialog aksesibel. Back to Top di Footer memakai Ghost dengan Arrow Up di kanan.
 

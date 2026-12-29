@@ -165,9 +165,9 @@ Pada desktop, periode dan jenis kerja berada di kolom kiri selebar 180 px, denga
 
 ### Contact and Footer
 
-Contact rata tengah dengan logo, heading, ringkasan, Email, dan LinkedIn pada latar gelap. Footer putih memuat logo, tahun, dan Back to Top dengan garis gradien merek.
+Contact rata tengah dengan logo, heading, ringkasan, Email, LinkedIn, dan GitHub pada latar gelap. Footer putih memuat logo, tahun, dan Back to Top dengan garis gradien merek.
 
-Contact memakai tombol inverse setinggi 48 px dengan ikon kiri 16 px dan lebar mengikuti konten. Tombol sejajar pada desktop dan tablet, lalu tersusun vertikal pada mobile. Jarak antarelemen utama 24 px. Footer menempatkan logo di kiri, tahun di tengah, dan Back to Top di kanan pada desktop dan tablet. Pada mobile ketiganya rata tengah secara vertikal.
+Contact memakai tombol inverse setinggi 48 px dengan ikon kiri 16 px dan lebar mengikuti konten. Tombol sejajar pada desktop dan tablet, lalu tersusun vertikal pada mobile dengan gap 12 px. Hover memakai latar putih 15%, focus memakai outline putih 2 px dengan offset 2 px, dan pressed memakai latar putih 25%. Jarak antarelemen utama 24 px. Footer menempatkan logo di kiri, tahun di tengah, dan Back to Top di kanan pada desktop dan tablet. Pada mobile ketiganya rata tengah secara vertikal.
 
 Contact memiliki tinggi minimum satu viewport setelah dikurangi tinggi navbar sticky. Logo, heading, ringkasan, dan tombol berada di tengah bidang. Grid putih 10% memakai ukuran 48 px. Ringkasan mencakup peluang Front End Web Developer, UI/UX Designer, dan kolaborasi UX Research.
 

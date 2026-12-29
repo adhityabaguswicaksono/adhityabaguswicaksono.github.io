@@ -88,6 +88,7 @@
   .secondary:hover:not(:disabled) { background: var(--color-surface-ice); }
   .inverse { border-color: currentColor; color: var(--color-on-primary); background: transparent; --focus-color: white; }
   .inverse:hover:not(:disabled) { background: rgb(255 255 255 / 15%); }
+  .inverse:active:not(:disabled) { background: rgb(255 255 255 / 25%); }
   .ghost {
     position: relative;
     min-height: 0;
