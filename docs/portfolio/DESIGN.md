@@ -135,6 +135,8 @@ Frame referensi desktop 1440 px, tablet 768 px, dan mobile 430 px. Foundations m
 
 Navigation putih setinggi 80 px pada desktop, 72 px pada tablet, dan 64 px pada mobile. Logo di kiri dan tautan Home, About, Skills, Experience, Projects, Contact di kanan pada desktop. Mobile memakai menu yang dapat dibuka dan ditutup. Hover dan pressed mengubah warna teks dengan transisi halus tanpa kotak latar.
 
+Menu mobile tampil dan menutup dengan fade serta pergeseran vertikal ringan selama 200 ms. Modal proyek memakai fade dan scale ringan selama 200 ms saat dibuka dan 160 ms saat ditutup. Hormati reduced motion.
+
 Introduction berisi logo putih di atas nama, peran, ringkasan, dan CTA yang rata tengah. Gunakan grid putih 10% pada latar gradien gelap. CTA View Projects dan Contact Me menuju section terkait.
 
 Introduction dan navbar mengisi minimal satu layar. Tinggi minimum Introduction adalah tinggi viewport dikurangi tinggi navbar. Konten boleh memperpanjang section pada layar pendek atau saat teks diperbesar. Gunakan `100svh` dengan fallback `100vh`. Ukuran grid Introduction mengikuti frame pada tiap breakpoint, yaitu 48 px desktop, 32 px tablet, dan 24 px mobile.

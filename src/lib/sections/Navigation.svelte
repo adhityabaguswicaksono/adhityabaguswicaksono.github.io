@@ -1,5 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { fly } from 'svelte/transition';
+  import { prefersReducedMotion } from 'svelte/motion';
+  import { cubicOut } from 'svelte/easing';
   import Icon from '#lib/components/Icon.svelte';
   import Logo from '#lib/components/Logo.svelte';
 
@@ -140,12 +143,19 @@
   </div>
   <div class="brand-accent"></div>
 
-  <div bind:this={mobilePanel} id="mobile-navigation" class="mobile-panel" hidden={!menuOpen}>
-    <nav class="mobile-links" aria-label="Mobile navigation">
-      {@render navigationLinks()}
-    </nav>
-    <div class="watermark" aria-hidden="true"><Logo width={430} alt="" /></div>
-  </div>
+  {#if menuOpen}
+    <div
+      bind:this={mobilePanel}
+      id="mobile-navigation"
+      class="mobile-panel"
+      transition:fly={{ y: -12, duration: prefersReducedMotion.current ? 0 : 200, easing: cubicOut }}
+    >
+      <nav class="mobile-links" aria-label="Mobile navigation">
+        {@render navigationLinks()}
+      </nav>
+      <div class="watermark" aria-hidden="true"><Logo width={430} alt="" /></div>
+    </div>
+  {/if}
 </header>
 
 <style>
@@ -241,7 +251,7 @@
     }
     .menu-toggle:hover { color: var(--color-primary); }
     .menu-toggle:active { color: var(--color-action-active); }
-    .mobile-panel:not([hidden]) {
+    .mobile-panel {
       position: fixed;
       inset: var(--navigation-height) 0 0;
       display: block;

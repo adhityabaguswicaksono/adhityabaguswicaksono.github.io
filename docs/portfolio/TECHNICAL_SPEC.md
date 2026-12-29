@@ -63,6 +63,7 @@ Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModa
 - Urutan tautan dan section adalah Home, About, Skills, Experience, Projects, Contact. Anchor memakai navigasi browser dan SvelteKit. Penanda aktif diperbarui saat scroll, hash berubah, atau Back dan Forward digunakan.
 - Tautan navbar dan Back to Top memakai `data-sveltekit-replacestate` agar perpindahan section mengganti entri riwayat saat ini. Scroll berjalan halus dan mengikuti preferensi reduced motion.
 - Hover kontrol memakai transisi warna dan latar sesuai komponen dengan dukungan reduced motion. Hover navbar hanya mengubah warna teks.
+- Menu mobile memakai transisi fly Svelte. Dialog proyek tetap terbuka selama animasi penutupan agar fokus dan scroll kembali setelah animasi selesai. Reduced motion menonaktifkan animasi.
 - Introduction dan About memakai tinggi minimum `100svh` dikurangi tinggi navbar, dengan fallback `100vh`.
 - Introduction dan About berada di `src/lib/sections/` dengan ID `home` dan `about`. Tujuan lain memakai `projects`, `experience`, `skills`, dan `contact` saat section terkait tersedia.
 - Semua tujuan navigasi kini tersedia. Prerender memakai pemeriksaan anchor bawaan SvelteKit tanpa pengecualian ID.

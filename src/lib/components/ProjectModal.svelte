@@ -12,6 +12,7 @@
   const titleId = $props.id();
   let dialog = $state<HTMLDialogElement>();
   let closeButton = $state<HTMLButtonElement>();
+  let closing = $state(false);
 
   $effect(() => {
     if (!dialog || !project) return;
@@ -21,7 +22,7 @@
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     element.showModal();
-    closeButton?.focus();
+    closeButton?.focus({ preventScroll: true });
 
     return () => {
       if (element.open) element.close();
@@ -32,6 +33,21 @@
 
   function handleCancel(event: Event) {
     event.preventDefault();
+    requestClose();
+  }
+
+  function requestClose() {
+    if (closing) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      onClose();
+      return;
+    }
+    closing = true;
+  }
+
+  function handleAnimationEnd(event: AnimationEvent) {
+    if (event.target !== dialog || !closing) return;
+    closing = false;
     onClose();
   }
 
@@ -39,16 +55,17 @@
     if (event.target !== dialog || !dialog) return;
     const bounds = dialog.getBoundingClientRect();
     if (event.clientX < bounds.left || event.clientX > bounds.right ||
-      event.clientY < bounds.top || event.clientY > bounds.bottom) onClose();
+      event.clientY < bounds.top || event.clientY > bounds.bottom) requestClose();
   }
 </script>
 
-<dialog bind:this={dialog} aria-labelledby={titleId} oncancel={handleCancel} onpointerdown={handleBackdrop}>
+<dialog bind:this={dialog} class={{ closing }} aria-labelledby={titleId} oncancel={handleCancel}
+  onpointerdown={handleBackdrop} onanimationend={handleAnimationEnd}>
   {#if project}
     <div class="modal-content">
       <header>
         <h2 id={titleId}>{project.title}</h2>
-        <button bind:this={closeButton} type="button" class="close-icon" aria-label="Close project details" onclick={onClose}>
+        <button bind:this={closeButton} type="button" class="close-icon" aria-label="Close project details" onclick={requestClose}>
           <Icon name="xmark" size={20} />
         </button>
       </header>
@@ -102,7 +119,7 @@
       </div>
 
       <footer>
-        <Button onclick={onClose}>Close</Button>
+        <Button onclick={requestClose}>Close</Button>
       </footer>
     </div>
   {/if}
@@ -124,7 +141,32 @@
     color: var(--color-ink);
   }
 
+  dialog[open] { animation: modal-enter 200ms ease-out both; }
   dialog::backdrop { background: rgb(11 44 61 / 65%); }
+  dialog[open]::backdrop { animation: backdrop-enter 200ms ease-out both; }
+  dialog[open].closing { animation: modal-exit 160ms ease-in both; }
+  dialog[open].closing::backdrop { animation: backdrop-exit 160ms ease-in both; }
+
+  @keyframes modal-enter {
+    from { opacity: 0; transform: translateY(12px) scale(0.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @keyframes modal-exit {
+    from { opacity: 1; transform: translateY(0) scale(1); }
+    to { opacity: 0; transform: translateY(8px) scale(0.98); }
+  }
+  @keyframes backdrop-enter {
+    from { background: rgb(11 44 61 / 0%); }
+    to { background: rgb(11 44 61 / 65%); }
+  }
+  @keyframes backdrop-exit {
+    from { background: rgb(11 44 61 / 65%); }
+    to { background: rgb(11 44 61 / 0%); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    dialog[open], dialog[open]::backdrop { animation: none; }
+  }
   .modal-content {
     display: flex;
     max-height: calc(100dvh - 32px);
