@@ -329,6 +329,10 @@
       gap: var(--space-3);
       padding: var(--space-3) var(--grid-margin);
     }
+    .mobile-links .nav-link {
+      justify-items: center;
+      text-align: center;
+    }
     .watermark {
       position: absolute;
       right: 0;
