@@ -4,6 +4,9 @@ import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
+  css: {
+    postcss: { plugins: [] }
+  },
   plugins: [
     sveltekit({
       preprocess: vitePreprocess(),

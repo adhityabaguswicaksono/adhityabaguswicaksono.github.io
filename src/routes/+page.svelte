@@ -1,9 +1,28 @@
+<script lang="ts">
+  import { profile } from '#lib/data/index';
+</script>
+
 <svelte:head>
-  <title>Adhitya Bagus Wicaksono | Portfolio</title>
+  <title>{profile.name} | Portfolio</title>
   <meta name="description" content="Portfolio of Adhitya Bagus Wicaksono, Front End Web Developer and UI/UX Designer." />
 </svelte:head>
 
-<main>
-  <h1>Adhitya Bagus Wicaksono</h1>
-  <p>Front End Web Developer &amp; UI/UX Designer</p>
+<main class="surface-dark brand-grid foundation-preview">
+  <div class="portfolio-container">
+    <h1 class="type-display">{profile.name}</h1>
+    <p class="type-role">{profile.roles.join(' & ')}</p>
+  </div>
 </main>
+
+<style>
+  .foundation-preview {
+    display: grid;
+    min-height: 24rem;
+    align-items: center;
+    text-align: center;
+  }
+
+  p {
+    margin-top: var(--space-4);
+  }
+</style>

@@ -103,8 +103,8 @@ Halaman harus memperlihatkan hubungan antara desain UI/UX dan implementasi front
 
 ### Visual direction
 
-- Hero navy dengan nama putih besar dan logo ABW berwarna sky di sisi kanan. Grafik mengikuti batas kolom dan tidak menutupi teks.
-- Navigasi dan bagian proyek menggunakan permukaan putih. About Me berada setelah Introduction sesuai PRD. Gunakan ice untuk bagian pendukung yang membutuhkan pemisahan.
+- Hero memakai gradien gelap dengan logo ABW putih di atas nama. Nama, peran, ringkasan, dan CTA rata tengah.
+- Navigasi dan Footer memakai permukaan putih. About Me dan bagian konten memakai gradien ice sesuai frame Penpot.
 - Garis editorial menandai batas konten atau konstruksi logo. Introduction dan Contact menggunakan grid putih dengan opacity 10% sesuai Penpot.
 - Gunakan SVG logo asli yang disetujui dari aset ABW. Jangan mengetik ulang logo dengan Outfit atau mengubah bentuk, kemiringan, dan jarak hurufnya.
 - Prioritas visual awal adalah identitas, lalu bukti karya, lalu informasi pendukung. Komposisi harus tetap masuk akal tanpa animasi.
