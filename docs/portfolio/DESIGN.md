@@ -195,6 +195,8 @@ Gunakan anchor untuk tujuan halaman dan button untuk membuka menu. Menu mobile m
 
 Navbar bersifat sticky. Tautan memiliki state default, hover, pressed saat diklik, focus-visible, dan aktif berdasarkan posisi section. State aktif memakai garis 24 × 3 px serta teks semibold. Menu mobile terbuka memenuhi ruang di bawah navbar dengan logo ABW transparan di bagian bawah bila tinggi layar memadai.
 
+Garis aktif berpindah secara halus ke tautan section aktif selama 250 ms pada navbar desktop dan menu mobile. Reduced motion menonaktifkan transisi.
+
 ### Project entry
 
 Kartu memuat cover berwarna dengan nama dan indeks proyek, judul, pill kategori, serta View project. Modal memuat Overview, Features, Layout bila tersedia, dan Tools. Hindari kartu dengan ukuran identik bila karya membutuhkan hierarki berbeda. Jangan menumpuk tautan interaktif. Gambar informatif memiliki alt text yang relevan dan dimensi untuk menjaga layout.

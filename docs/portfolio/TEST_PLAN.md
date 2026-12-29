@@ -38,6 +38,7 @@ Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan
 | F10 | Buka Skills, Experience, Projects, lalu Back to Top. Gunakan Back dan Forward. | Perpindahan navbar dan footer mengganti entri saat ini. Scroll halus, indikator mengikuti posisi, dan riwayat tidak menambah setiap section. |
 | V12 | Periksa Introduction dan About pada desktop, tablet, dan mobile. | Setiap section bersama navbar memenuhi minimal satu layar. Hover navbar hanya mengubah warna teks dengan transisi halus. |
 | V13 | Buka dan tutup menu mobile serta modal melalui tombol, Escape, dan backdrop modal. | Animasi masuk dan keluar halus. Dengan reduced motion, perubahan langsung tampil dan fokus kembali ke pemicu modal. |
+| V14 | Pindah dari Home ke About dan section lain, lalu resize viewport. | Garis aktif bergerak halus dan tetap berada di bawah tautan aktif. Reduced motion menonaktifkan animasi. |
 
 ## 4. Aksesibilitas
 

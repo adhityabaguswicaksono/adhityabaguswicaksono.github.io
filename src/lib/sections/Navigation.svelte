@@ -22,6 +22,46 @@
   let menuButton = $state<HTMLButtonElement>();
   let mobilePanel = $state<HTMLDivElement>();
 
+  function trackIndicator(node: HTMLElement, destination: Destination) {
+    const indicator = node.querySelector<HTMLElement>('.nav-indicator');
+    let frame = 0;
+    let readyFrame = 0;
+
+    function positionIndicator() {
+      frame = 0;
+      const link = node.querySelector<HTMLElement>(`a[href="#${destination}"]`);
+      if (!link || !indicator || !link.offsetWidth) return;
+      const x = link.offsetLeft + (link.offsetWidth - 24) / 2;
+      const y = link.offsetTop + link.offsetHeight - 11;
+      indicator.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+      indicator.style.visibility = 'visible';
+      if (!indicator.classList.contains('ready') && !readyFrame) {
+        readyFrame = requestAnimationFrame(() => {
+          indicator.classList.add('ready');
+          readyFrame = 0;
+        });
+      }
+    }
+
+    function schedulePosition() {
+      if (!frame) frame = requestAnimationFrame(positionIndicator);
+    }
+
+    const observer = new ResizeObserver(schedulePosition);
+    observer.observe(node);
+    window.addEventListener('resize', schedulePosition);
+    schedulePosition();
+
+    return {
+      destroy() {
+        observer.disconnect();
+        window.removeEventListener('resize', schedulePosition);
+        cancelAnimationFrame(frame);
+        cancelAnimationFrame(readyFrame);
+      }
+    };
+  }
+
   $effect(() => {
     if (!menuOpen) return;
     const previousOverflow = document.body.style.overflow;
@@ -109,11 +149,12 @@
     <a
       class={['nav-link', { active: active === destination.id }]}
       href="#{destination.id}"
+      data-label={destination.label}
       data-sveltekit-replacestate
       aria-current={active === destination.id ? 'location' : undefined}
       onclick={selectDestination}
     >
-      {destination.label}
+      <span>{destination.label}</span>
     </a>
   {/each}
 {/snippet}
@@ -125,8 +166,13 @@
       <Logo width={96} alt="" />
     </a>
 
-    <nav class="desktop-links" aria-label="Main navigation">
+    <nav class="desktop-links" aria-label="Main navigation"
+      {@attach (node) => {
+        const tracker = trackIndicator(node, active);
+        return () => tracker.destroy();
+      }}>
       {@render navigationLinks()}
+      <span class="nav-indicator" aria-hidden="true"></span>
     </nav>
 
     <button
@@ -150,8 +196,13 @@
       class="mobile-panel"
       transition:fly={{ y: -12, duration: prefersReducedMotion.current ? 0 : 200, easing: cubicOut }}
     >
-      <nav class="mobile-links" aria-label="Mobile navigation">
+      <nav class="mobile-links" aria-label="Mobile navigation"
+        {@attach (node) => {
+          const tracker = trackIndicator(node, active);
+          return () => tracker.destroy();
+        }}>
         {@render navigationLinks()}
+        <span class="nav-indicator" aria-hidden="true"></span>
       </nav>
       <div class="watermark" aria-hidden="true"><Logo width={430} alt="" /></div>
     </div>
@@ -182,6 +233,7 @@
   }
 
   .desktop-links {
+    position: relative;
     display: flex;
     align-items: center;
     gap: var(--space-1);
@@ -189,7 +241,8 @@
 
   .nav-link {
     position: relative;
-    display: inline-flex;
+    display: inline-grid;
+    grid-template-columns: 1fr;
     min-height: 44px;
     align-items: center;
     justify-content: center;
@@ -201,6 +254,14 @@
     transition: color var(--motion-duration) var(--motion-easing);
   }
 
+  .nav-link::before {
+    grid-area: 1 / 1;
+    visibility: hidden;
+    font-weight: 600;
+    content: attr(data-label);
+  }
+  .nav-link span { grid-area: 1 / 1; }
+
   .nav-link:hover {
     color: var(--color-primary);
   }
@@ -208,16 +269,19 @@
     color: var(--color-action-active);
   }
   .nav-link.active { color: var(--color-primary); font-weight: 600; }
-  .nav-link.active::after {
+  .nav-indicator {
     position: absolute;
-    bottom: 8px;
-    left: 50%;
+    top: 0;
+    left: 0;
     width: 24px;
     height: 3px;
     border-radius: var(--radius-pill);
     background: var(--color-primary);
-    content: '';
-    transform: translateX(-50%);
+    visibility: hidden;
+    pointer-events: none;
+  }
+  .nav-indicator:global(.ready) {
+    transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .menu-toggle, .mobile-panel { display: none; }
