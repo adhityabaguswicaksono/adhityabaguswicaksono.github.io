@@ -6,7 +6,7 @@ Referensi visual utama adalah halaman **02 UI Components** dan **06 Projects** d
 
 | Komponen | Penggunaan |
 | --- | --- |
-| `Logo` | Varian blue dan white dari ekspor Penpot. Gunakan `alt=""` untuk logo dekoratif. |
+| `Logo` | Varian blue, white, dan ink dari ekspor Penpot. Gunakan `alt=""` untuk logo dekoratif. |
 | `Icon` | Ikon SVG dengan warna mengikuti teks. Isi `label` jika ikon menyampaikan informasi sendiri. |
 | `Button` | Varian primary, secondary, inverse, dan ghost. Mendukung ukuran, ikon, tautan, dan state disabled. |
 | `Pill` | Category untuk kategori proyek dan skill untuk teknologi atau keterampilan. |

@@ -16,6 +16,8 @@ Gunakan viewport 360, 390, 768, 1024, dan 1440 px. Periksa setidaknya Chrome dan
 | V04 | Periksa Projects pada semua ukuran. | Bento menyesuaikan lebar, kartu mengikuti konten, dan pills dapat wrap. |
 | V05 | Buka modal proyek. | Header, konten, dan footer terpisah dengan border pada batas yang benar. Gambar tidak terdistorsi. |
 | V06 | Periksa About, Work Experience, dan Skills & Tools. | Urutan benar, token konsisten, dan daftar terbaca di mobile. |
+| V07 | Buka Introduction pada desktop dan mobile dengan tinggi viewport berbeda. | Navbar dan Introduction memenuhi minimal satu layar. Konten tetap terbaca saat tinggi layar pendek atau zoom diperbesar. |
+| V08 | Arahkan pointer ke tautan navbar, tekan, dan pindah section. | Hover, pressed, dan indikator aktif terlihat. Judul tujuan tidak tertutup navbar sticky. |
 
 ## 3. Skenario interaksi
 

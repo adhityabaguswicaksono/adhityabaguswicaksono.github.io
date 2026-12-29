@@ -6,6 +6,13 @@ Gunakan dokumen ini untuk review desain Penpot terhadap DESIGN.md dan DESIGN_PLA
 
 Checklist di bawah mencakup pemeriksaan lanjutan. Penyelarasan token dan komposisi mengacu pada frame Penpot yang diperiksa. Review aksesibilitas dan seluruh state masih perlu dilakukan.
 
+## Catatan implementasi tahap 6
+
+- Navigation mengikuti frame 03 Navigation dengan state hover dan pressed tambahan untuk interaksi pointer.
+- Introduction mengikuti frame 04 Introduction. Sesuai arahan pemilik, tinggi minimum disesuaikan dengan viewport setelah dikurangi tinggi navbar.
+- About Me mengikuti frame 05 About Me. Logo ink diekspor dari Penpot.
+- Review visual browser untuk perubahan tinggi Introduction dan pengujian keyboard masih perlu dilakukan pada tahap verifikasi.
+
 ## 2. Acuan
 
 - DESIGN.md — token dan identitas visual.

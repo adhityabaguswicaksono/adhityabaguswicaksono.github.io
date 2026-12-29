@@ -20,3 +20,4 @@ Inventaris awal dan referensi commit tersedia di [PREPARATION.md](PREPARATION.md
 - Token dan ukuran mengikuti frame Penpot final. Jika ada perubahan desain, perbarui DESIGN.md dan catat temuan di DESIGN_REVIEW.md.
 - Konten dan izin aset yang belum terverifikasi perlu dikonfirmasi sebelum publikasi.
 - Branch pengembangan adalah feature/portfolio-redesign.
+- Status implementasi per tahap dicatat di [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md). Navigation, Introduction, dan About Me sudah tersedia di branch pengembangan.

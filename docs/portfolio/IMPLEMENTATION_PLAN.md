@@ -19,6 +19,14 @@ Migrasikan portofolio lama ke SvelteKit secara bertahap. PRD.md menjadi acuan ru
 | 9. Verifikasi | Jalankan pemeriksaan tipe, build, dan skenario TEST_PLAN.md. Perbaiki temuan lalu ulangi tes terkait. | Tidak ada kegagalan kritis dan preview disetujui. |
 | 10. Rilis | Siapkan workflow Pages, periksa artefak, merge setelah persetujuan, lalu verifikasi URL production. | Situs baru tampil pada URL lama dan rencana rollback tersedia. |
 
+### Status pengerjaan
+
+- Tahap 5 memiliki komponen reusable dan pratinjau development sesuai [UI_COMPONENTS.md](UI_COMPONENTS.md).
+- Tahap 6 sudah diimplementasikan untuk Navigation, Introduction, dan About Me. Navigation mencakup menu mobile, state hover dan pressed, indikator aktif, serta dukungan keyboard.
+- Introduction dan navbar memiliki tinggi minimum gabungan satu viewport. About Me memakai data profil dan logo ink dari Penpot.
+- Tautan Projects, Experience, Skills, dan Contact sudah memiliki hash. Tujuannya mulai menggulir setelah section tahap 7 dan 8 dibuat.
+- Build statis berhasil pada implementasi About Me. Review browser, keyboard, dan verifikasi visual akhir tetap tercakup dalam tahap 9.
+
 ## 3. Strategi migrasi
 
 - Gunakan branch pengembangan `feature/portfolio-redesign`. Periksa perubahan yang belum disimpan sebelum memulai.

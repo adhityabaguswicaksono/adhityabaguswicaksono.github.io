@@ -52,11 +52,16 @@ Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModa
 - Gunakan SVG dari sumber yang disetujui untuk ikon dan logo. Simpan atribusi atau lisensi yang diperlukan.
 - Button mendukung primary, secondary, dan ghost, dengan ukuran serta ikon opsional. Ghost pada aksi kartu tidak memakai padding visual tambahan. Pastikan area interaksi tetap memadai.
 - Grid putih pada Introduction dan Contact memakai opacity 10%. Hindari perubahan token tanpa pemeriksaan terhadap Penpot.
+- Introduction memakai `min-height: calc(100svh - var(--navigation-height))` dengan fallback `100vh`. Tinggi konten tetap dapat bertambah pada layar pendek atau saat zoom.
+- Logo memiliki varian blue, white, dan ink. Varian ink untuk About Me diekspor dari Penpot ke `static/logos/abw-ink.svg`.
 
 ## 5. Interaksi dan aksesibilitas
 
 - Navigation memakai anchor section dan penanda aktif berdasarkan posisi scroll. Gunakan `aria-current` sesuai keadaan dan penanda visual selain warna.
 - Menu mobile memiliki tombol berlabel aksesibel, `aria-expanded`, dan `aria-controls`. Tutup saat tujuan dipilih atau Escape ditekan. Jangan tambahkan footer pada panel.
+- Navigation berada di `src/lib/sections/Navigation.svelte`, memakai header sticky, tautan hash, `aria-current="location"`, indikator aktif, dan fokus keyboard. Gunakan `scroll-padding-top` sesuai tinggi navbar agar tujuan tidak tertutup.
+- Introduction dan About berada di `src/lib/sections/` dengan ID `home` dan `about`. Tujuan lain memakai `projects`, `experience`, `skills`, dan `contact` saat section terkait tersedia.
+- Selama section lanjutan belum dibuat, `vite.config.ts` mengizinkan sementara ID tujuan yang direncanakan melalui `handleMissingId`. Hapus pengecualian setelah semua section tersedia agar prerender kembali menolak anchor yang hilang.
 - Modal menerima proyek yang dipilih. Gunakan elemen dialog native atau pola dialog aksesibel yang setara. Kelola fokus, Escape, penguncian scroll bila diperlukan, serta pengembalian fokus ke pemicu.
 - Gunakan heading berurutan, landmark, fokus terlihat, teks alternatif, serta dukungan reduced motion.
 - Tautan email memakai mailto. Tautan LinkedIn mengarah ke URL HTTPS yang terverifikasi. Back to top menuju awal halaman.

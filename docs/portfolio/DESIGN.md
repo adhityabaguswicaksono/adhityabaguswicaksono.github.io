@@ -137,9 +137,13 @@ Navigation putih setinggi 80 px pada desktop, 72 px pada tablet, dan 64 px pada 
 
 Introduction berisi logo putih di atas nama, peran, ringkasan, dan CTA yang rata tengah. Gunakan grid putih 10% pada latar gradien gelap. CTA View Projects dan Contact Me menuju section terkait.
 
+Introduction dan navbar mengisi minimal satu layar. Tinggi minimum Introduction adalah tinggi viewport dikurangi tinggi navbar. Konten boleh memperpanjang section pada layar pendek atau saat teks diperbesar. Gunakan `100svh` dengan fallback `100vh`. Ukuran grid Introduction mengikuti frame pada tiap breakpoint, yaitu 48 px desktop, 32 px tablet, dan 24 px mobile.
+
 ### About Me
 
 Pada desktop, logo dan heading berada di kiri, ringkasan profesional di kanan. Ikuti susunan tablet dan mobile pada frame terkait. Gunakan latar gradien ice.
+
+Gunakan logo navy 100 px dan jarak 12 px ke heading. Paragraf pertama memakai 24 px / 600 pada desktop dan 20 px / 600 pada tablet dan mobile. Paragraf berikutnya memakai 20 px desktop, 18 px tablet, dan 16 px mobile, dengan jarak 20 px. Pada tablet dan mobile, heading berada di atas paragraf dengan jarak 32 px.
 
 ### Projects
 
@@ -174,6 +178,8 @@ Primary memakai blue dan teks putih. Secondary pada bidang terang memakai outlin
 ### Navigation
 
 Gunakan anchor untuk tujuan halaman dan button untuk membuka menu. Menu mobile memiliki nama aksesibel dan aria-expanded. Tutup saat tautan dipilih atau Escape ditekan. Kembalikan fokus ke tombol pemicu ketika Escape digunakan.
+
+Navbar bersifat sticky. Tautan memiliki state default, hover, pressed saat diklik, focus-visible, dan aktif berdasarkan posisi section. State aktif memakai garis 24 × 3 px serta teks semibold. Menu mobile terbuka memenuhi ruang di bawah navbar dengan logo ABW transparan di bagian bawah bila tinggi layar memadai.
 
 ### Project entry
 
