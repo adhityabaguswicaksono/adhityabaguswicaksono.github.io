@@ -25,9 +25,29 @@ const icon = `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" vie
   ${logoMarkup}
 </svg>`;
 await writeFile('static/favicon.svg', icon);
-for (const [name, size] of [['favicon-32.png', 32], ['apple-touch-icon.png', 180]]) {
+for (const [name, size] of [['favicon-32.png', 32], ['favicon-96.png', 96], ['apple-touch-icon.png', 180]]) {
   await sharp(Buffer.from(icon)).resize(size, size).png().toFile(`static/${name}`);
 }
+
+const iconSizes = [16, 32, 48, 96];
+const iconImages = await Promise.all(iconSizes.map((size) =>
+  sharp(Buffer.from(icon)).resize(size, size).png().toBuffer()
+));
+const icoHeader = Buffer.alloc(6 + 16 * iconSizes.length);
+icoHeader.writeUInt16LE(1, 2);
+icoHeader.writeUInt16LE(iconSizes.length, 4);
+let iconOffset = icoHeader.length;
+iconImages.forEach((image, index) => {
+  const entry = 6 + index * 16;
+  icoHeader[entry] = iconSizes[index];
+  icoHeader[entry + 1] = iconSizes[index];
+  icoHeader.writeUInt16LE(1, entry + 4);
+  icoHeader.writeUInt16LE(32, entry + 6);
+  icoHeader.writeUInt32LE(image.length, entry + 8);
+  icoHeader.writeUInt32LE(iconOffset, entry + 12);
+  iconOffset += image.length;
+});
+await writeFile('static/favicon.ico', Buffer.concat([icoHeader, ...iconImages]));
 
 const card = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
