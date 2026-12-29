@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { reveal } from '#lib/motion/reveal';
   import Logo from '#lib/components/Logo.svelte';
   import Pill from '#lib/components/Pill.svelte';
   import type { SkillGroup } from '#lib/types/portfolio';
@@ -8,14 +9,14 @@
 
 <section id="skills" tabindex="-1" class="skills surface-ice" aria-labelledby="skills-title">
   <div class="portfolio-container">
-    <div class="heading">
+    <div class="heading" {@attach reveal}>
       <Logo variant="ink" width={100} alt="" />
       <h2 id="skills-title">Skills &amp; Tools</h2>
     </div>
 
     <div class="groups">
-      {#each skills as group (group.id)}
-        <article class="group" data-group={group.id}>
+      {#each skills as group, index (group.id)}
+        <article class="group" data-group={group.id} style:--reveal-delay="{(index % 3) * 70}ms" {@attach reveal}>
           <h3>{group.label}</h3>
           <ul>
             {#each group.items as item}
@@ -42,6 +43,9 @@
     padding: 20px;
     border-radius: var(--radius-card);
     background: var(--color-surface);
+  }
+  @media (hover: hover) {
+    .group:hover { box-shadow: 0 8px 24px rgb(11 44 61 / 12%); }
   }
   h3 { font-size: 1.375rem; font-weight: 600; line-height: var(--line-height-tight); }
   ul { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }

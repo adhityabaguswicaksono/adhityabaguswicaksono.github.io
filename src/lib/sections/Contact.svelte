@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { reveal } from '#lib/motion/reveal';
   import Button from '#lib/components/Button.svelte';
   import Logo from '#lib/components/Logo.svelte';
   import type { PortfolioProfile } from '#lib/types/portfolio';
@@ -7,7 +8,7 @@
 </script>
 
 <section id="contact" tabindex="-1" class="contact surface-dark brand-grid" aria-labelledby="contact-title">
-  <div class="portfolio-container content">
+  <div class="portfolio-container content" {@attach reveal}>
     <Logo variant="white" width={100} alt="" />
     <h2 id="contact-title">Contact</h2>
     <p>{profile.contactMessage}</p>

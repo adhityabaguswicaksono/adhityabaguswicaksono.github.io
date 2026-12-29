@@ -19,6 +19,10 @@
     font-weight: var(--font-weight-medium);
     line-height: var(--line-height-tight);
     overflow-wrap: anywhere;
+    transition: background-color 180ms ease-out, color 180ms ease-out;
+  }
+  @media (hover: hover) {
+    .pill:hover { background: #c7eafa; }
   }
 
   .category { min-height: 28px; padding: 4px 12px; font-size: 0.875rem; }

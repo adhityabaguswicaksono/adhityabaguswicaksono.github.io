@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { reveal } from '#lib/motion/reveal';
   import Icon from '#lib/components/Icon.svelte';
   import Logo from '#lib/components/Logo.svelte';
 
@@ -7,7 +8,7 @@
 
 <footer class="footer">
   <div class="brand-accent"></div>
-  <div class="footer-content">
+  <div class="footer-content" data-reveal-at-edge {@attach reveal}>
     <a class="logo-link" href="#home" data-sveltekit-replacestate aria-label="ABW home"><Logo width={96} alt="" /></a>
     <p>© {year}</p>
     <a class="back-to-top" href="#home" data-sveltekit-replacestate>Back to Top <Icon name="arrow-up" size={16} /></a>

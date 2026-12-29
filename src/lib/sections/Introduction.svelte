@@ -42,6 +42,19 @@
     gap: var(--space-6);
   }
 
+  .intro-content :global(img), .intro-copy > * {
+    animation: intro-appear 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .intro-copy h1 { animation-delay: 80ms; }
+  .intro-copy .type-role { animation-delay: 160ms; }
+  .intro-copy .summary { animation-delay: 220ms; }
+  .intro-copy .actions { animation-delay: 280ms; }
+
+  @keyframes intro-appear {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
   .intro-copy {
     display: grid;
     justify-items: center;

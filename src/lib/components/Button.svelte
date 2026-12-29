@@ -63,7 +63,11 @@
     cursor: pointer;
     transition: color var(--motion-duration) var(--motion-easing),
       background-color var(--motion-duration) var(--motion-easing),
-      border-color var(--motion-duration) var(--motion-easing);
+      border-color var(--motion-duration) var(--motion-easing),
+      transform var(--motion-duration) var(--motion-easing);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .control:active:not(:disabled) { transform: scale(0.97); }
   }
 
   .sm { padding: 8px 16px; font-size: 0.875rem; }

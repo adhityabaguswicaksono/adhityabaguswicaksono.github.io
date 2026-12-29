@@ -51,6 +51,13 @@
     border-radius: var(--radius-card);
     background: var(--color-surface);
     color: var(--color-ink);
+    transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 26px rgb(11 44 61 / 15%);
+    }
   }
 
   .cover {

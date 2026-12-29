@@ -64,6 +64,7 @@ Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModa
 - Tautan navbar dan Back to Top memakai `data-sveltekit-replacestate` agar perpindahan section mengganti entri riwayat saat ini. Scroll berjalan halus dan mengikuti preferensi reduced motion.
 - Hover kontrol memakai transisi warna dan latar sesuai komponen dengan dukungan reduced motion. Hover navbar hanya mengubah warna teks.
 - Navbar memakai satu indikator per menu yang berpindah mengikuti posisi tautan aktif. ResizeObserver memperbarui posisinya saat ukuran menu berubah.
+- Attachment `reveal` memakai IntersectionObserver untuk menampilkan konten sekali. Konten awal tetap tersedia saat JavaScript belum berjalan. Fokus keyboard dan reduced motion menampilkan konten segera.
 - Menu mobile memakai transisi fly Svelte. Dialog proyek tetap terbuka selama animasi penutupan agar fokus dan scroll kembali setelah animasi selesai. Reduced motion menonaktifkan animasi.
 - Introduction dan About memakai tinggi minimum `100svh` dikurangi tinggi navbar, dengan fallback `100vh`.
 - Introduction dan About berada di `src/lib/sections/` dengan ID `home` dan `about`. Tujuan lain memakai `projects`, `experience`, `skills`, dan `contact` saat section terkait tersedia.

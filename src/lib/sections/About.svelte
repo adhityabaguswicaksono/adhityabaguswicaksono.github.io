@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { reveal } from '#lib/motion/reveal';
   import Logo from '#lib/components/Logo.svelte';
   import type { PortfolioProfile } from '#lib/types/portfolio';
 
@@ -7,12 +8,12 @@
 
 <section id="about" tabindex="-1" class="about surface-ice" aria-labelledby="about-title">
   <div class="about-content portfolio-container">
-    <div class="heading">
+    <div class="heading" {@attach reveal}>
       <Logo variant="ink" width={100} alt="" />
       <h2 id="about-title" class="type-about">About Me</h2>
     </div>
 
-    <div class="copy">
+    <div class="copy" style:--reveal-delay="80ms" {@attach reveal}>
       {#each profile.about as paragraph, index}
         <p class={index === 0 ? 'lead' : undefined}>{paragraph}</p>
       {/each}

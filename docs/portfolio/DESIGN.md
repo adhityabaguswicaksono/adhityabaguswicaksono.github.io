@@ -197,6 +197,12 @@ Navbar bersifat sticky. Tautan memiliki state default, hover, pressed saat dikli
 
 Garis aktif berpindah secara halus ke tautan section aktif selama 250 ms pada navbar desktop dan menu mobile. Reduced motion menonaktifkan transisi.
 
+Introduction menampilkan logo, nama, peran, ringkasan, dan tombol secara bertahap. About, Skills, Experience, Projects, Contact, dan Footer muncul saat memasuki viewport. Animasi berlangsung 500 ms dengan jeda kartu hingga 140 ms. Kartu proyek terangkat ringan saat hover. Preferensi reduced motion dihormati.
+
+Animasi scroll dimulai ketika bagian atas elemen melewati garis 90% tinggi viewport dari atas. Navbar muncul dengan fade dan pergeseran vertikal ringan selama 350 ms saat halaman dibuka.
+
+Footer muncul saat memasuki viewport agar animasi tetap terpicu di akhir halaman.
+
 ### Project entry
 
 Kartu memuat cover berwarna dengan nama dan indeks proyek, judul, pill kategori, serta View project. Modal memuat Overview, Features, Layout bila tersedia, dan Tools. Hindari kartu dengan ukuran identik bila karya membutuhkan hierarki berbeda. Jangan menumpuk tautan interaktif. Gambar informatif memiliki alt text yang relevan dan dimensi untuk menjaga layout.

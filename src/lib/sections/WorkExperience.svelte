@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { reveal } from '#lib/motion/reveal';
   import Logo from '#lib/components/Logo.svelte';
   import type { Experience } from '#lib/types/portfolio';
 
@@ -15,14 +16,14 @@
 
 <section id="experience" tabindex="-1" class="experience surface-ice" aria-labelledby="experience-title">
   <div class="portfolio-container">
-    <div class="heading">
+    <div class="heading" {@attach reveal}>
       <Logo variant="ink" width={100} alt="" />
       <h2 id="experience-title">Work Experience</h2>
     </div>
 
     <div class="entries">
       {#each entries as entry (entry.id)}
-        <article class="entry">
+        <article class="entry" {@attach reveal}>
           <div class="period">
             <p class="dates">{formatMonth(entry.startDate)} – {entry.endDate ? formatMonth(entry.endDate) : 'Present'}</p>
             <p class="employment">{entry.employmentType}</p>

@@ -218,6 +218,17 @@
     color: var(--color-ink);
   }
 
+  @media (prefers-reduced-motion: no-preference) {
+    .navigation {
+      animation: navigation-appear 350ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+  }
+
+  @keyframes navigation-appear {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: none; }
+  }
+
   .navigation-main {
     display: flex;
     align-items: center;

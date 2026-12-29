@@ -48,6 +48,21 @@ a, button {
     opacity var(--motion-duration) var(--motion-easing);
 }
 
+[data-reveal] {
+  transition: opacity 500ms ease-out, translate 500ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 200ms ease-out;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+[data-reveal='pending'] {
+  opacity: 0;
+  translate: 0 20px;
+}
+
+[data-reveal='shown'], [data-reveal]:focus-within {
+  opacity: 1;
+  translate: 0 0;
+}
+
 :focus-visible {
   outline: 2px solid var(--focus-color, var(--color-primary));
   outline-offset: 2px;
@@ -164,7 +179,9 @@ a, button {
   *, *::before, *::after {
     scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
   }
 }
