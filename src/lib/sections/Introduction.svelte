@@ -1,0 +1,82 @@
+<script lang="ts">
+  import Button from '#lib/components/Button.svelte';
+  import Logo from '#lib/components/Logo.svelte';
+  import type { PortfolioProfile } from '#lib/types/portfolio';
+
+  let { profile }: { profile: PortfolioProfile } = $props();
+  let nameParts = $derived(profile.name.split(' '));
+</script>
+
+<section id="home" tabindex="-1" class="introduction surface-dark brand-grid" aria-labelledby="intro-title">
+  <div class="intro-content portfolio-container">
+    <Logo variant="white" width={200} alt="" />
+    <div class="intro-copy">
+      <h1 id="intro-title" class="type-display">
+        <span>{nameParts.slice(0, -1).join(' ')}</span>{' '}<span>{nameParts.at(-1)}</span>
+      </h1>
+      <p class="type-role">{profile.roles.join(' & ')}</p>
+      <p class="summary type-intro">{profile.introduction}</p>
+      <div class="actions">
+        <Button href="#projects">View Projects</Button>
+        <Button href="#contact" variant="inverse">Contact Me</Button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .introduction {
+    --brand-grid-size: 24px;
+    display: grid;
+    min-height: 590px;
+    align-items: center;
+    padding-block: 96px 80px;
+    text-align: center;
+  }
+
+  .intro-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-6);
+  }
+
+  .intro-copy {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-4);
+    width: 100%;
+  }
+
+  h1 span { display: block; }
+  .type-role, .summary { color: var(--color-surface-ice); }
+  .summary { max-width: 382px; }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+  }
+
+  .actions :global(.control) { min-width: 148px; }
+
+  @media (min-width: 768px) {
+    .introduction {
+      --brand-grid-size: 32px;
+      min-height: 520px;
+      padding-block: var(--space-12);
+    }
+    h1 span { display: inline; }
+    .summary { max-width: 560px; }
+  }
+
+  @media (min-width: 1024px) {
+    .introduction {
+      --brand-grid-size: 48px;
+      min-height: 600px;
+    }
+    .summary { max-width: 680px; }
+  }
+</style>

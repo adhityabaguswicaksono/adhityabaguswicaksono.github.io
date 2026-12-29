@@ -2,6 +2,7 @@
   import { page } from '$app/state';
   import ComponentPreview from '#lib/components/ComponentPreview.svelte';
   import { profile } from '#lib/data/index';
+  import Introduction from '#lib/sections/Introduction.svelte';
   import Navigation from '#lib/sections/Navigation.svelte';
 </script>
 
@@ -12,26 +13,10 @@
 
 <Navigation />
 
-<main id="home" tabindex="-1" class="surface-dark brand-grid foundation-preview">
-  <div class="portfolio-container">
-    <h1 class="type-display">{profile.name}</h1>
-    <p class="type-role">{profile.roles.join(' & ')}</p>
-  </div>
+<main>
+  <Introduction {profile} />
 </main>
 
 {#if import.meta.env.DEV && page.url.searchParams.has('components')}
   <ComponentPreview />
 {/if}
-
-<style>
-  .foundation-preview {
-    display: grid;
-    min-height: 24rem;
-    align-items: center;
-    text-align: center;
-  }
-
-  p {
-    margin-top: var(--space-4);
-  }
-</style>
