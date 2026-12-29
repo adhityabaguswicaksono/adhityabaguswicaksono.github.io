@@ -52,3 +52,39 @@ Migrasikan portofolio lama ke SvelteKit secara bertahap. PRD.md menjadi acuan ru
 - Build statis dan preview berhasil.
 - Commit versi lama dan cara rollback tercatat.
 - Setelah deployment, periksa URL utama, aset, navigasi, modal, dan kontak. Jika gagal, kembalikan commit rilis yang bermasalah melalui revert dan jalankan workflow versi stabil.
+
+## Rencana lanjutan
+
+- Pertimbangkan dukungan English dan Bahasa Indonesia. English tetap menjadi bahasa default yang diusulkan.
+- Jika disetujui, tambahkan pemilih bahasa EN / ID di navbar, terjemahkan seluruh section dan modal proyek, serta sesuaikan metadata SEO.
+- Siapkan dan tinjau kedua versi konten sebelum rilis. Implementasi dijadwalkan setelah keputusan pemilik.
+
+### Stabilitas lebar halaman
+
+- Saat modal proyek atau menu mobile dibuka, kode saat ini mengatur `body.style.overflow` menjadi `hidden`. Pada sistem dengan scrollbar klasik, ruang scrollbar dapat hilang dan layout bergeser.
+- CSS `scrollbar-gutter: stable` sudah diterapkan pada `html` untuk mempertahankan ruang scrollbar. Periksa posisi navbar sticky, dialog, dan menu sebelum serta sesudah dibuka pada desktop dan mobile. Scrollbar overlay tidak memakai ruang layout yang sama.
+- Rujukan [MDN tentang scrollbar-gutter](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scrollbar-gutter).
+
+### Halaman maintenance dan error
+
+- Siapkan desain Penpot untuk halaman maintenance serta halaman error sebelum implementasi.
+- Gunakan logo, warna, tipografi, dan tombol dari desain sistem. Tentukan pesan, aksi kembali, dan tampilan desktop serta mobile.
+- Tentukan jenis error yang perlu ditampilkan dan perilaku navigasinya. Periksa batasan respons HTTP pada hosting statis GitHub Pages.
+
+### Konten proyek
+
+- Kumpulkan ringkasan, peran, masalah yang ditangani, kontribusi, teknologi, fitur, dan gambar layout untuk setiap proyek.
+- Verifikasi izin publikasi gambar dan tautan. Tandai informasi yang belum tersedia untuk dilengkapi pemilik.
+- Susun konten ke `src/lib/data/projects.json` setelah materi ditinjau.
+
+### Pengujian Playwright
+
+- Tambahkan Playwright untuk pengujian browser otomatis pada desktop dan mobile.
+- Prioritaskan navigasi, menu mobile, modal proyek, Back to Top, animasi, dan kestabilan lebar halaman saat modal terbuka.
+- Jalankan pengujian di GitHub Actions setelah konfigurasi dan skenario disepakati.
+
+### Tombol GitHub di Contact
+
+- Tambahkan tombol GitHub yang menuju profil pemilik setelah URL dikonfirmasi.
+- Perbarui desain Contact di Penpot untuk desktop, tablet, dan mobile. Sesuaikan jarak, susunan tombol, ikon, serta state hover, focus, dan pressed.
+- Setelah desain disetujui, terapkan tombol di kode, perbarui dokumentasi, dan tambahkan pemeriksaan tautan pada rencana pengujian.

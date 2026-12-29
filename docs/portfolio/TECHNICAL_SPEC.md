@@ -58,6 +58,7 @@ Komponen bersama meliputi Logo, Icon, Button, Pill, ProjectCard, dan ProjectModa
 ## 5. Interaksi dan aksesibilitas
 
 - Navigation memakai anchor section dan penanda aktif berdasarkan posisi scroll. Gunakan `aria-current` sesuai keadaan dan penanda visual selain warna.
+- `html` memakai `scrollbar-gutter: stable` untuk menjaga ruang scrollbar klasik saat modal atau menu mobile mengunci scroll. Scrollbar overlay mengikuti pengaturan sistem.
 - Menu mobile memiliki tombol berlabel aksesibel, `aria-expanded`, dan `aria-controls`. Tutup saat tujuan dipilih atau Escape ditekan. Jangan tambahkan footer pada panel.
 - Navigation berada di `src/lib/sections/Navigation.svelte`, memakai header sticky, tautan hash, `aria-current="location"`, indikator aktif, dan fokus keyboard. Gunakan `scroll-padding-top` sesuai tinggi navbar agar tujuan tidak tertutup.
 - Urutan tautan dan section adalah Home, About, Skills, Experience, Projects, Contact. Anchor memakai navigasi browser dan SvelteKit. Penanda aktif diperbarui saat scroll, hash berubah, atau Back dan Forward digunakan.

@@ -5,6 +5,7 @@
 }
 
 html {
+  scrollbar-gutter: stable;
   font-family: var(--font-family);
   color: var(--color-ink);
   background: var(--color-surface);
