@@ -155,6 +155,8 @@ Pola desktop mengikuti urutan tiga, dua, tiga, dan dua kartu untuk 10 proyek. Ta
 
 Work Experience menampilkan riwayat terbaru terlebih dahulu dalam kartu. Skills & Tools memakai kelompok kartu dengan pill yang membungkus sesuai ruang. Nama kelompok mengikuti CONTENT_SPEC.md dan frame Penpot.
 
+Skills & Tools memakai tiga kolom desktop, dua kolom tablet, dan satu kolom mobile. Kelompok terakhir membentang dua kolom pada tablet. Jarak kartu 24 px pada desktop dan tablet serta 16 px pada mobile. Kartu memakai padding 20 px, radius 16 px, judul 22 px / 600, dan pill 16 px / 500 dengan padding horizontal 12 px.
+
 Pada desktop, periode dan jenis kerja berada di kolom kiri selebar 180 px, dengan jarak 16 px ke kartu. Pada tablet dan mobile, periode berada di atas kartu dengan jarak 12 px. Jarak antarriwayat tetap 24 px. Kartu memakai padding 24 px, radius 16 px, judul jabatan 24 px / 700, nama perusahaan 18 px / 500 berwarna blue, dan kontribusi 16 px.
 
 ### Contact and Footer
