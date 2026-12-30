@@ -15,5 +15,6 @@ export const projectCovers: Record<string, ProjectCover> = {
   poqir: { title: 'POQIR', colors: ['#194b94', '#3979d9'], accent: 'lines' },
   mkk: { title: 'MKK', colors: ['#06482f', '#08744b'], accent: 'lines' },
   'loyalty-sucor': { title: 'Loyalty Sucor', colors: ['#122b56', '#214b89'], accent: 'stack' },
-  spot: { title: 'SPOT', colors: ['#873500', '#ec6500'], accent: 'circles' }
+  spot: { title: 'SPOT', colors: ['#873500', '#ec6500'], accent: 'circles' },
+  fishku: { title: 'Fishku', colors: ['#17456b', '#5898ce'], accent: 'stack' }
 };

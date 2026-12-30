@@ -529,5 +529,88 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "fishku",
+    "title": "Fishku Indonesia",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer and Front End Developer",
+    "description": "Fishku Indonesia is a fisheries startup developed under the Bangkit program to support the digitization and modernization of the fisheries supply chain. Its corporate website introduces the company and strengthens its brand through career listings, articles, help resources, and contact channels.",
+    "features": [
+      "Career opportunities and job details",
+      "Articles organized by category",
+      "Help center with topics and answers",
+      "Company contact and feedback form"
+    ],
+    "layoutDescription": "The responsive website presents the company profile, careers, articles, help center, and contact information on desktop and mobile.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/fishku/home-desktop.webp",
+        "alt": "Fishku desktop — home",
+        "description": "The home page introduces Fishku, its services, testimonials, articles, and common questions."
+      },
+      {
+        "src": "/images/projects/fishku/about-desktop.webp",
+        "alt": "Fishku desktop — about",
+        "description": "The about page presents the company story, organization, and team."
+      },
+      {
+        "src": "/images/projects/fishku/careers-desktop.webp",
+        "alt": "Fishku desktop — careers",
+        "description": "The careers page lists job openings and provides filters for finding positions."
+      },
+      {
+        "src": "/images/projects/fishku/career-detail-desktop.webp",
+        "alt": "Fishku desktop — career detail",
+        "description": "The career detail page presents information about a selected position."
+      },
+      {
+        "src": "/images/projects/fishku/articles-desktop.webp",
+        "alt": "Fishku desktop — articles",
+        "description": "The article page organizes publications by category and displays article cards."
+      },
+      {
+        "src": "/images/projects/fishku/article-detail-desktop.webp",
+        "alt": "Fishku desktop — article detail",
+        "description": "The article detail page presents the selected article and its discussion area."
+      },
+      {
+        "src": "/images/projects/fishku/help-desktop.webp",
+        "alt": "Fishku desktop — help",
+        "description": "The help center groups topics and frequently asked questions."
+      },
+      {
+        "src": "/images/projects/fishku/help-topic-desktop.webp",
+        "alt": "Fishku desktop — help topic",
+        "description": "The help topic page lists questions within the selected topic."
+      },
+      {
+        "src": "/images/projects/fishku/help-detail-desktop.webp",
+        "alt": "Fishku desktop — help detail",
+        "description": "The help detail page presents an answer and related support information."
+      },
+      {
+        "src": "/images/projects/fishku/contact-desktop.webp",
+        "alt": "Fishku desktop — contact",
+        "description": "The contact page provides company contact information and a message form."
+      },
+      {
+        "src": "/images/projects/fishku/home-mobile.webp",
+        "alt": "Fishku home mobile",
+        "description": "The mobile home page stacks company information, services, articles, and help content."
+      },
+      {
+        "src": "/images/projects/fishku/menu-mobile.webp",
+        "alt": "Fishku menu mobile",
+        "description": "The mobile menu provides access to company sections and language selection."
+      }
+    ],
+    "verified": false
   }
 ]

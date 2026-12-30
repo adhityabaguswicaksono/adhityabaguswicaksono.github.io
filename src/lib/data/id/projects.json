@@ -529,5 +529,88 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "fishku",
+    "title": "Fishku Indonesia",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Web"
+    ],
+    "role": "Desainer UI/UX dan Pengembang Front End",
+    "description": "Fishku Indonesia adalah startup perikanan di bawah program Bangkit yang mendukung digitalisasi dan modernisasi rantai pasok perikanan. Situs profil perusahaan memperkenalkan Fishku dan memperkuat identitas merek melalui lowongan karier, artikel, pusat bantuan, serta kanal kontak.",
+    "features": [
+      "Lowongan dan detail karier",
+      "Artikel berdasarkan kategori",
+      "Pusat bantuan dengan topik dan jawaban",
+      "Kontak perusahaan dan formulir masukan"
+    ],
+    "layoutDescription": "Situs responsif menampilkan profil perusahaan, karier, artikel, pusat bantuan, dan informasi kontak pada desktop dan mobile.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/fishku/home-desktop.webp",
+        "alt": "Fishku desktop — beranda",
+        "description": "Beranda memperkenalkan Fishku, layanan, testimoni, artikel, dan pertanyaan umum."
+      },
+      {
+        "src": "/images/projects/fishku/about-desktop.webp",
+        "alt": "Fishku desktop — tentang",
+        "description": "Halaman tentang Fishku menampilkan cerita perusahaan, struktur organisasi, dan tim."
+      },
+      {
+        "src": "/images/projects/fishku/careers-desktop.webp",
+        "alt": "Fishku desktop — karier",
+        "description": "Halaman karier menampilkan lowongan dan filter untuk mencari posisi."
+      },
+      {
+        "src": "/images/projects/fishku/career-detail-desktop.webp",
+        "alt": "Fishku desktop — detail karier",
+        "description": "Halaman detail karier menampilkan informasi posisi yang dipilih."
+      },
+      {
+        "src": "/images/projects/fishku/articles-desktop.webp",
+        "alt": "Fishku desktop — artikel",
+        "description": "Halaman artikel mengelompokkan publikasi berdasarkan kategori dan menampilkan kartu artikel."
+      },
+      {
+        "src": "/images/projects/fishku/article-detail-desktop.webp",
+        "alt": "Fishku desktop — detail artikel",
+        "description": "Halaman detail artikel menampilkan artikel pilihan dan area diskusi."
+      },
+      {
+        "src": "/images/projects/fishku/help-desktop.webp",
+        "alt": "Fishku desktop — pusat bantuan",
+        "description": "Pusat bantuan mengelompokkan topik dan pertanyaan yang sering diajukan."
+      },
+      {
+        "src": "/images/projects/fishku/help-topic-desktop.webp",
+        "alt": "Fishku desktop — topik bantuan",
+        "description": "Halaman topik bantuan menampilkan pertanyaan dalam topik yang dipilih."
+      },
+      {
+        "src": "/images/projects/fishku/help-detail-desktop.webp",
+        "alt": "Fishku desktop — detail bantuan",
+        "description": "Halaman detail bantuan menampilkan jawaban dan informasi dukungan terkait."
+      },
+      {
+        "src": "/images/projects/fishku/contact-desktop.webp",
+        "alt": "Fishku desktop — kontak",
+        "description": "Halaman kontak menyediakan informasi kontak perusahaan dan formulir pesan."
+      },
+      {
+        "src": "/images/projects/fishku/home-mobile.webp",
+        "alt": "Beranda Fishku mobile",
+        "description": "Beranda mobile menyusun informasi perusahaan, layanan, artikel, dan bantuan secara vertikal."
+      },
+      {
+        "src": "/images/projects/fishku/menu-mobile.webp",
+        "alt": "Menu Fishku mobile",
+        "description": "Menu mobile menyediakan akses ke bagian perusahaan dan pilihan bahasa."
+      }
+    ],
+    "verified": false
   }
 ]
