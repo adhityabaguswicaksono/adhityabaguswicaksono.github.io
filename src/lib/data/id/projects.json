@@ -384,5 +384,41 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "mkk",
+    "title": "MKK — Mega Karya Konstruksi",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "Mega Karya Konstruksi (MKK) adalah perusahaan konstruksi yang membutuhkan media promosi publik. Desain situs profil perusahaan memperkenalkan MKK, layanan, dan proyek yang telah dikerjakan agar calon klien dapat menemukan perusahaan melalui pencarian serta mengenal hasil pekerjaannya.",
+    "features": [
+      "Profil perusahaan dan layanan konstruksi",
+      "Portofolio proyek yang telah dikerjakan",
+      "Pilihan bahasa Indonesia dan Inggris"
+    ],
+    "layoutDescription": "Desain responsif menyajikan profil perusahaan dan portofolio proyek pada desktop dan mobile.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/mkk/desktop.webp",
+        "alt": "Desain situs perusahaan MKK di desktop",
+        "description": "Desain desktop memperkenalkan MKK serta menyusun keunggulan, layanan, proyek, informasi, dan kontak."
+      },
+      {
+        "src": "/images/projects/mkk/mobile-menu.webp",
+        "alt": "Menu navigasi MKK di mobile",
+        "description": "Navigasi mobile membuka menu bagian perusahaan dan pilihan bahasa."
+      },
+      {
+        "src": "/images/projects/mkk/mobile-page.webp",
+        "alt": "Halaman responsif MKK di mobile",
+        "description": "Halaman mobile menyusun profil perusahaan, layanan, kartu proyek, formulir informasi, dan kontak secara vertikal."
+      }
+    ],
+    "verified": false
   }
 ]

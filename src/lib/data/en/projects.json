@@ -384,5 +384,41 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "mkk",
+    "title": "MKK — Mega Karya Konstruksi",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "Mega Karya Konstruksi (MKK) is a construction company seeking a public presence for its business. The company profile website design introduces MKK, its services, and completed projects to help prospective clients discover the company through search and learn about its work.",
+    "features": [
+      "Company profile and construction services",
+      "Portfolio of completed projects",
+      "Indonesian and English language options"
+    ],
+    "layoutDescription": "The responsive design presents the company profile and project portfolio on desktop and mobile.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/mkk/desktop.webp",
+        "alt": "MKK company website desktop design",
+        "description": "The desktop design introduces MKK and organizes its advantages, services, projects, information, and contact details."
+      },
+      {
+        "src": "/images/projects/mkk/mobile-menu.webp",
+        "alt": "MKK mobile navigation menu",
+        "description": "The mobile navigation opens a menu for the company sections and language selection."
+      },
+      {
+        "src": "/images/projects/mkk/mobile-page.webp",
+        "alt": "MKK responsive mobile page",
+        "description": "The mobile page stacks the company profile, services, project cards, information form, and contact details."
+      }
+    ],
+    "verified": false
   }
 ]
