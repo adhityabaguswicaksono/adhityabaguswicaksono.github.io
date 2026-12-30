@@ -26,7 +26,7 @@
       } else {
         figures.push({
           images: [image],
-          description: group ? project.layoutGroups![group] : image.description ?? '',
+          description: group ? project.layoutGroups?.[group] ?? '' : image.description ?? '',
           grouped: Boolean(group),
           group
         });

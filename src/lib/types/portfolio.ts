@@ -27,7 +27,7 @@ export interface Project {
   features: string[];
   technologies: string[];
   layouts: ProjectImage[];
-  layoutGroups?: Record<string, string>;
+  layoutGroups?: Partial<Record<string, string>>;
   layoutDescription: string;
   url?: string;
   verified: boolean;

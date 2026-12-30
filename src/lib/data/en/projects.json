@@ -350,5 +350,39 @@
       "seller-orders": "The transaction history shows order details and the total purchase amount.",
       "seller-communication": "Chat and notifications help sellers communicate and follow activity."
     }
+  },
+  {
+    "id": "poqir",
+    "title": "POQIR — Pembuat Kode QR",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer and Front End Developer",
+    "description": "POQIR (Pembuat Kode QR) is a web application for creating QR codes quickly and easily without intrusive ads. Users can enter text or a URL, customize the background and foreground colors, and download the generated code.",
+    "features": [
+      "Generate QR codes from text or URLs",
+      "Customize QR code background and foreground colors",
+      "Download the generated QR code"
+    ],
+    "layoutDescription": "The responsive website places the QR input and result side by side on desktop and stacks them on mobile.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "Vanilla JavaScript"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/poqir/desktop.webp",
+        "alt": "POQIR desktop QR generator",
+        "description": "The desktop layout displays the QR input and color controls alongside the generated code and download button."
+      },
+      {
+        "src": "/images/projects/poqir/mobile.webp",
+        "alt": "POQIR mobile QR generator",
+        "description": "The mobile layout stacks the input form and QR result for use on a narrow screen."
+      }
+    ],
+    "verified": false
   }
 ]

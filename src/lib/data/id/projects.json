@@ -350,5 +350,39 @@
       "seller-orders": "Riwayat transaksi menampilkan detail pesanan dan total belanja.",
       "seller-communication": "Chat dan notifikasi membantu penjual berkomunikasi serta memantau aktivitas."
     }
+  },
+  {
+    "id": "poqir",
+    "title": "POQIR — Pembuat Kode QR",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Web"
+    ],
+    "role": "Desainer UI/UX dan Pengembang Front End",
+    "description": "POQIR (Pembuat Kode QR) adalah situs untuk membuat kode QR dengan cepat dan mudah tanpa gangguan iklan. Pengguna dapat memasukkan teks atau URL, menyesuaikan warna dasar dan isi, lalu mengunduh kode yang dihasilkan.",
+    "features": [
+      "Membuat kode QR dari teks atau URL",
+      "Mengubah warna dasar dan isi kode QR",
+      "Mengunduh kode QR"
+    ],
+    "layoutDescription": "Situs responsif menampilkan formulir dan hasil QR berdampingan di desktop serta bertumpuk di mobile.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "Vanilla JavaScript"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/poqir/desktop.webp",
+        "alt": "Pembuat kode QR POQIR di desktop",
+        "description": "Tampilan desktop menempatkan formulir dan pengaturan warna di samping hasil QR serta tombol unduh."
+      },
+      {
+        "src": "/images/projects/poqir/mobile.webp",
+        "alt": "Pembuat kode QR POQIR di mobile",
+        "description": "Tampilan mobile menyusun formulir dan hasil QR secara vertikal agar sesuai dengan layar sempit."
+      }
+    ],
+    "verified": false
   }
 ]
