@@ -1,0 +1,88 @@
+[
+  {
+    "id": "gvj-full-time",
+    "company": "PT. Ganda Visi Jayatama (Concise)",
+    "role": "Junior Front End Web Developer",
+    "employmentType": "Penuh waktu",
+    "startDate": "2026-01",
+    "endDate": null,
+    "highlights": [
+      "Mengembangkan dan merawat aplikasi bisnis responsif dengan React, Vite, dan Electron.",
+      "Mengubah desain produk menjadi komponen front end yang bisa digunakan kembali, sekaligus mengintegrasikan API, validasi, dan pengelolaan state.",
+      "Bekerja bersama desainer UI/UX, pengembang back end, dan tim QA untuk menguji serta menyempurnakan fitur."
+    ],
+    "technologies": [
+      "React",
+      "Vite",
+      "Electron"
+    ],
+    "verified": false
+  },
+  {
+    "id": "gvj-part-time",
+    "company": "PT. Ganda Visi Jayatama (Concise)",
+    "role": "Junior Front End Web Developer",
+    "employmentType": "Paruh waktu",
+    "startDate": "2024-09",
+    "endDate": "2026-01",
+    "highlights": [
+      "Mengembangkan dan merawat antarmuka web dan desktop dengan React, Vite, dan Electron.",
+      "Mengintegrasikan API dan menangani data, validasi formulir, state aplikasi, serta error.",
+      "Menelusuri bug dan menguji fitur bersama tim desain, back end, dan QA."
+    ],
+    "technologies": [
+      "React",
+      "Vite",
+      "Electron"
+    ],
+    "verified": false
+  },
+  {
+    "id": "fishku-intern",
+    "company": "Fishku Indonesia",
+    "role": "Front End Web Developer",
+    "employmentType": "Magang",
+    "startDate": "2023-10",
+    "endDate": "2023-12",
+    "highlights": [
+      "Merancang dan membangun antarmuka situs perusahaan yang responsif dengan React dan Chakra UI.",
+      "Mengembangkan CMS untuk membantu tim internal mengelola konten.",
+      "Menguji situs dan CMS serta menyelesaikan masalah bersama tim desain dan pengembangan."
+    ],
+    "technologies": [
+      "React",
+      "Chakra UI"
+    ],
+    "verified": false
+  },
+  {
+    "id": "sucor-intern",
+    "company": "Sucor Sekuritas",
+    "role": "Front End Web Developer",
+    "employmentType": "Magang",
+    "startDate": "2023-03",
+    "endDate": "2023-08",
+    "highlights": [
+      "Membuat prototipe antarmuka dan mengembangkan aplikasi web loyalitas pelanggan.",
+      "Menganalisis kebutuhan teknis dan fungsional sebagai dasar desain dan pengembangan.",
+      "Mengoordinasikan pengerjaan serta menguji antarmuka dan fungsi aplikasi."
+    ],
+    "technologies": [],
+    "verified": false
+  },
+  {
+    "id": "ccsi-intern",
+    "company": "PT. China ComService Indonesia",
+    "role": "Staf Dokumentasi",
+    "employmentType": "Magang",
+    "startDate": "2019-08",
+    "endDate": "2019-12",
+    "highlights": [
+      "Mengelola dokumen terkait pekerjaan pembangunan dan perbaikan BTS.",
+      "Memeriksa kelengkapan dan kesesuaian dokumen bersama tim terkait.",
+      "Menata arsip agar dokumen mudah ditemukan saat dibutuhkan."
+    ],
+    "technologies": [],
+    "verified": false
+  }
+]

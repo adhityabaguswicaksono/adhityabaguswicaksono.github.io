@@ -1,0 +1,1299 @@
+[
+  {
+    "id": "e-cpo",
+    "title": "E-CPO (Electronic Crude Palm Oil)",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "E-CPO membantu perusahaan produksi minyak sawit mengelola administrasi dalam satu situs. Desainnya menyatukan absensi, catatan produksi, pengadaan, pengajuan dana, laporan keuangan, stok gudang, dan transaksi agar data lebih tertata dan transparan.",
+    "features": [
+      "Pengelolaan absensi karyawan",
+      "Pendataan hasil produksi sawit mentah dan jadi",
+      "Pendataan kebutuhan pengadaan perusahaan dan perkebunan",
+      "Pengajuan dana",
+      "Pelaporan keuangan",
+      "Pendataan stok gudang",
+      "Pencatatan transaksi keuangan"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/e-cpo/home-page.webp",
+        "alt": "E-CPO (Halaman utama)",
+        "description": "Halaman selamat datang memperkenalkan E-CPO dan membuka akses ke halaman masuk."
+      },
+      {
+        "src": "/images/projects/e-cpo/login-page.webp",
+        "alt": "E-CPO (Halaman masuk)",
+        "description": "Halaman masuk menyediakan kolom nama pengguna dan kata sandi untuk mengakses akun."
+      },
+      {
+        "src": "/images/projects/e-cpo/dashboard-page.webp",
+        "alt": "E-CPO (Dasbor)",
+        "description": "Dasbor menyambut pengguna dan mengelompokkan modul administrasi dalam menu utama."
+      },
+      {
+        "src": "/images/projects/e-cpo/absensi-page.webp",
+        "alt": "E-CPO (Absensi karyawan)",
+        "description": "Halaman absensi menampilkan catatan kehadiran karyawan dalam tabel."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-hasil-mentah-page-1.webp",
+        "alt": "E-CPO (Pendataan hasil mentah, halaman 1)",
+        "description": "Tabel hasil mentah memuat tanggal, jumlah buah yang dipanen, dan hasil timbang per sektor."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-hasil-mentah-page-2.webp",
+        "alt": "E-CPO (Pendataan hasil mentah, halaman 2)",
+        "description": "Formulir hasil mentah memuat tanggal, jumlah buah, dan hasil timbang."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-hasil-jadi-page-1.webp",
+        "alt": "E-CPO (Pendataan hasil jadi, halaman 1)",
+        "description": "Tabel hasil jadi menampilkan tanggal dan total produksi minyak dalam liter."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-kebutuhan-per-bulan-page-1.webp",
+        "alt": "E-CPO (Pendataan kebutuhan bulanan, halaman 1)",
+        "description": "Tabel kebutuhan bulanan mengelompokkan barang berdasarkan tanggal dan sektor, beserta jumlah dan statusnya."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-pengajuan-dana-page-1.webp",
+        "alt": "E-CPO (Pengajuan dana, halaman 1)",
+        "description": "Daftar proposal pengajuan dana menampilkan tanggal, keperluan, jumlah dana, dan status."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-pengajuan-dana-page-2.webp",
+        "alt": "E-CPO (Pengajuan dana, halaman 2)",
+        "description": "Formulir pengajuan dana memuat tanggal, jumlah dana yang diajukan, dan keperluan proposal."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-laporan-keuangan-page-1.webp",
+        "alt": "E-CPO (Laporan keuangan, halaman 1)",
+        "description": "Tabel laporan keuangan menampilkan tanggal, judul laporan, dan lampiran."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-laporan-stok-gudang-page-1.webp",
+        "alt": "E-CPO (Stok gudang, halaman 1)",
+        "description": "Tabel stok gudang menampilkan barang yang tersedia dan jumlahnya."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-laporan-transaksi-page-1.webp",
+        "alt": "E-CPO (Laporan transaksi, halaman 1)",
+        "description": "Tabel laporan transaksi menyusun detail transaksi, kuantitas, pemasukan, dan pengeluaran."
+      }
+    ],
+    "layoutDescription": "Prototipe Figma memperlihatkan alur administrasi dari pendataan produksi hingga pengajuan dana, laporan keuangan, dan stok gudang.",
+    "verified": false
+  },
+  {
+    "id": "lanpu",
+    "title": "LANPU (Lapangan Parkir UMN)",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Mobile"
+    ],
+    "role": "Desainer UI/UX dan Front End Web Developer (Mobile)",
+    "description": "LANPU (Lapangan Parkir UMN) adalah aplikasi parkir mobile untuk sivitas akademika Universitas Multimedia Nusantara. Dengan kode QR, riwayat parkir, dan informasi saldo, desain ini menawarkan alternatif untuk sistem yang bergantung pada kartu e-money serta mendukung pembayaran tanpa tiket kertas.",
+    "features": [
+      "Identitas kode QR untuk masuk dan keluar parkir",
+      "Riwayat parkir",
+      "Informasi saldo pembayaran parkir"
+    ],
+    "layoutDescription": "Tampilan mobile memperlihatkan akses akun, identitas QR, verifikasi parkir, pembayaran, riwayat, dan pengaturan akun.",
+    "technologies": [
+      "Figma",
+      "Android Studio",
+      "Firebase"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/lanpu/splash-screen.webp",
+        "alt": "LANPU (Layar pembuka)",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/lanpu/login-and-sign-up-screen.webp",
+        "alt": "LANPU (Akses akun)",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/lanpu/login-screen.webp",
+        "alt": "LANPU (Formulir masuk)",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/lanpu/sign-up-screen.webp",
+        "alt": "LANPU (Formulir pendaftaran)",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/lanpu/home-screen-not-entry.webp",
+        "alt": "LANPU (Halaman sebelum masuk parkir)",
+        "group": "parking-identity"
+      },
+      {
+        "src": "/images/projects/lanpu/home-screen-entry.webp",
+        "alt": "LANPU (Halaman parkir aktif)",
+        "group": "parking-identity"
+      },
+      {
+        "src": "/images/projects/lanpu/verification-parking-ticket.webp",
+        "alt": "LANPU (Verifikasi parkir)",
+        "group": "parking-payment"
+      },
+      {
+        "src": "/images/projects/lanpu/processing-payment-method-completed.webp",
+        "alt": "LANPU (Konfirmasi pembayaran)",
+        "group": "parking-payment"
+      },
+      {
+        "src": "/images/projects/lanpu/result-parking-ticket-out.webp",
+        "alt": "LANPU (Hasil tiket keluar)",
+        "group": "parking-payment"
+      },
+      {
+        "src": "/images/projects/lanpu/history-screen.webp",
+        "alt": "LANPU (Riwayat parkir)",
+        "group": "history-account"
+      },
+      {
+        "src": "/images/projects/lanpu/account-screen.webp",
+        "alt": "LANPU (Pengaturan akun)",
+        "group": "history-account"
+      }
+    ],
+    "verified": false,
+    "layoutGroups": {
+      "access": "Layar pembuka, sambutan, masuk, dan pendaftaran memperkenalkan aplikasi serta akses akun.",
+      "parking-identity": "Halaman utama menampilkan saldo dan identitas QR sebelum dan selama parkir.",
+      "parking-payment": "Layar verifikasi tiket dan pembayaran menampilkan detail parkir serta hasil keluar.",
+      "history-account": "Riwayat parkir dan pengaturan akun membuka akses ke catatan sebelumnya serta pengaturan profil."
+    }
+  },
+  {
+    "id": "lanpu-admin",
+    "title": "LANPU Admin (Admin Lapangan Parkir UMN)",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Mobile"
+    ],
+    "role": "Desainer UI/UX dan Front End Web Developer (Mobile)",
+    "description": "LANPU Admin mendukung petugas parkir dalam memproses transaksi LANPU. Aplikasi ini membantu petugas memindai kode QR saat pengguna masuk dan keluar, memeriksa durasi parkir, serta mengisi saldo pengguna.",
+    "features": [
+      "Pemindaian kode QR untuk identifikasi masuk dan keluar parkir",
+      "Verifikasi durasi dan tarif parkir",
+      "Pengisian ulang saldo pengguna LANPU"
+    ],
+    "layoutDescription": "Tampilan mobile mencakup akses admin, pemindaian tiket masuk dan keluar, pengisian saldo, serta konfirmasi transaksi.",
+    "technologies": [
+      "Figma",
+      "Android Studio",
+      "Firebase"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/lanpu-admin/splash-screen.webp",
+        "alt": "LANPU Admin (Layar pembuka)",
+        "group": "admin-access"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/login-screen.webp",
+        "alt": "LANPU Admin (Formulir masuk)",
+        "group": "admin-access"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/menu-screen.webp",
+        "alt": "LANPU Admin (Menu utama)",
+        "group": "admin-access"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/gate-in-screen.webp",
+        "alt": "LANPU Admin (Pemindai masuk)",
+        "group": "gate-identification"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/gate-out-screen.webp",
+        "alt": "LANPU Admin (Pemindai keluar)",
+        "group": "gate-identification"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/verification-parking-ticket.webp",
+        "alt": "LANPU Admin (Verifikasi tiket)",
+        "group": "verification-topup"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/gate-in-screen-1.webp",
+        "alt": "LANPU Admin (Pengisian saldo)",
+        "group": "verification-topup"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/processing-parking-ticket-completed.webp",
+        "alt": "LANPU Admin (Tiket diproses)",
+        "group": "confirmation"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/processing-payment-method-completed.webp",
+        "alt": "LANPU Admin (Pembayaran diproses)",
+        "group": "confirmation"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/greeting-in-to-customer.webp",
+        "alt": "LANPU Admin (Sapaan masuk)",
+        "group": "confirmation"
+      }
+    ],
+    "verified": false,
+    "layoutGroups": {
+      "admin-access": "Layar pembuka, masuk, dan menu utama membuka akses ke fungsi administrator.",
+      "gate-identification": "Gate In dan Gate Out meminta petugas memindai kode QR pengguna LANPU.",
+      "verification-topup": "Verifikasi tiket menampilkan detail parkir, sementara formulir isi saldo memuat ID pengguna dan nominal.",
+      "confirmation": "Layar konfirmasi dan sapaan menyampaikan hasil pemrosesan parkir serta pembayaran."
+    }
+  },
+  {
+    "id": "ufood",
+    "title": "UFOOD",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "UFOOD adalah aplikasi jual beli makanan dan minuman untuk sivitas akademika Universitas Multimedia Nusantara. Pembeli bisa mencari toko yang sedang buka lewat peta, memesan lebih awal, membayar secara daring, dan menghubungi penjual. Penjual bisa mengelola toko, menu, serta pesanan pelanggan.",
+    "features": [
+      "Pembeli mencari toko terdekat yang sedang buka melalui peta",
+      "Pembeli memesan dan membayar secara daring",
+      "Pembeli menghubungi penjual",
+      "Penjual mengelola profil toko dan menu",
+      "Penjual mengatur pesanan pelanggan",
+      "Penjual menghubungi pembeli"
+    ],
+    "layoutDescription": "Prototipe interaktif memperlihatkan alur pembeli dari pencarian toko hingga pembayaran dan chat, serta alur penjual untuk mengelola toko dan pesanan.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/ufood/splash-screen.webp",
+        "alt": "UFOOD penjual (Layar pembuka)",
+        "group": "seller-access"
+      },
+      {
+        "src": "/images/projects/ufood/login-customer.webp",
+        "alt": "UFOOD penjual (Masuk)",
+        "group": "seller-access"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/proximity-tab-canteen.webp",
+        "alt": "UFOOD pembeli (Kantin terdekat)",
+        "group": "buyer-discovery"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/basket.webp",
+        "alt": "UFOOD pembeli (Keranjang)",
+        "group": "buyer-basket"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/bakmi-umn-tab-2.webp",
+        "alt": "UFOOD pembeli (Konfirmasi pesanan)",
+        "group": "buyer-checkout"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/bakmi-umn-tab-3.webp",
+        "alt": "UFOOD pembeli (Pilihan pembayaran)",
+        "group": "buyer-checkout"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/bakmi-umn-tab-4.webp",
+        "alt": "UFOOD pembeli (Hasil pembayaran)",
+        "group": "buyer-checkout"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/chat-tab-1.webp",
+        "alt": "UFOOD pembeli (Chat penjual)",
+        "group": "buyer-chat"
+      },
+      {
+        "src": "/images/projects/ufood/home-tab.webp",
+        "alt": "UFOOD penjual (Beranda penjual)",
+        "group": "seller-store"
+      },
+      {
+        "src": "/images/projects/ufood/store-2.webp",
+        "alt": "UFOOD penjual (Tambah menu)",
+        "group": "seller-store"
+      },
+      {
+        "src": "/images/projects/ufood/mengatur-pemesanan-1.webp",
+        "alt": "UFOOD penjual (Riwayat transaksi)",
+        "group": "seller-orders"
+      },
+      {
+        "src": "/images/projects/ufood/chat-tab.webp",
+        "alt": "UFOOD penjual (Kotak masuk chat)",
+        "group": "seller-communication"
+      },
+      {
+        "src": "/images/projects/ufood/notification-tab.webp",
+        "alt": "UFOOD penjual (Notifikasi)",
+        "group": "seller-communication"
+      }
+    ],
+    "verified": false,
+    "layoutGroups": {
+      "seller-access": "Layar pembuka dan masuk memperkenalkan UFOOD serta memberi akses akun penjual.",
+      "buyer-discovery": "Peta menampilkan kantin terdekat dan pilihan lokasi tujuan.",
+      "buyer-basket": "Keranjang mengelompokkan item pilihan dan total belanja berdasarkan toko.",
+      "buyer-checkout": "Pembeli meninjau pesanan, memilih metode pembayaran daring, lalu menerima nomor antrean dan kode QR setelah pembayaran.",
+      "buyer-chat": "Halaman chat pembeli mendukung komunikasi langsung dengan penjual.",
+      "seller-store": "Beranda penjual memberi akses pengelolaan toko, dan formulir menu mendukung penambahan item.",
+      "seller-orders": "Riwayat transaksi menampilkan detail pesanan dan total belanja.",
+      "seller-communication": "Chat dan notifikasi membantu penjual berkomunikasi serta memantau aktivitas."
+    }
+  },
+  {
+    "id": "poqir",
+    "title": "POQIR (Pembuat Kode QR)",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Web"
+    ],
+    "role": "Desainer UI/UX dan Front End Web Developer",
+    "description": "POQIR (Pembuat Kode QR) membantu pengguna membuat kode QR dengan cepat tanpa terganggu iklan. Pengguna bisa memasukkan teks atau URL, memilih warna dasar dan isi kode, lalu mengunduh hasilnya.",
+    "features": [
+      "Membuat kode QR dari teks atau URL",
+      "Mengubah warna dasar dan isi kode QR",
+      "Mengunduh kode QR"
+    ],
+    "layoutDescription": "Di desktop, formulir dan hasil QR tampil berdampingan. Di mobile, keduanya disusun ke bawah agar mudah digunakan.",
+    "technologies": [
+      "Figma",
+      "HTML",
+      "CSS",
+      "Vanilla JavaScript"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/poqir/desktop.webp",
+        "alt": "Pembuat kode QR POQIR di desktop",
+        "description": "Tampilan desktop menempatkan formulir dan pengaturan warna di samping hasil QR serta tombol unduh."
+      },
+      {
+        "src": "/images/projects/poqir/mobile.webp",
+        "alt": "Pembuat kode QR POQIR di mobile",
+        "description": "Tampilan mobile menyusun formulir dan hasil QR secara vertikal agar sesuai dengan layar sempit."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "mkk",
+    "title": "MKK (Mega Karya Konstruksi)",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "Mega Karya Konstruksi (MKK) membutuhkan situs untuk memperkenalkan perusahaan dan hasil pekerjaannya. Desain ini menampilkan profil, layanan, dan portofolio proyek agar calon klien lebih mudah mengenal MKK melalui pencarian web.",
+    "features": [
+      "Profil perusahaan dan layanan konstruksi",
+      "Portofolio proyek yang telah dikerjakan",
+      "Pilihan bahasa Indonesia dan Inggris"
+    ],
+    "layoutDescription": "Tampilan desktop dan mobile memperkenalkan profil perusahaan serta portofolio proyek konstruksi.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/mkk/desktop.webp",
+        "alt": "Desain situs perusahaan MKK di desktop",
+        "description": "Desain desktop memperkenalkan MKK serta menyusun keunggulan, layanan, proyek, informasi, dan kontak."
+      },
+      {
+        "src": "/images/projects/mkk/mobile-menu.webp",
+        "alt": "Menu navigasi MKK di mobile",
+        "description": "Navigasi mobile membuka menu bagian perusahaan dan pilihan bahasa."
+      },
+      {
+        "src": "/images/projects/mkk/mobile-page.webp",
+        "alt": "Halaman responsif MKK di mobile",
+        "description": "Halaman mobile menyusun profil perusahaan, layanan, kartu proyek, formulir informasi, dan kontak secara vertikal."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "loyalty-sucor",
+    "title": "Loyalty Sucor Sekuritas",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Web"
+    ],
+    "role": "Desainer UI/UX dan Front End Web Developer",
+    "description": "Loyalty Sucor Sekuritas adalah katalog web yang memperkenalkan merchant mitra Sucor Sekuritas. Nasabah bisa melihat keuntungan yang tersedia serta syarat dan ketentuan dari setiap merchant.",
+    "features": [
+      "Katalog merchant mitra",
+      "Informasi merchant dan keuntungan nasabah",
+      "Syarat keuntungan setiap merchant"
+    ],
+    "layoutDescription": "Tampilan desktop dan mobile mencakup katalog merchant, detail keuntungan, serta halaman saat terjadi kesalahan.",
+    "technologies": [
+      "Figma",
+      "React JS"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/loyalty-sucor/home-desktop.webp",
+        "alt": "Katalog desktop",
+        "description": "Katalog desktop menampilkan merchant mitra dan membuka akses ke detailnya."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/detail-desktop.webp",
+        "alt": "Detail merchant desktop",
+        "description": "Halaman detail menampilkan informasi merchant dan keuntungan bagi nasabah Sucor Sekuritas."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/home-mobile.webp",
+        "alt": "Katalog mobile",
+        "description": "Katalog mobile menyusun daftar merchant agar mudah dijelajahi pada layar sempit."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/detail-mobile.webp",
+        "alt": "Detail merchant mobile",
+        "description": "Halaman detail mobile menyusun informasi merchant dan keuntungan nasabah secara vertikal."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/catalog-error.webp",
+        "alt": "Error katalog",
+        "description": "Halaman error katalog menjelaskan bahwa merchant gagal dimuat dan menyediakan aksi coba lagi."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/merchant-not-found.webp",
+        "alt": "Merchant tidak ditemukan",
+        "description": "Halaman tidak ditemukan memberi tahu pengunjung bahwa merchant yang diminta tidak tersedia."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "spot",
+    "title": "SPOT (Sucor Personal Online Trading)",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Web"
+    ],
+    "role": "Desainer UI/UX dan Front End Web Developer",
+    "description": "SPOT (Sucor Personal Online Trading) adalah aplikasi Sucor Sekuritas untuk mengakses pasar modal Indonesia. Situs pendukungnya memudahkan pelanggan menemukan tautan unduhan, panduan penggunaan, dan layanan bantuan.",
+    "features": [
+      "Mengunduh SPOT untuk desktop, Android, dan iOS",
+      "Mengakses panduan penggunaan SPOT",
+      "Mencari bantuan dan pertanyaan yang sering diajukan"
+    ],
+    "layoutDescription": "Tampilan desktop dan mobile menata tautan unduhan, panduan penggunaan, dan bantuan agar mudah ditemukan.",
+    "technologies": [
+      "Figma",
+      "React JS"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/spot/home.webp",
+        "alt": "Beranda SPOT",
+        "description": "Beranda memperkenalkan SPOT dan mengarahkan pengunjung ke sumber informasi produk."
+      },
+      {
+        "src": "/images/projects/spot/downloads.webp",
+        "alt": "Unduhan aplikasi SPOT",
+        "description": "Halaman unduhan menyediakan aplikasi SPOT untuk desktop, Android, dan iOS."
+      },
+      {
+        "src": "/images/projects/spot/guide-list.webp",
+        "alt": "Pilihan buku panduan SPOT",
+        "description": "Halaman panduan menyediakan pilihan panduan penggunaan desktop dan mobile."
+      },
+      {
+        "src": "/images/projects/spot/guide-reader.webp",
+        "alt": "Pembaca panduan SPOT desktop",
+        "description": "Pembaca panduan menampilkan buku panduan pengguna SPOT desktop."
+      },
+      {
+        "src": "/images/projects/spot/faq.webp",
+        "alt": "Pertanyaan umum SPOT",
+        "description": "Halaman FAQ mengelompokkan pertanyaan umum dan membuka akses ke bantuan lanjutan."
+      },
+      {
+        "src": "/images/projects/spot/about.webp",
+        "alt": "Tentang SPOT",
+        "description": "Halaman tentang kami memperkenalkan SPOT dan tujuannya."
+      },
+      {
+        "src": "/images/projects/spot/mobile-downloads.webp",
+        "alt": "Unduhan SPOT mobile",
+        "description": "Halaman unduhan mobile menyusun pilihan sistem operasi secara vertikal untuk layar sempit."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "fishku",
+    "title": "Fishku Indonesia",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Web"
+    ],
+    "role": "Desainer UI/UX dan Front End Web Developer",
+    "description": "Fishku Indonesia adalah startup perikanan di bawah program Bangkit yang berfokus pada digitalisasi dan modernisasi rantai pasok. Situs profilnya memperkenalkan perusahaan melalui informasi karier, artikel, pusat bantuan, dan kanal kontak.",
+    "features": [
+      "Lowongan dan detail karier",
+      "Artikel berdasarkan kategori",
+      "Pusat bantuan dengan topik dan jawaban",
+      "Kontak perusahaan dan formulir masukan"
+    ],
+    "layoutDescription": "Tampilan desktop dan mobile mencakup profil perusahaan, karier, artikel, pusat bantuan, dan kontak.",
+    "technologies": [
+      "Figma",
+      "React JS",
+      "Chakra UI",
+      "Firebase"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/fishku/home-desktop.webp",
+        "alt": "Fishku desktop (beranda)",
+        "description": "Beranda memperkenalkan Fishku, layanan, testimoni, artikel, dan pertanyaan umum."
+      },
+      {
+        "src": "/images/projects/fishku/about-desktop.webp",
+        "alt": "Fishku desktop (tentang)",
+        "description": "Halaman tentang Fishku menampilkan cerita perusahaan, struktur organisasi, dan tim."
+      },
+      {
+        "src": "/images/projects/fishku/careers-desktop.webp",
+        "alt": "Fishku desktop (karier)",
+        "description": "Halaman karier menampilkan lowongan dan filter untuk mencari posisi."
+      },
+      {
+        "src": "/images/projects/fishku/career-detail-desktop.webp",
+        "alt": "Fishku desktop (detail karier)",
+        "description": "Halaman detail karier menampilkan informasi posisi yang dipilih."
+      },
+      {
+        "src": "/images/projects/fishku/articles-desktop.webp",
+        "alt": "Fishku desktop (artikel)",
+        "description": "Halaman artikel mengelompokkan publikasi berdasarkan kategori dan menampilkan kartu artikel."
+      },
+      {
+        "src": "/images/projects/fishku/article-detail-desktop.webp",
+        "alt": "Fishku desktop (detail artikel)",
+        "description": "Halaman detail artikel menampilkan artikel pilihan dan area diskusi."
+      },
+      {
+        "src": "/images/projects/fishku/help-desktop.webp",
+        "alt": "Fishku desktop (pusat bantuan)",
+        "description": "Pusat bantuan mengelompokkan topik dan pertanyaan yang sering diajukan."
+      },
+      {
+        "src": "/images/projects/fishku/help-topic-desktop.webp",
+        "alt": "Fishku desktop (topik bantuan)",
+        "description": "Halaman topik bantuan menampilkan pertanyaan dalam topik yang dipilih."
+      },
+      {
+        "src": "/images/projects/fishku/help-detail-desktop.webp",
+        "alt": "Fishku desktop (detail bantuan)",
+        "description": "Halaman detail bantuan menampilkan jawaban dan informasi dukungan terkait."
+      },
+      {
+        "src": "/images/projects/fishku/contact-desktop.webp",
+        "alt": "Fishku desktop (kontak)",
+        "description": "Halaman kontak menyediakan informasi kontak perusahaan dan formulir pesan."
+      },
+      {
+        "src": "/images/projects/fishku/home-mobile.webp",
+        "alt": "Beranda Fishku mobile",
+        "description": "Beranda mobile menyusun informasi perusahaan, layanan, artikel, dan bantuan secara vertikal."
+      },
+      {
+        "src": "/images/projects/fishku/menu-mobile.webp",
+        "alt": "Menu Fishku mobile",
+        "description": "Menu mobile membuka akses ke bagian perusahaan dan pilihan bahasa."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "si-domani",
+    "title": "SI DOMANI (Sistem Pakar Diagnosis Malnutrisi Anak Balita)",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Web"
+    ],
+    "role": "Desainer UI/UX dan Front End Web Developer",
+    "description": "SI DOMANI adalah konsep sistem pakar berbasis web untuk membantu skrining awal malnutrisi pada anak di bawah 60 bulan. Sistem menganalisis jawaban formulir dengan metode Forward Chaining, dengan rujukan desain Standar Antropometri Anak dalam Permenkes Nomor 2 Tahun 2020.",
+    "features": [
+      "Formulir skrining gizi anak terpandu",
+      "Analisis jawaban menggunakan Forward Chaining",
+      "Hasil skrining dan ringkasan jawaban"
+    ],
+    "layoutDescription": "Tampilan responsif memandu pengguna melalui formulir skrining, hasil, dan petunjuk penggunaan.",
+    "technologies": [
+      "Figma",
+      "HTML",
+      "CSS",
+      "Vanilla JavaScript"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/si-domani/home.webp",
+        "alt": "Beranda SI DOMANI",
+        "description": "Beranda memperkenalkan SI DOMANI dan membuka akses ke formulir skrining."
+      },
+      {
+        "src": "/images/projects/si-domani/screening-start.webp",
+        "alt": "Pengantar skrining",
+        "description": "Halaman awal menjelaskan cara memulai pertanyaan skrining."
+      },
+      {
+        "src": "/images/projects/si-domani/screening-form.webp",
+        "alt": "Formulir skrining",
+        "description": "Formulir mengumpulkan jawaban melalui serangkaian pertanyaan tentang anak."
+      },
+      {
+        "src": "/images/projects/si-domani/screening-result.webp",
+        "alt": "Hasil skrining",
+        "description": "Halaman hasil menampilkan analisis dan jawaban yang digunakan dalam skrining."
+      },
+      {
+        "src": "/images/projects/si-domani/tutorial.webp",
+        "alt": "Tutorial penggunaan",
+        "description": "Tutorial menjelaskan cara mengisi formulir dan melihat hasil."
+      },
+      {
+        "src": "/images/projects/si-domani/about.webp",
+        "alt": "Tentang SI DOMANI",
+        "description": "Halaman tentang menjelaskan SI DOMANI dan latar belakang pengembangannya."
+      },
+      {
+        "src": "/images/projects/si-domani/home-mobile.webp",
+        "alt": "Beranda mobile",
+        "description": "Beranda mobile membuka akses ke formulir skrining."
+      },
+      {
+        "src": "/images/projects/si-domani/menu-mobile.webp",
+        "alt": "Navigasi mobile",
+        "description": "Menu mobile memuat bagian beranda, periksa, tutorial, dan tentang."
+      },
+      {
+        "src": "/images/projects/si-domani/form-mobile.webp",
+        "alt": "Formulir skrining mobile",
+        "description": "Formulir mobile menampilkan pertanyaan skrining dan pilihan jawaban."
+      },
+      {
+        "src": "/images/projects/si-domani/result-mobile.webp",
+        "alt": "Hasil skrining mobile",
+        "description": "Hasil mobile menyajikan analisis dalam tampilan vertikal."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "aclean",
+    "title": "AClean",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Web"
+    ],
+    "role": "Desainer UI/UX dan Front End Web Developer",
+    "description": "AClean adalah konsep marketplace layanan perawatan AC berbasis web dengan teknologi blockchain. Pelanggan bisa menghubungkan dompet MetaMask untuk mencari layanan dan bertransaksi dengan kripto. Penyedia juga bisa menambahkan layanan melalui dompet kripto.",
+    "features": [
+      "Daftar atau masuk menggunakan MetaMask",
+      "Menambahkan layanan perawatan AC melalui dompet kripto",
+      "Memesan dan bertransaksi menggunakan dompet kripto"
+    ],
+    "layoutDescription": "Tampilan mencakup pencarian layanan, ruang kerja penyedia, pemesanan, akses dompet, dan riwayat transaksi.",
+    "technologies": [
+      "Figma",
+      "React JS",
+      "MetaMask"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/aclean/home.webp",
+        "alt": "Beranda AClean",
+        "description": "Beranda menampilkan layanan perawatan AC yang tersedia di pasar daring."
+      },
+      {
+        "src": "/images/projects/aclean/service-detail.webp",
+        "alt": "Detail layanan",
+        "description": "Halaman detail menampilkan layanan AC yang dipilih beserta informasinya."
+      },
+      {
+        "src": "/images/projects/aclean/order.webp",
+        "alt": "Pemesanan layanan",
+        "description": "Formulir pesanan mengumpulkan informasi yang diperlukan untuk memesan layanan."
+      },
+      {
+        "src": "/images/projects/aclean/workspace.webp",
+        "alt": "Workspace penyedia",
+        "description": "Workspace menampilkan daftar layanan penyedia dan akses ke pengelolaannya."
+      },
+      {
+        "src": "/images/projects/aclean/new-service.webp",
+        "alt": "Layanan baru",
+        "description": "Formulir layanan baru menyediakan kolom untuk menerbitkan layanan AC."
+      },
+      {
+        "src": "/images/projects/aclean/your-service.webp",
+        "alt": "Detail layanan penyedia",
+        "description": "Halaman detail layanan penyedia menampilkan informasi layanan yang diterbitkan."
+      },
+      {
+        "src": "/images/projects/aclean/transactions.webp",
+        "alt": "Riwayat transaksi",
+        "description": "Riwayat transaksi menampilkan daftar transaksi layanan untuk ditinjau."
+      },
+      {
+        "src": "/images/projects/aclean/transaction-detail.webp",
+        "alt": "Detail transaksi",
+        "description": "Halaman detail transaksi menampilkan informasi yang tercatat untuk transaksi layanan."
+      },
+      {
+        "src": "/images/projects/aclean/mobile-menu.webp",
+        "alt": "Menu dompet mobile",
+        "description": "Menu mobile menyediakan navigasi dan aksi Connect to Wallet."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "gocas",
+    "title": "GoCas",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "GoCas adalah layanan penyewaan powerbank di lokasi mitra. Desain situsnya membantu pengguna menemukan lokasi penyewaan melalui peta sekaligus mengenal layanan dan perusahaan.",
+    "features": [
+      "Informasi layanan penyewaan powerbank",
+      "Peta lokasi penyewaan powerbank",
+      "Informasi perusahaan, pengguna, dan mitra"
+    ],
+    "layoutDescription": "Tampilan desktop memperkenalkan layanan, lokasi penyewaan, informasi perusahaan, dan bantuan.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/gocas/home.webp",
+        "alt": "Beranda GoCas",
+        "description": "Beranda memperkenalkan GoCas dan layanan penyewaan powerbank."
+      },
+      {
+        "src": "/images/projects/gocas/locations.webp",
+        "alt": "Peta lokasi penyewaan",
+        "description": "Halaman lokasi menampilkan titik penyewaan pada peta dan daftar lokasi."
+      },
+      {
+        "src": "/images/projects/gocas/location-detail.webp",
+        "alt": "Detail lokasi penyewaan",
+        "description": "Tampilan detail lokasi menyajikan informasi titik penyewaan yang dipilih."
+      },
+      {
+        "src": "/images/projects/gocas/about.webp",
+        "alt": "Tentang GoCas",
+        "description": "Halaman tentang kami memperkenalkan perusahaan dan layanannya."
+      },
+      {
+        "src": "/images/projects/gocas/users.webp",
+        "alt": "Informasi pengguna",
+        "description": "Halaman pengguna menjelaskan pengalaman penyewaan GoCas bagi pelanggan."
+      },
+      {
+        "src": "/images/projects/gocas/partners.webp",
+        "alt": "Informasi mitra",
+        "description": "Halaman partner memperkenalkan penawaran kerja sama dan mitra yang tersedia."
+      },
+      {
+        "src": "/images/projects/gocas/faq.webp",
+        "alt": "FAQ GoCas",
+        "description": "Halaman FAQ menyusun pertanyaan yang sering diajukan tentang GoCas."
+      },
+      {
+        "src": "/images/projects/gocas/contact.webp",
+        "alt": "Kontak GoCas",
+        "description": "Halaman kontak menyediakan formulir untuk menghubungi GoCas."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "jod-indonesia",
+    "title": "JOD Indonesia",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "JOD Indonesia menghubungkan bisnis dengan pekerja gig terampil melalui satu layanan. Desain situsnya memperkenalkan perusahaan, produk yang ditawarkan, dan cara menghubungi tim JOD.",
+    "features": [
+      "Informasi produk JOD",
+      "Profil perusahaan",
+      "Pertanyaan umum mengenai produk",
+      "Informasi dan formulir kontak perusahaan"
+    ],
+    "layoutDescription": "Tampilan desktop dan mobile mencakup informasi perusahaan, produk, FAQ, dan pilihan kontak.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/jod-indonesia/home.webp",
+        "alt": "Beranda JOD",
+        "description": "Beranda memperkenalkan JOD dan layanannya untuk menghubungkan bisnis dengan pekerja lepas."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/about.webp",
+        "alt": "Tentang JOD",
+        "description": "Halaman tentang JOD menampilkan profil perusahaan dan tujuannya."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/faq.webp",
+        "alt": "FAQ JOD",
+        "description": "Halaman FAQ menampilkan pertanyaan umum mengenai produk JOD."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/faq-results.webp",
+        "alt": "Hasil FAQ yang sesuai",
+        "description": "Tampilan hasil pencarian FAQ menampilkan pertanyaan yang sesuai."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/faq-empty.webp",
+        "alt": "Hasil FAQ kosong",
+        "description": "Tampilan FAQ memberi tahu pengunjung ketika pertanyaan yang sesuai tidak ditemukan."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/contact.webp",
+        "alt": "Kontak JOD",
+        "description": "Halaman kontak menyediakan formulir dan informasi kontak perusahaan."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/home-mobile.webp",
+        "alt": "Beranda JOD mobile",
+        "description": "Beranda mobile menyusun informasi produk dan perusahaan untuk layar sempit."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/menu-mobile.webp",
+        "alt": "Menu JOD mobile",
+        "description": "Menu mobile membuka akses ke bagian utama situs perusahaan."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "rodja-tv",
+    "title": "Rodja TV Website",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "Rodja TV adalah saluran televisi swasta bertema Islam yang mengudara melalui satelit dan platform digital. Desain situsnya membantu pengunjung menemukan program, jadwal, artikel, berita, informasi karier, dan siaran langsung.",
+    "features": [
+      "Daftar dan detail program acara",
+      "Jadwal siaran harian",
+      "Informasi karier",
+      "Artikel dan berita",
+      "Akses siaran langsung"
+    ],
+    "layoutDescription": "Tampilan desktop menata informasi acara, jadwal, publikasi, karier, dan siaran langsung.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/rodja-tv/home.webp",
+        "alt": "Beranda Rodja TV",
+        "description": "Beranda menampilkan program, siaran langsung, artikel, dan informasi Rodja TV lainnya."
+      },
+      {
+        "src": "/images/projects/rodja-tv/programs.webp",
+        "alt": "Daftar program",
+        "description": "Halaman program menampilkan daftar acara dan akses ke detailnya."
+      },
+      {
+        "src": "/images/projects/rodja-tv/program-detail.webp",
+        "alt": "Detail program",
+        "description": "Halaman detail program menampilkan informasi acara yang dipilih."
+      },
+      {
+        "src": "/images/projects/rodja-tv/schedule.webp",
+        "alt": "Jadwal acara",
+        "description": "Halaman jadwal menyusun waktu siaran berdasarkan hari."
+      },
+      {
+        "src": "/images/projects/rodja-tv/careers.webp",
+        "alt": "Daftar karier",
+        "description": "Halaman karier menampilkan lowongan dan kolom pencarian."
+      },
+      {
+        "src": "/images/projects/rodja-tv/career-detail.webp",
+        "alt": "Detail karier",
+        "description": "Halaman detail karier menampilkan tanggung jawab dan persyaratan pekerjaan."
+      },
+      {
+        "src": "/images/projects/rodja-tv/articles.webp",
+        "alt": "Daftar artikel",
+        "description": "Halaman artikel menampilkan daftar publikasi dan pencarian."
+      },
+      {
+        "src": "/images/projects/rodja-tv/article-detail.webp",
+        "alt": "Detail artikel",
+        "description": "Halaman detail artikel menampilkan artikel yang dipilih."
+      },
+      {
+        "src": "/images/projects/rodja-tv/information.webp",
+        "alt": "Daftar berita",
+        "description": "Halaman informasi menampilkan berita dan pembaruan Rodja TV."
+      },
+      {
+        "src": "/images/projects/rodja-tv/information-detail.webp",
+        "alt": "Detail berita",
+        "description": "Halaman detail informasi menampilkan pembaruan berita yang dipilih."
+      },
+      {
+        "src": "/images/projects/rodja-tv/live.webp",
+        "alt": "Siaran langsung",
+        "description": "Halaman siaran langsung menyediakan pemutar untuk siaran yang sedang berlangsung."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "rodja-donation",
+    "title": "Donasi Rodja Website",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "Donasi Rodja menyatukan informasi donasi dari Rodja (Yayasan Cahaya Sunnah). Desain situs ini membantu donatur melihat program ZIS, Qurban, dan kontribusi lainnya, serta mengakses informasi penyaluran, laporan keuangan, dan dokumentasi kegiatan.",
+    "features": [
+      "Informasi program dan penyaluran donasi",
+      "Informasi rekening dan panduan konfirmasi kontribusi",
+      "Laporan keuangan dan dokumentasi kegiatan"
+    ],
+    "layoutDescription": "Tampilan desktop menyajikan informasi donasi dan sumber untuk memantau penyalurannya.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/donasi-rodja/desktop.webp",
+        "alt": "Halaman Donasi Rodja desktop",
+        "description": "Desain desktop menyatukan program donasi, informasi rekening, laporan keuangan, dan dokumentasi kegiatan."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "attendify",
+    "title": "Attendify",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Mobile"
+    ],
+    "role": "Desainer UI/UX dan Front End Web Developer (Mobile)",
+    "description": "Attendify adalah aplikasi absensi mobile untuk karyawan dan tim personalia. Aplikasi ini membantu mencatat jam masuk dan keluar, menampilkan rekap kehadiran bulanan, serta memfasilitasi pengajuan izin.",
+    "features": [
+      "Pencatatan jam masuk dan keluar karyawan",
+      "Rekap kehadiran bulanan",
+      "Pengajuan izin dan pemantauan status"
+    ],
+    "layoutDescription": "Tampilan mobile memandu karyawan mencatat kehadiran, melihat rekap bulanan, dan mengajukan izin.",
+    "layoutGroups": {
+      "access": "Layar pembuka, masuk, dan dasbor memperkenalkan Attendify serta membuka akses ke fitur absensi dan akun.",
+      "attendance": "Layar masuk dan keluar mencatat waktu kedatangan dan kepulangan karyawan.",
+      "summary": "Rekap bulanan mengelompokkan catatan kehadiran berdasarkan bulan untuk ditinjau.",
+      "requests": "Menu perizinan dan formulir membantu karyawan mengirim pengajuan serta melihat konfirmasinya.",
+      "permission-records": "Halaman status dan jatah izin menampilkan perkembangan pengajuan serta alokasi izin.",
+      "profile": "Profil akun menampilkan informasi karyawan dan pengaturan akun."
+    },
+    "technologies": [
+      "Figma",
+      "Capacitor",
+      "React JS",
+      "Firebase",
+      "Ionic"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/attendify/splash.webp",
+        "alt": "Layar pembuka",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/attendify/login.webp",
+        "alt": "Masuk",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/attendify/dashboard.webp",
+        "alt": "Dasbor",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/attendify/check-in.webp",
+        "alt": "Konfirmasi jam masuk",
+        "group": "attendance"
+      },
+      {
+        "src": "/images/projects/attendify/check-out.webp",
+        "alt": "Konfirmasi jam keluar",
+        "group": "attendance"
+      },
+      {
+        "src": "/images/projects/attendify/monthly-summary.webp",
+        "alt": "Rekap kehadiran bulanan",
+        "group": "summary"
+      },
+      {
+        "src": "/images/projects/attendify/permissions.webp",
+        "alt": "Menu perizinan",
+        "group": "requests"
+      },
+      {
+        "src": "/images/projects/attendify/request-form.webp",
+        "alt": "Formulir izin",
+        "group": "requests"
+      },
+      {
+        "src": "/images/projects/attendify/request-confirmation.webp",
+        "alt": "Konfirmasi pengajuan izin",
+        "group": "requests"
+      },
+      {
+        "src": "/images/projects/attendify/request-status.webp",
+        "alt": "Status izin",
+        "group": "permission-records"
+      },
+      {
+        "src": "/images/projects/attendify/permission-quota.webp",
+        "alt": "Jatah izin",
+        "group": "permission-records"
+      },
+      {
+        "src": "/images/projects/attendify/profile.webp",
+        "alt": "Profil akun",
+        "group": "profile"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "breezex",
+    "title": "Kipas Angin BreezeX Product Website",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "Desain situs produk kipas BreezeX menampilkan keunggulan, spesifikasi, dan pilihan pembelian dalam satu halaman agar pengunjung mudah mengenal produknya.",
+    "features": [
+      "Informasi produk kipas BreezeX",
+      "Keunggulan dan spesifikasi produk",
+      "Akses pembelian"
+    ],
+    "layoutDescription": "Tampilan desktop memperlihatkan desain kipas, keunggulan, spesifikasi, dan pilihan pembelian.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/breezex/desktop.webp",
+        "alt": "Situs produk BreezeX desktop",
+        "description": "Halaman desktop menampilkan desain kipas, keunggulan, spesifikasi, dan aksi pembelian."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "eyd",
+    "title": "EYD (Ejaan Bahasa Indonesia yang Disempurnakan)",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "EYD adalah konsep situs referensi untuk membantu pelajar mempelajari Ejaan Bahasa Indonesia yang Disempurnakan. Desainnya mencakup pengantar, sejarah perkembangan ejaan, dan halaman materi dengan mode terang dan gelap.",
+    "features": [
+      "Halaman utama pengenalan EYD",
+      "Halaman sejarah perkembangan ejaan",
+      "Halaman materi dengan navigasi topik",
+      "Mode terang dan gelap"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/eyd/home-desktop.webp",
+        "alt": "EYD (Beranda desktop)",
+        "description": "Beranda memperkenalkan Ejaan Bahasa Indonesia yang Disempurnakan Edisi V dan membuka akses ke materi serta sejarah."
+      },
+      {
+        "src": "/images/projects/eyd/history-desktop.webp",
+        "alt": "EYD (Sejarah desktop)",
+        "description": "Halaman sejarah menyajikan perkembangan ejaan bahasa Indonesia dalam bentuk bacaan."
+      },
+      {
+        "src": "/images/projects/eyd/reading-light.webp",
+        "alt": "EYD (Halaman isi mode terang)",
+        "description": "Tampilan baca terang menempatkan navigasi materi di samping isi dan daftar bagian."
+      },
+      {
+        "src": "/images/projects/eyd/reading-focus-light.webp",
+        "alt": "EYD (Halaman isi terang)",
+        "description": "Tampilan terang menampilkan isi bacaan serta navigasi ke materi sebelumnya dan berikutnya."
+      },
+      {
+        "src": "/images/projects/eyd/reading-dark.webp",
+        "alt": "EYD (Halaman isi mode gelap)",
+        "description": "Mode gelap menampilkan materi dengan navigasi di sisi halaman."
+      },
+      {
+        "src": "/images/projects/eyd/reading-focus-dark.webp",
+        "alt": "EYD (Halaman isi gelap)",
+        "description": "Tampilan baca gelap menampilkan isi materi dan tombol perpindahan halaman."
+      },
+      {
+        "src": "/images/projects/eyd/home-mobile.webp",
+        "alt": "EYD (Beranda mobile)",
+        "group": "mobile-navigation"
+      },
+      {
+        "src": "/images/projects/eyd/menu-mobile.webp",
+        "alt": "EYD (Menu mobile)",
+        "group": "mobile-navigation"
+      },
+      {
+        "src": "/images/projects/eyd/article-mobile.webp",
+        "alt": "EYD (Bacaan mobile)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/eyd/topics-mobile.webp",
+        "alt": "EYD (Daftar materi mobile)",
+        "group": "mobile-navigation"
+      },
+      {
+        "src": "/images/projects/eyd/content-mobile-light.webp",
+        "alt": "EYD (Isi mobile mode terang)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/eyd/content-mobile-dark.webp",
+        "alt": "EYD (Isi mobile mode gelap)",
+        "group": "mobile-reading"
+      }
+    ],
+    "layoutDescription": "Desain Figma mencakup beranda, sejarah, dan materi di desktop dan mobile, dengan pilihan mode terang dan gelap.",
+    "verified": false,
+    "layoutGroups": {
+      "mobile-navigation": "Tampilan mobile memperkenalkan EYD melalui beranda, menu utama, dan daftar topik untuk menjelajahi materi.",
+      "mobile-reading": "Tampilan baca mobile menyesuaikan materi dengan lebar layar. Mode terang dan gelap menyediakan navigasi antarmateri di akhir bacaan."
+    }
+  },
+  {
+    "id": "jadwal-salat-indonesia",
+    "title": "Jadwal Salat Indonesia",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "Jadwal Salat Indonesia adalah konsep situs untuk membantu pengguna menemukan jadwal salat berdasarkan kota atau kabupaten. Desainnya mengutamakan pencarian sederhana dan jadwal yang mudah dibaca, sebagai alternatif bagi pengguna yang kesulitan mencari informasi tepercaya di situs dengan banyak iklan.",
+    "features": [
+      "Pencarian jadwal berdasarkan kota atau kabupaten",
+      "Jadwal salat hari ini",
+      "Jadwal bulanan dengan pencarian bulan dan tahun"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/search-desktop.webp",
+        "alt": "Jadwal Salat Indonesia (Pencarian desktop)",
+        "description": "Halaman awal menyediakan pilihan kota atau kabupaten untuk mencari jadwal salat."
+      },
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/schedule-desktop.webp",
+        "alt": "Jadwal Salat Indonesia (Jadwal desktop)",
+        "description": "Hasil pencarian menampilkan jadwal hari ini dan tabel jadwal bulanan untuk wilayah pilihan."
+      },
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/search-mobile.webp",
+        "alt": "Jadwal Salat Indonesia (Pencarian mobile)",
+        "group": "mobile"
+      },
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/schedule-mobile.webp",
+        "alt": "Jadwal Salat Indonesia (Jadwal mobile)",
+        "group": "mobile"
+      }
+    ],
+    "layoutDescription": "Desain Figma menampilkan pencarian wilayah dan jadwal salat di desktop dan mobile.",
+    "layoutGroups": {
+      "mobile": "Tampilan mobile mengelompokkan pencarian wilayah, jadwal hari ini, dan jadwal bulanan dalam susunan vertikal."
+    },
+    "verified": false
+  },
+  {
+    "id": "uud-ri-1945",
+    "title": "UUD RI 1945",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "UUD RI 1945 adalah konsep situs referensi Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Desainnya menata pembukaan, bab, dan pasal agar pengunjung mudah membaca dan menelusuri isi konstitusi.",
+    "features": [
+      "Akses terstruktur ke isi UUD RI 1945",
+      "Pilihan mode terang dan gelap untuk kenyamanan membaca"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/uud-ri-1945/desktop-light.webp",
+        "alt": "UUD RI 1945 (Desktop mode terang)",
+        "description": "Tampilan desktop terang menempatkan daftar isi di samping pembukaan, bab, dan pasal."
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/desktop-dark.webp",
+        "alt": "UUD RI 1945 (Desktop mode gelap)",
+        "description": "Mode gelap menyediakan susunan bacaan dan navigasi yang sama untuk kenyamanan membaca."
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/mobile-light.webp",
+        "alt": "UUD RI 1945 (Mobile mode terang)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/mobile-dark.webp",
+        "alt": "UUD RI 1945 (Mobile mode gelap)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/menu-light.webp",
+        "alt": "UUD RI 1945 (Menu terang)",
+        "group": "mobile-menu"
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/menu-dark.webp",
+        "alt": "UUD RI 1945 (Menu gelap)",
+        "group": "mobile-menu"
+      }
+    ],
+    "layoutGroups": {
+      "mobile-reading": "Tampilan mobile mode terang dan gelap menyusun teks konstitusi dalam satu kolom agar mudah dibaca.",
+      "mobile-menu": "Menu mobile menyediakan daftar isi untuk berpindah ke bab yang dipilih dalam kedua mode."
+    },
+    "layoutDescription": "Desain Figma mengutamakan tipografi yang nyaman dibaca dan navigasi konstitusi di desktop maupun mobile.",
+    "verified": false
+  }
+]

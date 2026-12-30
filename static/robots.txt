@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adhityabaguswicaksono.github.io/sitemap.xml

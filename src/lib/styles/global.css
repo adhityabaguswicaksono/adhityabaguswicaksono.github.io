@@ -1,0 +1,188 @@
+@import './tokens.css';
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scrollbar-gutter: stable;
+  font-family: var(--font-family);
+  color: var(--color-ink);
+  background: var(--color-surface);
+  font-synthesis: none;
+  scroll-padding-top: var(--navigation-height);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 0;
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-body);
+}
+
+h1, h2, h3, h4, p, figure {
+  margin: 0;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+img, svg, video {
+  max-width: 100%;
+}
+
+a {
+  color: var(--color-primary);
+}
+
+a, button {
+  transition: color var(--motion-duration) var(--motion-easing),
+    background-color var(--motion-duration) var(--motion-easing),
+    border-color var(--motion-duration) var(--motion-easing),
+    opacity var(--motion-duration) var(--motion-easing);
+}
+
+[data-reveal] {
+  transition: opacity 500ms ease-out, translate 500ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 200ms ease-out;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+[data-reveal='pending'] {
+  opacity: 0;
+  translate: 0 20px;
+}
+
+[data-reveal='shown'], [data-reveal]:focus-within {
+  opacity: 1;
+  translate: 0 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-color, var(--color-primary));
+  outline-offset: 2px;
+}
+
+.portfolio-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--grid-margin);
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+  gap: var(--grid-gutter);
+}
+
+.surface-ice {
+  background: var(--gradient-ice);
+  color: var(--color-ink);
+}
+
+.surface-dark {
+  --focus-color: var(--color-surface);
+  background: var(--gradient-dark);
+  color: var(--color-surface);
+}
+
+.brand-grid {
+  background-image:
+    linear-gradient(to right, var(--brand-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--brand-grid-line) 1px, transparent 1px),
+    var(--gradient-dark);
+  background-size: var(--brand-grid-size) var(--brand-grid-size),
+    var(--brand-grid-size) var(--brand-grid-size), cover;
+}
+
+.brand-accent {
+  display: block;
+  height: var(--brand-accent-height);
+  background: var(--gradient-brand);
+}
+
+.type-display,
+.type-section,
+.type-about,
+.type-contact,
+.type-project,
+.type-modal {
+  line-height: var(--line-height-tight);
+}
+
+.type-display {
+  font-size: var(--font-size-display);
+  font-weight: var(--font-weight-bold);
+}
+
+.type-section {
+  font-size: var(--font-size-section);
+  font-weight: var(--font-weight-bold);
+}
+
+.type-about {
+  font-size: var(--font-size-about);
+  font-weight: var(--font-weight-semibold);
+}
+
+.type-contact {
+  font-size: var(--font-size-contact);
+  font-weight: var(--font-weight-bold);
+}
+
+.type-project {
+  font-size: var(--font-size-project);
+  font-weight: var(--font-weight-semibold);
+}
+
+.type-modal {
+  font-size: var(--font-size-modal);
+  font-weight: var(--font-weight-bold);
+}
+
+.type-role {
+  font-size: var(--font-size-role);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-tight);
+}
+
+.type-intro {
+  font-size: var(--font-size-intro);
+  line-height: var(--line-height-tight);
+}
+
+.type-label {
+  font-size: var(--font-size-label);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+}
+
+.type-caption {
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-tight);
+}
+
+.type-index {
+  font-size: var(--font-size-index);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+}

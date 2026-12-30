@@ -1,0 +1,82 @@
+[
+  {
+    "id": "languages",
+    "label": "Bahasa pemrograman",
+    "items": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript"
+    ]
+  },
+  {
+    "id": "frameworks",
+    "label": "Framework",
+    "items": [
+      "React",
+      "Svelte"
+    ]
+  },
+  {
+    "id": "ui-libraries",
+    "label": "Pustaka UI",
+    "items": [
+      "Tailwind CSS",
+      "Bootstrap",
+      "Bulma",
+      "Materialize",
+      "Chakra UI"
+    ]
+  },
+  {
+    "id": "runtime",
+    "label": "Lingkungan runtime",
+    "items": [
+      "Node.js"
+    ]
+  },
+  {
+    "id": "design-version-control",
+    "label": "Desain dan kontrol versi",
+    "items": [
+      "Figma",
+      "Penpot",
+      "Git"
+    ]
+  },
+  {
+    "id": "build-tools",
+    "label": "Alat build",
+    "items": [
+      "Vite"
+    ]
+  },
+  {
+    "id": "development-skills",
+    "label": "Keterampilan pengembangan",
+    "items": [
+      "Integrasi API",
+      "Pengelolaan state",
+      "Debugging"
+    ]
+  },
+  {
+    "id": "design-skills",
+    "label": "Keterampilan desain",
+    "items": [
+      "Pembuatan wireframe",
+      "Pembuatan prototipe",
+      "Alur pengguna",
+      "Riset UX"
+    ]
+  },
+  {
+    "id": "project-management",
+    "label": "Alat manajemen proyek",
+    "items": [
+      "Plane",
+      "Trello",
+      "Jira"
+    ]
+  }
+]

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "gvj-full-time",
+    "company": "PT. Ganda Visi Jayatama (Concise)",
+    "role": "Junior Front End Web Developer",
+    "employmentType": "Full-time",
+    "startDate": "2026-01",
+    "endDate": null,
+    "highlights": [
+      "Develop and maintain responsive business applications using React, Vite, and Electron.",
+      "Translate product designs into reusable front-end components and integrate APIs, validation, and application state.",
+      "Collaborate with UI/UX designers, back-end developers, and QA to test and refine features."
+    ],
+    "technologies": [
+      "React",
+      "Vite",
+      "Electron"
+    ],
+    "verified": false
+  },
+  {
+    "id": "gvj-part-time",
+    "company": "PT. Ganda Visi Jayatama (Concise)",
+    "role": "Junior Front End Web Developer",
+    "employmentType": "Part-time",
+    "startDate": "2024-09",
+    "endDate": "2026-01",
+    "highlights": [
+      "Develop and maintain web and desktop interfaces using React, Vite, and Electron.",
+      "Integrate APIs and handle data, form validation, application state, and errors.",
+      "Debug and test features with design, back-end, and QA teams."
+    ],
+    "technologies": [
+      "React",
+      "Vite",
+      "Electron"
+    ],
+    "verified": false
+  },
+  {
+    "id": "fishku-intern",
+    "company": "Fishku Indonesia",
+    "role": "Front End Web Developer",
+    "employmentType": "Internship",
+    "startDate": "2023-10",
+    "endDate": "2023-12",
+    "highlights": [
+      "Design and build responsive company website interfaces using React and Chakra UI.",
+      "Develop a CMS to support internal content management.",
+      "Test site and CMS functionality and resolve issues with the design and development team."
+    ],
+    "technologies": [
+      "React",
+      "Chakra UI"
+    ],
+    "verified": false
+  },
+  {
+    "id": "sucor-intern",
+    "company": "Sucor Sekuritas",
+    "role": "Front End Web Developer",
+    "employmentType": "Internship",
+    "startDate": "2023-03",
+    "endDate": "2023-08",
+    "highlights": [
+      "Create interface prototypes and develop a customer loyalty web application.",
+      "Analyze technical and functional requirements for design and implementation.",
+      "Coordinate implementation and test the resulting interface and functionality."
+    ],
+    "technologies": [],
+    "verified": false
+  },
+  {
+    "id": "ccsi-intern",
+    "company": "PT. China ComService Indonesia",
+    "role": "Documentation Intern",
+    "employmentType": "Internship",
+    "startDate": "2019-08",
+    "endDate": "2019-12",
+    "highlights": [
+      "Manage documentation related to BTS construction and repairs.",
+      "Review documents for completeness and consistency with the relevant teams.",
+      "Organize records so documents are easy to find when needed."
+    ],
+    "technologies": [],
+    "verified": false
+  }
+]

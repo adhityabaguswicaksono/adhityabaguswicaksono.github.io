@@ -1,0 +1,92 @@
+:root {
+  --color-primary: #1463e8;
+  --color-on-primary: #ffffff;
+  --color-secondary: #40b3ff;
+  --color-ink: #0b2c3d;
+  --color-surface: #ffffff;
+  --color-surface-ice: #dff6ff;
+  --color-muted: #496273;
+  --color-border: #b8cbd5;
+  --color-action-hover: #1053c4;
+  --color-action-active: #0d43a3;
+  --color-input-border: #647d8b;
+  --color-error: #b42318;
+  --color-success: #176b43;
+
+  --gradient-dark: linear-gradient(to bottom right, #0b2c3d 0%, #174d75 65%, #345c75 100%);
+  --gradient-ice: linear-gradient(to bottom right, #a4d5f7 0%, #b5e3fb 50%, #dff6ff 100%);
+  --gradient-brand: linear-gradient(to right, #0b2c3d, #1463e8, #40b3ff, #dff6ff);
+  --brand-grid-line: rgb(255 255 255 / 10%);
+  --brand-grid-size: 48px;
+
+  --font-family: 'Outfit Variable', system-ui, sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-size-display: 2.5rem;
+  --font-size-section: 2.25rem;
+  --font-size-about: 2.5rem;
+  --font-size-contact: 2.5rem;
+  --font-size-role: 1.25rem;
+  --font-size-intro: 1rem;
+  --font-size-project: 1.25rem;
+  --font-size-modal: 1.875rem;
+  --font-size-body: 1rem;
+  --font-size-label: 1rem;
+  --font-size-caption: 0.875rem;
+  --font-size-index: 0.75rem;
+  --line-height-tight: 1.2;
+  --line-height-body: 1.4;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --radius-control: 8px;
+  --radius-panel: 12px;
+  --radius-card: 16px;
+  --radius-pill: 999px;
+  --border-width: 1px;
+  --brand-accent-height: 2px;
+  --control-height: 48px;
+  --motion-duration: 160ms;
+  --motion-easing: ease-out;
+
+  --container-max: 1440px;
+  --grid-columns: 4;
+  --grid-margin: 20px;
+  --grid-gutter: 16px;
+  --navigation-height: 64px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --font-size-display: 3rem;
+    --font-size-section: 2.5rem;
+    --font-size-contact: 3.5rem;
+    --font-size-role: 1.5rem;
+    --grid-columns: 8;
+    --grid-margin: 32px;
+    --grid-gutter: 16px;
+    --navigation-height: 72px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --font-size-display: 4rem;
+    --font-size-section: 3rem;
+    --font-size-about: 3rem;
+    --font-size-intro: 1.25rem;
+    --grid-columns: 12;
+    --grid-margin: 64px;
+    --grid-gutter: 24px;
+    --navigation-height: 80px;
+  }
+}

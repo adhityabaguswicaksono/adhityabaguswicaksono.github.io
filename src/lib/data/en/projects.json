@@ -1,0 +1,1299 @@
+[
+  {
+    "id": "e-cpo",
+    "title": "E-CPO (Electronic Crude Palm Oil)",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "E-CPO is a web-based administrative platform designed for palm oil production companies. The design addresses the lack of an integrated system by bringing employee attendance, production records, procurement needs, funding requests, financial reporting, warehouse inventory, and financial transactions into one platform. It aims to make administrative processes more organized and transparent.",
+    "features": [
+      "Employee attendance management",
+      "Raw and finished palm oil production records",
+      "Company and plantation procurement needs",
+      "Funding requests",
+      "Financial reporting",
+      "Warehouse inventory records",
+      "Financial transaction records"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/e-cpo/home-page.webp",
+        "alt": "E-CPO Home page",
+        "description": "The welcome page introduces E-CPO and provides a login entry point."
+      },
+      {
+        "src": "/images/projects/e-cpo/login-page.webp",
+        "alt": "E-CPO Login page",
+        "description": "The login screen provides username and password fields for account access."
+      },
+      {
+        "src": "/images/projects/e-cpo/dashboard-page.webp",
+        "alt": "E-CPO Dashboard",
+        "description": "The dashboard greets the user and groups the administrative modules in the main menu."
+      },
+      {
+        "src": "/images/projects/e-cpo/absensi-page.webp",
+        "alt": "E-CPO Employee attendance",
+        "description": "The attendance screen presents employee attendance records in a table."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-hasil-mentah-page-1.webp",
+        "alt": "E-CPO Raw production records (page 1)",
+        "description": "The raw production table lists dates, harvested fruit counts, and weighed quantities for the sector."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-hasil-mentah-page-2.webp",
+        "alt": "E-CPO Raw production records (page 2)",
+        "description": "The raw production entry form includes the date, fruit count, and weighed quantity."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-hasil-jadi-page-1.webp",
+        "alt": "E-CPO Finished production records (page 1)",
+        "description": "The finished production table shows dates and total oil production in liters."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-kebutuhan-per-bulan-page-1.webp",
+        "alt": "E-CPO Monthly needs records (page 1)",
+        "description": "The monthly needs table groups requested items by date and sector, with quantities and status."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-pengajuan-dana-page-1.webp",
+        "alt": "E-CPO Funding requests (page 1)",
+        "description": "The funding proposal list shows the date, purpose, requested amount, and status."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-pengajuan-dana-page-2.webp",
+        "alt": "E-CPO Funding requests (page 2)",
+        "description": "The funding request form collects the date, requested amount, and purpose of the proposal."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-laporan-keuangan-page-1.webp",
+        "alt": "E-CPO Financial reports (page 1)",
+        "description": "The financial reports table lists report dates, titles, and attachments."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-laporan-stok-gudang-page-1.webp",
+        "alt": "E-CPO Warehouse inventory (page 1)",
+        "description": "The warehouse inventory table lists available items and their quantities."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-laporan-transaksi-page-1.webp",
+        "alt": "E-CPO Transaction reports (page 1)",
+        "description": "The transaction report table organizes transaction details, quantities, income, and expenses."
+      }
+    ],
+    "layoutDescription": "The Figma interface and interactive prototype organize administrative workflows for employees in palm oil production. The layouts show production records, funding requests, financial reports, and warehouse inventory.",
+    "verified": false
+  },
+  {
+    "id": "lanpu",
+    "title": "LANPU (Lapangan Parkir UMN)",
+    "categories": [
+      "UI Design",
+      "Mobile Development"
+    ],
+    "role": "UI/UX Designer and Front End Web Developer (Mobile)",
+    "description": "LANPU (Lapangan Parkir UMN) is a mobile parking application for the Universitas Multimedia Nusantara academic community. It addresses the difficulty of a parking system dependent on e-money cards by providing QR-based user identification, parking history, and balance information. The project aims to support paperless parking tickets and electronic payments while reducing waiting time at checkout.",
+    "features": [
+      "QR code identification for parking entry and exit",
+      "Parking history",
+      "Parking payment balance information"
+    ],
+    "layoutDescription": "The mobile screens cover account access, QR identification, parking verification, payment confirmation, history, and account settings.",
+    "technologies": [
+      "Figma",
+      "Android Studio",
+      "Firebase"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/lanpu/splash-screen.webp",
+        "alt": "LANPU Splash screen",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/lanpu/login-and-sign-up-screen.webp",
+        "alt": "LANPU Account access",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/lanpu/login-screen.webp",
+        "alt": "LANPU Login form",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/lanpu/sign-up-screen.webp",
+        "alt": "LANPU Registration form",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/lanpu/home-screen-not-entry.webp",
+        "alt": "LANPU Home before entry",
+        "group": "parking-identity"
+      },
+      {
+        "src": "/images/projects/lanpu/home-screen-entry.webp",
+        "alt": "LANPU Home during parking",
+        "group": "parking-identity"
+      },
+      {
+        "src": "/images/projects/lanpu/verification-parking-ticket.webp",
+        "alt": "LANPU Parking verification",
+        "group": "parking-payment"
+      },
+      {
+        "src": "/images/projects/lanpu/processing-payment-method-completed.webp",
+        "alt": "LANPU Payment processing complete",
+        "group": "parking-payment"
+      },
+      {
+        "src": "/images/projects/lanpu/result-parking-ticket-out.webp",
+        "alt": "LANPU Exit ticket result",
+        "group": "parking-payment"
+      },
+      {
+        "src": "/images/projects/lanpu/history-screen.webp",
+        "alt": "LANPU Parking history",
+        "group": "history-account"
+      },
+      {
+        "src": "/images/projects/lanpu/account-screen.webp",
+        "alt": "LANPU Account settings",
+        "group": "history-account"
+      }
+    ],
+    "verified": false,
+    "layoutGroups": {
+      "access": "The splash, welcome, login, and registration screens introduce the app and account access.",
+      "parking-identity": "The home screens display the parking balance and QR identity before and during parking.",
+      "parking-payment": "The ticket verification and payment screens show parking details and the completed exit result.",
+      "history-account": "Parking history and account settings provide access to past records and profile controls."
+    }
+  },
+  {
+    "id": "lanpu-admin",
+    "title": "LANPU Admin (Admin Lapangan Parkir UMN)",
+    "categories": [
+      "UI Design",
+      "Mobile Development"
+    ],
+    "role": "UI/UX Designer and Front End Web Developer (Mobile)",
+    "description": "LANPU Admin (Admin Lapangan Parkir UMN) is a mobile administrator application supporting LANPU parking transactions. It helps parking operators identify users through QR codes at entry and exit, calculate parking duration, and top up user balances. The application supports parking services for the Universitas Multimedia Nusantara academic community.",
+    "features": [
+      "QR code scanning for parking entry and exit identification",
+      "Parking duration and fee verification",
+      "LANPU user balance top-ups"
+    ],
+    "layoutDescription": "The mobile screens cover administrator access, entry and exit identification, ticket verification, balance top-ups, and transaction confirmations.",
+    "technologies": [
+      "Figma",
+      "Android Studio",
+      "Firebase"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/lanpu-admin/splash-screen.webp",
+        "alt": "LANPU Admin Splash screen",
+        "group": "admin-access"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/login-screen.webp",
+        "alt": "LANPU Admin Login form",
+        "group": "admin-access"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/menu-screen.webp",
+        "alt": "LANPU Admin Main menu",
+        "group": "admin-access"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/gate-in-screen.webp",
+        "alt": "LANPU Admin Entry scanner",
+        "group": "gate-identification"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/gate-out-screen.webp",
+        "alt": "LANPU Admin Exit scanner",
+        "group": "gate-identification"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/verification-parking-ticket.webp",
+        "alt": "LANPU Admin Ticket verification",
+        "group": "verification-topup"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/gate-in-screen-1.webp",
+        "alt": "LANPU Admin Balance top-up",
+        "group": "verification-topup"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/processing-parking-ticket-completed.webp",
+        "alt": "LANPU Admin Ticket processed",
+        "group": "confirmation"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/processing-payment-method-completed.webp",
+        "alt": "LANPU Admin Payment processed",
+        "group": "confirmation"
+      },
+      {
+        "src": "/images/projects/lanpu-admin/greeting-in-to-customer.webp",
+        "alt": "LANPU Admin Entry greeting",
+        "group": "confirmation"
+      }
+    ],
+    "verified": false,
+    "layoutGroups": {
+      "admin-access": "The splash, login, and main menu screens provide access to administrator functions.",
+      "gate-identification": "Gate In and Gate Out prompt operators to scan the LANPU user’s QR code.",
+      "verification-topup": "Ticket verification shows parking details, while the top-up form collects the user ID and amount.",
+      "confirmation": "Confirmation and greeting screens communicate the result of parking and payment processing."
+    }
+  },
+  {
+    "id": "ufood",
+    "title": "UFOOD",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "UFOOD is a culinary marketplace app designed to improve food and beverage services for the Universitas Multimedia Nusantara academic community. Buyers can discover nearby open stores on a map, order ahead, pay online, and contact sellers. Sellers can manage their stores, menus, and customer orders and communicate with buyers.",
+    "features": [
+      "Buyer: discover nearby open stores on a map",
+      "Buyer: order and pay online",
+      "Buyer: contact sellers",
+      "Seller: manage store profiles and menus",
+      "Seller: manage customer orders",
+      "Seller: contact buyers"
+    ],
+    "layoutDescription": "The interactive prototype covers buyer discovery, ordering, payment, and chat, alongside seller store management, orders, chat, and account settings.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/ufood/splash-screen.webp",
+        "alt": "UFOOD seller (Splash screen)",
+        "group": "seller-access"
+      },
+      {
+        "src": "/images/projects/ufood/login-customer.webp",
+        "alt": "UFOOD seller (Login)",
+        "group": "seller-access"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/proximity-tab-canteen.webp",
+        "alt": "UFOOD buyer (Nearby canteens)",
+        "group": "buyer-discovery"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/basket.webp",
+        "alt": "UFOOD buyer (Basket)",
+        "group": "buyer-basket"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/bakmi-umn-tab-2.webp",
+        "alt": "UFOOD buyer (Order confirmation)",
+        "group": "buyer-checkout"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/bakmi-umn-tab-3.webp",
+        "alt": "UFOOD buyer (Payment options)",
+        "group": "buyer-checkout"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/bakmi-umn-tab-4.webp",
+        "alt": "UFOOD buyer (Payment result)",
+        "group": "buyer-checkout"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/chat-tab-1.webp",
+        "alt": "UFOOD buyer (Seller chat)",
+        "group": "buyer-chat"
+      },
+      {
+        "src": "/images/projects/ufood/home-tab.webp",
+        "alt": "UFOOD seller (Seller home)",
+        "group": "seller-store"
+      },
+      {
+        "src": "/images/projects/ufood/store-2.webp",
+        "alt": "UFOOD seller (Add menu)",
+        "group": "seller-store"
+      },
+      {
+        "src": "/images/projects/ufood/mengatur-pemesanan-1.webp",
+        "alt": "UFOOD seller (Transaction history)",
+        "group": "seller-orders"
+      },
+      {
+        "src": "/images/projects/ufood/chat-tab.webp",
+        "alt": "UFOOD seller (Chat inbox)",
+        "group": "seller-communication"
+      },
+      {
+        "src": "/images/projects/ufood/notification-tab.webp",
+        "alt": "UFOOD seller (Notifications)",
+        "group": "seller-communication"
+      }
+    ],
+    "verified": false,
+    "layoutGroups": {
+      "seller-access": "The splash and login screens introduce UFOOD and provide access to the seller account.",
+      "buyer-discovery": "The map shows nearby canteens and lets buyers select a location.",
+      "buyer-basket": "The basket groups selected items and purchase totals by store.",
+      "buyer-checkout": "Buyers review their order, choose an online payment method, and receive a queue number and QR code after payment.",
+      "buyer-chat": "The buyer chat screen supports direct communication with the seller.",
+      "seller-store": "The seller home provides access to store management, and the menu form supports adding an item.",
+      "seller-orders": "The transaction history shows order details and the total purchase amount.",
+      "seller-communication": "Chat and notifications help sellers communicate and follow activity."
+    }
+  },
+  {
+    "id": "poqir",
+    "title": "POQIR (Pembuat Kode QR)",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer and Front End Web Developer",
+    "description": "POQIR (Pembuat Kode QR) is a web application for creating QR codes quickly and easily without intrusive ads. Users can enter text or a URL, customize the background and foreground colors, and download the generated code.",
+    "features": [
+      "Generate QR codes from text or URLs",
+      "Customize QR code background and foreground colors",
+      "Download the generated QR code"
+    ],
+    "layoutDescription": "The responsive website places the QR input and result side by side on desktop and stacks them on mobile.",
+    "technologies": [
+      "Figma",
+      "HTML",
+      "CSS",
+      "Vanilla JavaScript"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/poqir/desktop.webp",
+        "alt": "POQIR desktop QR generator",
+        "description": "The desktop layout displays the QR input and color controls alongside the generated code and download button."
+      },
+      {
+        "src": "/images/projects/poqir/mobile.webp",
+        "alt": "POQIR mobile QR generator",
+        "description": "The mobile layout stacks the input form and QR result for use on a narrow screen."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "mkk",
+    "title": "MKK (Mega Karya Konstruksi)",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "Mega Karya Konstruksi (MKK) is a construction company seeking a public presence for its business. The company profile website design introduces MKK, its services, and completed projects to help prospective clients discover the company through search and learn about its work.",
+    "features": [
+      "Company profile and construction services",
+      "Portfolio of completed projects",
+      "Indonesian and English language options"
+    ],
+    "layoutDescription": "The responsive design presents the company profile and project portfolio on desktop and mobile.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/mkk/desktop.webp",
+        "alt": "MKK company website desktop design",
+        "description": "The desktop design introduces MKK and organizes its advantages, services, projects, information, and contact details."
+      },
+      {
+        "src": "/images/projects/mkk/mobile-menu.webp",
+        "alt": "MKK mobile navigation menu",
+        "description": "The mobile navigation opens a menu for the company sections and language selection."
+      },
+      {
+        "src": "/images/projects/mkk/mobile-page.webp",
+        "alt": "MKK responsive mobile page",
+        "description": "The mobile page stacks the company profile, services, project cards, information form, and contact details."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "loyalty-sucor",
+    "title": "Loyalty Sucor Sekuritas",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer and Front End Web Developer",
+    "description": "Loyalty Sucor Sekuritas is a web catalog of merchants partnering with Sucor Sekuritas. It helps visitors explore partner information and the benefits available to registered Sucor Sekuritas customers under each merchant’s terms.",
+    "features": [
+      "Partner merchant catalog",
+      "Merchant information and customer benefits",
+      "Benefit terms for each merchant"
+    ],
+    "layoutDescription": "The responsive website presents the merchant catalog, benefit details, and error states on desktop and mobile.",
+    "technologies": [
+      "Figma",
+      "React JS"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/loyalty-sucor/home-desktop.webp",
+        "alt": "Desktop catalog",
+        "description": "The desktop catalog displays partner merchants and provides access to their details."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/detail-desktop.webp",
+        "alt": "Desktop merchant detail",
+        "description": "The merchant detail page presents merchant information and benefits for Sucor Sekuritas customers."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/home-mobile.webp",
+        "alt": "Mobile catalog",
+        "description": "The mobile catalog arranges merchant entries for browsing on a narrow screen."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/detail-mobile.webp",
+        "alt": "Mobile merchant detail",
+        "description": "The mobile detail page stacks merchant information and customer benefits vertically."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/catalog-error.webp",
+        "alt": "Catalog error",
+        "description": "The catalog error screen explains that merchants could not be loaded and offers a retry action."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/merchant-not-found.webp",
+        "alt": "Merchant not found",
+        "description": "The not-found screen informs visitors that the requested merchant is unavailable."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "spot",
+    "title": "SPOT (Sucor Personal Online Trading)",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer and Front End Web Developer",
+    "description": "SPOT (Sucor Personal Online Trading) is Sucor Sekuritas’s trading application for access to the Indonesian capital market. Its support website helps customers find application downloads, usage guides, and assistance.",
+    "features": [
+      "Download SPOT for desktop, Android, and iOS",
+      "Access SPOT usage guides",
+      "Find help and frequently asked questions"
+    ],
+    "layoutDescription": "The website organizes downloads, user guides, and help resources for desktop and mobile visitors.",
+    "technologies": [
+      "Figma",
+      "React JS"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/spot/home.webp",
+        "alt": "SPOT home",
+        "description": "The home page introduces SPOT and links visitors to product resources."
+      },
+      {
+        "src": "/images/projects/spot/downloads.webp",
+        "alt": "SPOT application downloads",
+        "description": "The download page presents SPOT applications for desktop, Android, and iOS."
+      },
+      {
+        "src": "/images/projects/spot/guide-list.webp",
+        "alt": "SPOT guide selection",
+        "description": "The guide page offers desktop and mobile usage guides."
+      },
+      {
+        "src": "/images/projects/spot/guide-reader.webp",
+        "alt": "SPOT desktop guide reader",
+        "description": "The guide reader displays the SPOT desktop user manual."
+      },
+      {
+        "src": "/images/projects/spot/faq.webp",
+        "alt": "SPOT frequently asked questions",
+        "description": "The FAQ page groups common questions and offers access to further assistance."
+      },
+      {
+        "src": "/images/projects/spot/about.webp",
+        "alt": "About SPOT",
+        "description": "The about page introduces SPOT and its purpose."
+      },
+      {
+        "src": "/images/projects/spot/mobile-downloads.webp",
+        "alt": "SPOT mobile downloads",
+        "description": "The mobile download page stacks the operating system options for narrow screens."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "fishku",
+    "title": "Fishku Indonesia",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer and Front End Web Developer",
+    "description": "Fishku Indonesia is a fisheries startup developed under the Bangkit program to support the digitization and modernization of the fisheries supply chain. Its corporate website introduces the company and strengthens its brand through career listings, articles, help resources, and contact channels.",
+    "features": [
+      "Career opportunities and job details",
+      "Articles organized by category",
+      "Help center with topics and answers",
+      "Company contact and feedback form"
+    ],
+    "layoutDescription": "The responsive website presents the company profile, careers, articles, help center, and contact information on desktop and mobile.",
+    "technologies": [
+      "Figma",
+      "React JS",
+      "Chakra UI",
+      "Firebase"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/fishku/home-desktop.webp",
+        "alt": "Fishku desktop (home)",
+        "description": "The home page introduces Fishku, its services, testimonials, articles, and common questions."
+      },
+      {
+        "src": "/images/projects/fishku/about-desktop.webp",
+        "alt": "Fishku desktop (about)",
+        "description": "The about page presents the company story, organization, and team."
+      },
+      {
+        "src": "/images/projects/fishku/careers-desktop.webp",
+        "alt": "Fishku desktop (careers)",
+        "description": "The careers page lists job openings and provides filters for finding positions."
+      },
+      {
+        "src": "/images/projects/fishku/career-detail-desktop.webp",
+        "alt": "Fishku desktop (career detail)",
+        "description": "The career detail page presents information about a selected position."
+      },
+      {
+        "src": "/images/projects/fishku/articles-desktop.webp",
+        "alt": "Fishku desktop (articles)",
+        "description": "The article page organizes publications by category and displays article cards."
+      },
+      {
+        "src": "/images/projects/fishku/article-detail-desktop.webp",
+        "alt": "Fishku desktop (article detail)",
+        "description": "The article detail page presents the selected article and its discussion area."
+      },
+      {
+        "src": "/images/projects/fishku/help-desktop.webp",
+        "alt": "Fishku desktop (help)",
+        "description": "The help center groups topics and frequently asked questions."
+      },
+      {
+        "src": "/images/projects/fishku/help-topic-desktop.webp",
+        "alt": "Fishku desktop (help topic)",
+        "description": "The help topic page lists questions within the selected topic."
+      },
+      {
+        "src": "/images/projects/fishku/help-detail-desktop.webp",
+        "alt": "Fishku desktop (help detail)",
+        "description": "The help detail page presents an answer and related support information."
+      },
+      {
+        "src": "/images/projects/fishku/contact-desktop.webp",
+        "alt": "Fishku desktop (contact)",
+        "description": "The contact page provides company contact information and a message form."
+      },
+      {
+        "src": "/images/projects/fishku/home-mobile.webp",
+        "alt": "Fishku home mobile",
+        "description": "The mobile home page stacks company information, services, articles, and help content."
+      },
+      {
+        "src": "/images/projects/fishku/menu-mobile.webp",
+        "alt": "Fishku menu mobile",
+        "description": "The mobile menu provides access to company sections and language selection."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "si-domani",
+    "title": "SI DOMANI (Sistem Pakar Diagnosis Malnutrisi Anak Balita)",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer and Front End Web Developer",
+    "description": "SI DOMANI is a web based expert system designed to support initial malnutrition screening for children under 60 months. It uses Forward Chaining to analyze answers entered through a form, with the 2020 Indonesian child anthropometry standard as the stated design reference.",
+    "features": [
+      "Guided child nutrition screening form",
+      "Forward Chaining analysis of submitted answers",
+      "Screening result and answer summary"
+    ],
+    "layoutDescription": "The responsive interface guides families and health workers through the screening form, results, and usage instructions.",
+    "technologies": [
+      "Figma",
+      "HTML",
+      "CSS",
+      "Vanilla JavaScript"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/si-domani/home.webp",
+        "alt": "SI DOMANI home",
+        "description": "The home page introduces SI DOMANI and links to the screening form."
+      },
+      {
+        "src": "/images/projects/si-domani/screening-start.webp",
+        "alt": "Screening introduction",
+        "description": "The introduction explains how to start the screening questions."
+      },
+      {
+        "src": "/images/projects/si-domani/screening-form.webp",
+        "alt": "Screening form",
+        "description": "The form collects answers through a series of questions about the child."
+      },
+      {
+        "src": "/images/projects/si-domani/screening-result.webp",
+        "alt": "Screening result",
+        "description": "The result page presents the analysis and the answers used in the screening."
+      },
+      {
+        "src": "/images/projects/si-domani/tutorial.webp",
+        "alt": "Usage tutorial",
+        "description": "The tutorial explains how to complete the form and review the result."
+      },
+      {
+        "src": "/images/projects/si-domani/about.webp",
+        "alt": "About SI DOMANI",
+        "description": "The about page describes SI DOMANI and its development background."
+      },
+      {
+        "src": "/images/projects/si-domani/home-mobile.webp",
+        "alt": "Mobile home",
+        "description": "The mobile home page provides access to the screening form."
+      },
+      {
+        "src": "/images/projects/si-domani/menu-mobile.webp",
+        "alt": "Mobile navigation",
+        "description": "The mobile menu lists the home, screening, tutorial, and about sections."
+      },
+      {
+        "src": "/images/projects/si-domani/form-mobile.webp",
+        "alt": "Mobile screening form",
+        "description": "The mobile form displays a screening question and selectable answers."
+      },
+      {
+        "src": "/images/projects/si-domani/result-mobile.webp",
+        "alt": "Mobile screening result",
+        "description": "The mobile result presents the analysis in a vertically arranged view."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "aclean",
+    "title": "AClean",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer and Front End Web Developer",
+    "description": "AClean is a blockchain based web marketplace for AC maintenance services. Customers can connect a MetaMask wallet to access their account, explore services, and transact using cryptocurrency. Providers can list services through a crypto wallet.",
+    "features": [
+      "Register or sign in with MetaMask",
+      "Publish AC maintenance services using a crypto wallet",
+      "Order and transact for services using a crypto wallet"
+    ],
+    "layoutDescription": "The interface covers service discovery, provider workspace, ordering, wallet access, and transaction history.",
+    "technologies": [
+      "Figma",
+      "React JS",
+      "MetaMask"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/aclean/home.webp",
+        "alt": "AClean home",
+        "description": "The home page lists AC maintenance services available in the marketplace."
+      },
+      {
+        "src": "/images/projects/aclean/service-detail.webp",
+        "alt": "Service details",
+        "description": "The service detail page presents the selected AC service and its information."
+      },
+      {
+        "src": "/images/projects/aclean/order.webp",
+        "alt": "Order service",
+        "description": "The order form collects the information needed to request a service."
+      },
+      {
+        "src": "/images/projects/aclean/workspace.webp",
+        "alt": "Provider workspace",
+        "description": "The workspace lists the provider’s services and access to service management."
+      },
+      {
+        "src": "/images/projects/aclean/new-service.webp",
+        "alt": "New service",
+        "description": "The new service form provides fields for publishing an AC service listing."
+      },
+      {
+        "src": "/images/projects/aclean/your-service.webp",
+        "alt": "Your service details",
+        "description": "The provider’s service detail page displays the published listing information."
+      },
+      {
+        "src": "/images/projects/aclean/transactions.webp",
+        "alt": "Transaction history",
+        "description": "The transaction history lists service transactions for review."
+      },
+      {
+        "src": "/images/projects/aclean/transaction-detail.webp",
+        "alt": "Transaction details",
+        "description": "The transaction detail page shows the information recorded for a service transaction."
+      },
+      {
+        "src": "/images/projects/aclean/mobile-menu.webp",
+        "alt": "Mobile wallet menu",
+        "description": "The mobile menu provides navigation and a Connect to Wallet action."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "gocas",
+    "title": "GoCas",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "GoCas is a power bank rental service available at partner locations. The website design helps people find rental points on a map and learn about the service and company.",
+    "features": [
+      "Power bank rental service information",
+      "Map of power bank rental locations",
+      "Company, customer, and partner information"
+    ],
+    "layoutDescription": "The desktop designs cover service discovery, rental locations, company information, and support.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/gocas/home.webp",
+        "alt": "GoCas home",
+        "description": "The home page introduces GoCas and its power bank rental service."
+      },
+      {
+        "src": "/images/projects/gocas/locations.webp",
+        "alt": "Rental location map",
+        "description": "The location page shows rental points on a map and lists available locations."
+      },
+      {
+        "src": "/images/projects/gocas/location-detail.webp",
+        "alt": "Rental location details",
+        "description": "The location detail view presents information about the selected rental point."
+      },
+      {
+        "src": "/images/projects/gocas/about.webp",
+        "alt": "About GoCas",
+        "description": "The about page introduces the company and its services."
+      },
+      {
+        "src": "/images/projects/gocas/users.webp",
+        "alt": "Customer information",
+        "description": "The user page explains the GoCas rental experience for customers."
+      },
+      {
+        "src": "/images/projects/gocas/partners.webp",
+        "alt": "Partner information",
+        "description": "The partner page introduces the partnership offering and existing partners."
+      },
+      {
+        "src": "/images/projects/gocas/faq.webp",
+        "alt": "GoCas FAQ",
+        "description": "The FAQ page organizes common questions about GoCas."
+      },
+      {
+        "src": "/images/projects/gocas/contact.webp",
+        "alt": "GoCas contact",
+        "description": "The contact page provides a form for contacting GoCas."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "jod-indonesia",
+    "title": "JOD Indonesia",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "JOD Indonesia connects businesses with skilled gig workers through a single service. The company website design builds brand awareness by introducing JOD, its products, and ways to contact the company.",
+    "features": [
+      "JOD product information",
+      "Company profile",
+      "Frequently asked questions about products",
+      "Company contact information and form"
+    ],
+    "layoutDescription": "The responsive design presents company and product information, FAQs, and contact options on desktop and mobile.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/jod-indonesia/home.webp",
+        "alt": "JOD home",
+        "description": "The home page introduces JOD and its services for connecting businesses with gig workers."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/about.webp",
+        "alt": "About JOD",
+        "description": "The about page presents the company and its purpose."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/faq.webp",
+        "alt": "JOD FAQ",
+        "description": "The FAQ page lists common questions about JOD products."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/faq-results.webp",
+        "alt": "Matching FAQ result",
+        "description": "The FAQ search result view displays a matching question."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/faq-empty.webp",
+        "alt": "Empty FAQ result",
+        "description": "The FAQ empty state informs visitors when no matching question is found."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/contact.webp",
+        "alt": "JOD contact",
+        "description": "The contact page provides a form and company contact information."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/home-mobile.webp",
+        "alt": "JOD mobile home",
+        "description": "The mobile home page stacks product and company information for narrow screens."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/menu-mobile.webp",
+        "alt": "JOD mobile menu",
+        "description": "The mobile menu provides access to the main company sections."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "rodja-tv",
+    "title": "Rodja TV Website",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "Rodja TV is a private Islamic television channel broadcasting via satellite and digital platforms. Its website design helps audiences discover programs, schedules, articles, news, careers, and live broadcasts.",
+    "features": [
+      "Program listings and details",
+      "Daily broadcast schedules",
+      "Career information",
+      "Articles and news",
+      "Live streaming access"
+    ],
+    "layoutDescription": "The desktop designs organize broadcast discovery, schedules, editorial content, careers, and live viewing.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/rodja-tv/home.webp",
+        "alt": "Rodja TV home",
+        "description": "The home page features programs, live viewing, articles, and other Rodja TV information."
+      },
+      {
+        "src": "/images/projects/rodja-tv/programs.webp",
+        "alt": "Program listings",
+        "description": "The program page lists broadcasts and links to their details."
+      },
+      {
+        "src": "/images/projects/rodja-tv/program-detail.webp",
+        "alt": "Program details",
+        "description": "The program detail page presents information about the selected broadcast."
+      },
+      {
+        "src": "/images/projects/rodja-tv/schedule.webp",
+        "alt": "Broadcast schedule",
+        "description": "The schedule page organizes broadcast times by day."
+      },
+      {
+        "src": "/images/projects/rodja-tv/careers.webp",
+        "alt": "Career listings",
+        "description": "The careers page lists openings and provides a search field."
+      },
+      {
+        "src": "/images/projects/rodja-tv/career-detail.webp",
+        "alt": "Career details",
+        "description": "The career detail page presents responsibilities and job requirements."
+      },
+      {
+        "src": "/images/projects/rodja-tv/articles.webp",
+        "alt": "Article listings",
+        "description": "The article page lists publications with search access."
+      },
+      {
+        "src": "/images/projects/rodja-tv/article-detail.webp",
+        "alt": "Article details",
+        "description": "The article detail page displays the selected article."
+      },
+      {
+        "src": "/images/projects/rodja-tv/information.webp",
+        "alt": "News listings",
+        "description": "The information page presents Rodja TV news and updates."
+      },
+      {
+        "src": "/images/projects/rodja-tv/information-detail.webp",
+        "alt": "News details",
+        "description": "The information detail page presents the selected news update."
+      },
+      {
+        "src": "/images/projects/rodja-tv/live.webp",
+        "alt": "Live streaming",
+        "description": "The live page provides a player for the current broadcast."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "rodja-donation",
+    "title": "Donasi Rodja Website",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "Donasi Rodja is a website design that brings donation information from Rodja (Yayasan Cahaya Sunnah) into one place. Donors can find ZIS, Qurban, and other contribution programs, see distribution information, and access financial reports and activity documentation.",
+    "features": [
+      "Donation program and distribution information",
+      "Bank account details and contribution confirmation guidance",
+      "Financial reports and activity documentation"
+    ],
+    "layoutDescription": "The desktop design presents donation information and transparency resources.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/donasi-rodja/desktop.webp",
+        "alt": "Donasi Rodja desktop page",
+        "description": "The desktop design brings donation programs, bank details, financial reports, and activity documentation together."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "attendify",
+    "title": "Attendify",
+    "categories": [
+      "UI Design",
+      "Mobile Development"
+    ],
+    "role": "UI/UX Designer and Front End Web Developer (Mobile)",
+    "description": "Attendify is a mobile attendance application for employees and company personnel teams. It helps record check-in and check-out times, review monthly attendance summaries, and submit absence requests.",
+    "features": [
+      "Employee check-in and check-out records",
+      "Monthly attendance summaries",
+      "Absence and leave requests with status tracking"
+    ],
+    "layoutDescription": "The mobile interface guides employees through attendance recording, monthly summaries, and permission requests.",
+    "layoutGroups": {
+      "access": "The splash, login, and dashboard screens introduce Attendify and provide access to attendance and account functions.",
+      "attendance": "Check-in and check-out screens record the employee’s arrival and departure times.",
+      "summary": "The monthly summary groups attendance records by month for review.",
+      "requests": "The permissions menu and request form let employees submit a request and view its confirmation.",
+      "permission-records": "The status and quota screens show request progress and available leave allowances.",
+      "profile": "The account profile presents employee information and account controls."
+    },
+    "technologies": [
+      "Figma",
+      "Capacitor",
+      "React JS",
+      "Firebase",
+      "Ionic"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/attendify/splash.webp",
+        "alt": "Attendify splash",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/attendify/login.webp",
+        "alt": "Login",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/attendify/dashboard.webp",
+        "alt": "Dashboard",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/attendify/check-in.webp",
+        "alt": "Check-in confirmation",
+        "group": "attendance"
+      },
+      {
+        "src": "/images/projects/attendify/check-out.webp",
+        "alt": "Check-out confirmation",
+        "group": "attendance"
+      },
+      {
+        "src": "/images/projects/attendify/monthly-summary.webp",
+        "alt": "Monthly attendance summary",
+        "group": "summary"
+      },
+      {
+        "src": "/images/projects/attendify/permissions.webp",
+        "alt": "Permissions menu",
+        "group": "requests"
+      },
+      {
+        "src": "/images/projects/attendify/request-form.webp",
+        "alt": "Absence request form",
+        "group": "requests"
+      },
+      {
+        "src": "/images/projects/attendify/request-confirmation.webp",
+        "alt": "Request confirmation",
+        "group": "requests"
+      },
+      {
+        "src": "/images/projects/attendify/request-status.webp",
+        "alt": "Request status",
+        "group": "permission-records"
+      },
+      {
+        "src": "/images/projects/attendify/permission-quota.webp",
+        "alt": "Leave quota",
+        "group": "permission-records"
+      },
+      {
+        "src": "/images/projects/attendify/profile.webp",
+        "alt": "Account profile",
+        "group": "profile"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "breezex",
+    "title": "Kipas Angin BreezeX Product Website",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "The BreezeX fan product website design brings product advantages, specifications, and purchase access together to help visitors learn about the fan.",
+    "features": [
+      "BreezeX fan product information",
+      "Product advantages and specifications",
+      "Purchase access"
+    ],
+    "layoutDescription": "The desktop design presents the fan, its specifications, and purchase options.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/breezex/desktop.webp",
+        "alt": "BreezeX desktop product website",
+        "description": "The desktop page presents the fan design, advantages, specifications, and purchase action."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "eyd",
+    "title": "EYD (Ejaan Bahasa Indonesia yang Disempurnakan)",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "EYD is a website concept that helps students access information about the Enhanced Indonesian Spelling system. The design presents an introduction, spelling history, and reading pages in light and dark modes to make the information easy to explore.",
+    "features": [
+      "EYD introduction home page",
+      "Spelling history page",
+      "Reading pages with topic navigation",
+      "Light and dark modes"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/eyd/home-desktop.webp",
+        "alt": "EYD (Desktop home)",
+        "description": "The home page introduces EYD Edition V and links to the guide and its history."
+      },
+      {
+        "src": "/images/projects/eyd/history-desktop.webp",
+        "alt": "EYD (Desktop history)",
+        "description": "The history page presents the development of Indonesian spelling as a reading experience."
+      },
+      {
+        "src": "/images/projects/eyd/reading-light.webp",
+        "alt": "EYD (Light reading page)",
+        "description": "The light reading view places topic navigation beside the article and its section links."
+      },
+      {
+        "src": "/images/projects/eyd/reading-focus-light.webp",
+        "alt": "EYD (Light content view)",
+        "description": "The light content view presents the article with links to the previous and next topics."
+      },
+      {
+        "src": "/images/projects/eyd/reading-dark.webp",
+        "alt": "EYD (Dark reading page)",
+        "description": "Dark mode presents the material with side navigation."
+      },
+      {
+        "src": "/images/projects/eyd/reading-focus-dark.webp",
+        "alt": "EYD (Dark content view)",
+        "description": "The dark reading view shows the material and page navigation buttons."
+      },
+      {
+        "src": "/images/projects/eyd/home-mobile.webp",
+        "alt": "EYD (Mobile home)",
+        "group": "mobile-navigation"
+      },
+      {
+        "src": "/images/projects/eyd/menu-mobile.webp",
+        "alt": "EYD (Mobile menu)",
+        "group": "mobile-navigation"
+      },
+      {
+        "src": "/images/projects/eyd/article-mobile.webp",
+        "alt": "EYD (Mobile reading view)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/eyd/topics-mobile.webp",
+        "alt": "EYD (Mobile topic list)",
+        "group": "mobile-navigation"
+      },
+      {
+        "src": "/images/projects/eyd/content-mobile-light.webp",
+        "alt": "EYD (Light mobile content)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/eyd/content-mobile-dark.webp",
+        "alt": "EYD (Dark mobile content)",
+        "group": "mobile-reading"
+      }
+    ],
+    "layoutDescription": "The Figma designs cover home, history, and reading pages for desktop and mobile, including light and dark variations.",
+    "verified": false,
+    "layoutGroups": {
+      "mobile-navigation": "The mobile home, main menu, and topic list introduce EYD and help readers browse the guide.",
+      "mobile-reading": "The mobile reading views fit the material to the screen. Light and dark modes include links between topics at the end of the article."
+    }
+  },
+  {
+    "id": "jadwal-salat-indonesia",
+    "title": "Jadwal Salat Indonesia",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "Jadwal Salat Indonesia is a website concept that helps users find prayer times by city or regency. The design focuses on readable schedules and a simple search experience for people who struggle to find reliable information on ad-heavy sites.",
+    "features": [
+      "Prayer time search by city or regency",
+      "Today’s prayer times",
+      "Monthly schedules searchable by month and year"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/search-desktop.webp",
+        "alt": "Jadwal Salat Indonesia (Desktop search)",
+        "description": "The landing page provides a city or regency selector to search for prayer times."
+      },
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/schedule-desktop.webp",
+        "alt": "Jadwal Salat Indonesia (Desktop schedule)",
+        "description": "Search results show today’s prayer times and a monthly schedule table for the selected area."
+      },
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/search-mobile.webp",
+        "alt": "Jadwal Salat Indonesia (Mobile search)",
+        "group": "mobile"
+      },
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/schedule-mobile.webp",
+        "alt": "Jadwal Salat Indonesia (Mobile schedule)",
+        "group": "mobile"
+      }
+    ],
+    "layoutDescription": "The Figma designs include desktop and mobile views for area search and reading prayer schedules.",
+    "layoutGroups": {
+      "mobile": "The mobile views arrange area search, today’s prayer times, and the monthly schedule vertically."
+    },
+    "verified": false
+  },
+  {
+    "id": "uud-ri-1945",
+    "title": "UUD RI 1945",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "UUD RI 1945 is a website design concept for the 1945 Constitution of the Republic of Indonesia. It organizes the preamble, chapters, and articles so readers can comfortably browse constitutional provisions.",
+    "features": [
+      "Structured access to the 1945 Constitution of Indonesia",
+      "Light and dark reading modes for visual comfort"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/uud-ri-1945/desktop-light.webp",
+        "alt": "UUD RI 1945 (Light desktop)",
+        "description": "The light desktop view places the table of contents beside the preamble, chapters, and articles."
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/desktop-dark.webp",
+        "alt": "UUD RI 1945 (Dark desktop)",
+        "description": "Dark mode retains the reading layout and navigation."
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/mobile-light.webp",
+        "alt": "UUD RI 1945 (Light mobile)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/mobile-dark.webp",
+        "alt": "UUD RI 1945 (Dark mobile)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/menu-light.webp",
+        "alt": "UUD RI 1945 (Light menu)",
+        "group": "mobile-menu"
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/menu-dark.webp",
+        "alt": "UUD RI 1945 (Dark menu)",
+        "group": "mobile-menu"
+      }
+    ],
+    "layoutGroups": {
+      "mobile-reading": "The light and dark mobile views arrange the constitutional text in a single readable column.",
+      "mobile-menu": "The mobile menu provides a table of contents for jumping to chapters in either mode."
+    },
+    "layoutDescription": "The Figma design focuses on typography, readability, and navigation across desktop and mobile.",
+    "verified": false
+  }
+]
