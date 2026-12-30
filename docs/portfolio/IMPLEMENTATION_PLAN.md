@@ -57,7 +57,7 @@ Migrasikan portofolio lama ke SvelteKit secara bertahap. PRD.md menjadi acuan ru
 
 Implementasi dan verifikasi lokal selesai. Publikasi menunggu persetujuan konten dan hasil GitHub Actions setelah perubahan dikirim.
 
-1. Konten dasar tetap di `src/lib/data/`. Terjemahan Indonesia dipetakan menurut ID melalui `src/lib/i18n/content.ts` dan `content.id.json`. Teks UI bertipe berada di `messages.ts`.
+1. Konten EN dan ID berada di `src/lib/data/en/` dan `src/lib/data/id/` dengan struktur yang sama. `src/lib/i18n/content.ts` memilih konten berdasarkan locale. Teks UI bertipe berada di `messages.ts`.
 2. Route `/` dan `/id/` diprerender dengan komponen halaman bersama. URL menentukan locale. Atribut `lang` mengikuti route saat prerender dan navigasi client.
 3. Pemilih bahasa mempertahankan hash section dan memakai `goto(..., { replace: true })`. Menu mobile ditutup setelah pilihan berubah dan fokus keyboard dikembalikan ke kontrol navigasi.
 4. Metadata, canonical, Open Graph, Twitter Card, JSON-LD, dan sitemap mengikuti locale. Maintenance build-time tersedia untuk kedua bahasa. Fallback `404.html` menggunakan English.
@@ -81,7 +81,7 @@ Implementasi dan verifikasi lokal selesai. Publikasi menunggu persetujuan konten
 
 - Kumpulkan ringkasan, peran, masalah yang ditangani, kontribusi, teknologi, fitur, dan gambar layout untuk setiap proyek.
 - Verifikasi izin publikasi gambar dan tautan. Tandai informasi yang belum tersedia untuk dilengkapi pemilik.
-- Susun konten ke `src/lib/data/projects.json` setelah materi ditinjau.
+- Susun konten ke `src/lib/data/en/projects.json` dan `src/lib/data/id/projects.json` setelah materi ditinjau.
 
 ### Pengujian Playwright
 

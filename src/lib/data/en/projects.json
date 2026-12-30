@@ -1,0 +1,92 @@
+[
+  {
+    "id": "e-cpo",
+    "title": "E-CPO — Electronic Crude Palm Oil",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "E-CPO is a web-based administrative platform designed for palm oil production companies. The design addresses the lack of an integrated system by bringing employee attendance, production records, procurement needs, funding requests, financial reporting, warehouse inventory, and financial transactions into one platform. It aims to make administrative processes more organized and transparent.",
+    "features": [
+      "Employee attendance management",
+      "Raw and finished palm oil production records",
+      "Company and plantation procurement needs",
+      "Funding requests",
+      "Financial reporting",
+      "Warehouse inventory records",
+      "Financial transaction records"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/e-cpo/home-page.webp",
+        "alt": "E-CPO Home page",
+        "description": "The welcome page introduces E-CPO and provides a login entry point."
+      },
+      {
+        "src": "/images/projects/e-cpo/login-page.webp",
+        "alt": "E-CPO Login page",
+        "description": "The login screen provides username and password fields for account access."
+      },
+      {
+        "src": "/images/projects/e-cpo/dashboard-page.webp",
+        "alt": "E-CPO Dashboard",
+        "description": "The dashboard greets the user and groups the administrative modules in the main menu."
+      },
+      {
+        "src": "/images/projects/e-cpo/absensi-page.webp",
+        "alt": "E-CPO Employee attendance",
+        "description": "The attendance screen presents employee attendance records in a table."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-hasil-mentah-page-1.webp",
+        "alt": "E-CPO Raw production records — page 1",
+        "description": "The raw production table lists dates, harvested fruit counts, and weighed quantities for the sector."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-hasil-mentah-page-2.webp",
+        "alt": "E-CPO Raw production records — page 2",
+        "description": "The raw production entry form includes the date, fruit count, and weighed quantity."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-hasil-jadi-page-1.webp",
+        "alt": "E-CPO Finished production records — page 1",
+        "description": "The finished production table shows dates and total oil production in liters."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-kebutuhan-per-bulan-page-1.webp",
+        "alt": "E-CPO Monthly needs records — page 1",
+        "description": "The monthly needs table groups requested items by date and sector, with quantities and status."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-pengajuan-dana-page-1.webp",
+        "alt": "E-CPO Funding requests — page 1",
+        "description": "The funding proposal list shows the date, purpose, requested amount, and status."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-pengajuan-dana-page-2.webp",
+        "alt": "E-CPO Funding requests — page 2",
+        "description": "The funding request form collects the date, requested amount, and purpose of the proposal."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-laporan-keuangan-page-1.webp",
+        "alt": "E-CPO Financial reports — page 1",
+        "description": "The financial reports table lists report dates, titles, and attachments."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-laporan-stok-gudang-page-1.webp",
+        "alt": "E-CPO Warehouse inventory — page 1",
+        "description": "The warehouse inventory table lists available items and their quantities."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-laporan-transaksi-page-1.webp",
+        "alt": "E-CPO Transaction reports — page 1",
+        "description": "The transaction report table organizes transaction details, quantities, income, and expenses."
+      }
+    ],
+    "layoutDescription": "The Figma interface and interactive prototype organize administrative workflows for employees in palm oil production. The layouts show production records, funding requests, financial reports, and warehouse inventory.",
+    "verified": false
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "e-cpo",
+    "title": "E-CPO — Electronic Crude Palm Oil",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "E-CPO adalah platform administrasi berbasis web yang dirancang untuk perusahaan produksi minyak sawit. Desainnya menjawab kebutuhan akan sistem terintegrasi dengan menyatukan absensi karyawan, catatan produksi, kebutuhan pengadaan, pengajuan dana, laporan keuangan, stok gudang, dan transaksi keuangan. Tujuannya adalah membantu proses administrasi menjadi lebih tertata dan transparan.",
+    "features": [
+      "Pengelolaan absensi karyawan",
+      "Pendataan hasil produksi sawit mentah dan jadi",
+      "Pendataan kebutuhan pengadaan perusahaan dan perkebunan",
+      "Pengajuan dana",
+      "Pelaporan keuangan",
+      "Pendataan stok gudang",
+      "Pencatatan transaksi keuangan"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/e-cpo/home-page.webp",
+        "alt": "E-CPO — Halaman utama",
+        "description": "Halaman selamat datang memperkenalkan E-CPO dan menyediakan akses ke halaman masuk."
+      },
+      {
+        "src": "/images/projects/e-cpo/login-page.webp",
+        "alt": "E-CPO — Halaman masuk",
+        "description": "Halaman masuk menyediakan kolom nama pengguna dan kata sandi untuk mengakses akun."
+      },
+      {
+        "src": "/images/projects/e-cpo/dashboard-page.webp",
+        "alt": "E-CPO — Dasbor",
+        "description": "Dasbor menyambut pengguna dan mengelompokkan modul administrasi dalam menu utama."
+      },
+      {
+        "src": "/images/projects/e-cpo/absensi-page.webp",
+        "alt": "E-CPO — Absensi karyawan",
+        "description": "Halaman absensi menampilkan catatan kehadiran karyawan dalam tabel."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-hasil-mentah-page-1.webp",
+        "alt": "E-CPO — Pendataan hasil mentah — halaman 1",
+        "description": "Tabel hasil mentah memuat tanggal, jumlah buah yang dipanen, dan hasil timbang per sektor."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-hasil-mentah-page-2.webp",
+        "alt": "E-CPO — Pendataan hasil mentah — halaman 2",
+        "description": "Formulir hasil mentah memuat tanggal, jumlah buah, dan hasil timbang."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-hasil-jadi-page-1.webp",
+        "alt": "E-CPO — Pendataan hasil jadi — halaman 1",
+        "description": "Tabel hasil jadi menampilkan tanggal dan total produksi minyak dalam liter."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-kebutuhan-per-bulan-page-1.webp",
+        "alt": "E-CPO — Pendataan kebutuhan bulanan — halaman 1",
+        "description": "Tabel kebutuhan bulanan mengelompokkan barang berdasarkan tanggal dan sektor, beserta jumlah dan statusnya."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-pengajuan-dana-page-1.webp",
+        "alt": "E-CPO — Pengajuan dana — halaman 1",
+        "description": "Daftar proposal pengajuan dana menampilkan tanggal, keperluan, jumlah dana, dan status."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-pengajuan-dana-page-2.webp",
+        "alt": "E-CPO — Pengajuan dana — halaman 2",
+        "description": "Formulir pengajuan dana memuat tanggal, jumlah dana yang diajukan, dan keperluan proposal."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-laporan-keuangan-page-1.webp",
+        "alt": "E-CPO — Laporan keuangan — halaman 1",
+        "description": "Tabel laporan keuangan menampilkan tanggal, judul laporan, dan lampiran."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-laporan-stok-gudang-page-1.webp",
+        "alt": "E-CPO — Stok gudang — halaman 1",
+        "description": "Tabel stok gudang menampilkan barang yang tersedia dan jumlahnya."
+      },
+      {
+        "src": "/images/projects/e-cpo/pendataan-laporan-transaksi-page-1.webp",
+        "alt": "E-CPO — Laporan transaksi — halaman 1",
+        "description": "Tabel laporan transaksi menyusun detail transaksi, kuantitas, pemasukan, dan pengeluaran."
+      }
+    ],
+    "layoutDescription": "Antarmuka dan prototipe interaktif di Figma mengatur alur administrasi bagi pegawai di bidang produksi sawit. Tampilan ini memperlihatkan pendataan produksi, pengajuan dana, laporan keuangan, dan stok gudang.",
+    "verified": false
+  }
+]

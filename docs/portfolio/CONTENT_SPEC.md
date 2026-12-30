@@ -2,9 +2,9 @@
 
 ## 1. Tujuan
 
-Menetapkan sumber, struktur, dan aturan konten portofolio English dan Bahasa Indonesia. Data dasar disimpan dalam JSON di `src/lib/data/`. Terjemahan Indonesia berada di `src/lib/i18n/content.id.json` dan teks UI kedua bahasa di `src/lib/i18n/messages.ts`.
+Menetapkan sumber, struktur, dan aturan konten portofolio English dan Bahasa Indonesia. Konten disimpan dalam JSON dengan struktur yang sama di `src/lib/data/en/` dan `src/lib/data/id/`. Teks UI kedua bahasa berada di `src/lib/i18n/messages.ts`.
 
-Terjemahan proyek, pengalaman, dan kelompok keahlian dipetakan memakai ID. Nama, URL, path aset, tanggal mentah, dan nama produk tetap sama. Teks alternatif layout dipetakan menurut `src` melalui `layoutAlts` pada terjemahan proyek. Label kategori dan keahlian umum memakai pemetaan label.
+Kedua folder memuat profile.json, projects.json, experience.json, dan skills.json. Pertahankan ID, URL, path aset, tanggal, dan nama produk yang sama pada kedua bahasa. Teks deskriptif dan teks alternatif diterjemahkan di file masing-masing. Loader memilih konten berdasarkan locale melalui `src/lib/i18n/content.ts`.
 
 ## 2. Pemetaan konten
 
@@ -39,7 +39,7 @@ Logo, ikon SVG, dan gambar disimpan sebagai aset. Catat sumber dan izin setiap g
 
 ### projects.json
 
-Array proyek. Setiap objek memuat `id`, `title`, `categories`, `role`, `description`, `features`, `technologies`, `cover`, `layouts`, `layoutDescription`, dan `verified`. `id` berupa slug unik. Kategori, fitur, teknologi, dan layout berupa array. Setiap layout berisi `src` dan `alt`. Cover berisi `src` dan `alt`. URL proyek bersifat opsional dan hanya ditampilkan jika valid serta boleh dipublikasikan.
+Array proyek. Setiap objek memuat `id`, `title`, `categories`, `role`, `description`, `features`, `technologies`, `layouts`, `layoutDescription`, dan `verified`. `id` berupa slug unik. Kategori, fitur, teknologi, dan layout berupa array. Setiap layout berisi `src`, `alt`, dan `description` yang tampil di bawah gambar. URL proyek bersifat opsional dan hanya ditampilkan jika valid serta boleh dipublikasikan.
 
 Contoh berikut hanya untuk menguji struktur data.
 
@@ -53,8 +53,7 @@ Contoh berikut hanya untuk menguji struktur data.
     "description": "An example responsive interface.",
     "features": ["Responsive layout"],
     "technologies": ["SvelteKit"],
-    "cover": { "src": "/images/placeholder.webp", "alt": "Project cover placeholder" },
-    "layouts": []
+    "layouts": [{ "src": "/images/placeholder.webp", "alt": "Project layout placeholder", "description": "Example interface layout." }]
   }
 ]
 ```

@@ -130,18 +130,17 @@ test.describe('Portfolio interactions', () => {
     await expect(page).toHaveURL('/');
   });
 
-  test('different project dialogs show the selected project and close on backdrop', async ({ page }) => {
+  test('project dialog shows E-CPO and closes on backdrop', async ({ page }) => {
     await openProjects(page);
-    for (const title of ['BreezeX Fan Product Website', 'Attendify']) {
-      const trigger = page.getByRole('button', { name: `View project: ${title}`, exact: true });
-      await trigger.click();
-      const dialog = page.getByRole('dialog', { name: title });
-      await expect(dialog).toBeVisible();
-      await expect(dialog.getByRole('heading', { name: 'Overview' })).toBeVisible();
-      await page.mouse.click(2, 2);
-      await expect(dialog).toBeHidden();
-      await expect(trigger).toBeFocused();
-    }
+    const title = 'E-CPO — Electronic Crude Palm Oil';
+    const trigger = page.getByRole('button', { name: `View project: ${title}`, exact: true });
+    await trigger.click();
+    const dialog = page.getByRole('dialog', { name: title });
+    await expect(dialog).toBeVisible();
+    await expect(dialog.getByRole('heading', { name: 'Overview' })).toBeVisible();
+    await page.mouse.click(2, 2);
+    await expect(dialog).toBeHidden();
+    await expect(trigger).toBeFocused();
   });
 
   test('reveal animation runs when content enters the viewport', async ({ page }) => {

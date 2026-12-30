@@ -1,0 +1,88 @@
+[
+  {
+    "id": "gvj-full-time",
+    "company": "PT. Ganda Visi Jayatama (Concise)",
+    "role": "Pengembang Front End Junior",
+    "employmentType": "Penuh waktu",
+    "startDate": "2026-01",
+    "endDate": null,
+    "highlights": [
+      "Mengembangkan dan memelihara aplikasi bisnis responsif menggunakan React, Vite, dan Electron.",
+      "Menerjemahkan desain produk menjadi komponen front end yang dapat digunakan ulang serta mengintegrasikan API, validasi, dan pengelolaan state aplikasi.",
+      "Berkolaborasi dengan desainer UI/UX, pengembang back end, dan QA untuk menguji serta menyempurnakan fitur."
+    ],
+    "technologies": [
+      "React",
+      "Vite",
+      "Electron"
+    ],
+    "verified": false
+  },
+  {
+    "id": "gvj-part-time",
+    "company": "PT. Ganda Visi Jayatama (Concise)",
+    "role": "Pengembang Front End Junior",
+    "employmentType": "Paruh waktu",
+    "startDate": "2024-09",
+    "endDate": "2026-01",
+    "highlights": [
+      "Mengembangkan dan memelihara antarmuka web dan desktop menggunakan React, Vite, dan Electron.",
+      "Mengintegrasikan API serta menangani data, validasi formulir, state aplikasi, dan error.",
+      "Menelusuri bug dan menguji fitur bersama tim desain, back end, dan QA."
+    ],
+    "technologies": [
+      "React",
+      "Vite",
+      "Electron"
+    ],
+    "verified": false
+  },
+  {
+    "id": "fishku-intern",
+    "company": "Fishku Indonesia",
+    "role": "Pengembang Front End",
+    "employmentType": "Magang",
+    "startDate": "2023-10",
+    "endDate": "2023-12",
+    "highlights": [
+      "Merancang dan membangun antarmuka situs perusahaan yang responsif menggunakan React dan Chakra UI.",
+      "Mengembangkan CMS untuk mendukung pengelolaan konten internal.",
+      "Menguji fungsi situs dan CMS serta menyelesaikan masalah bersama tim desain dan pengembangan."
+    ],
+    "technologies": [
+      "React",
+      "Chakra UI"
+    ],
+    "verified": false
+  },
+  {
+    "id": "sucor-intern",
+    "company": "Sucor Sekuritas",
+    "role": "Pengembang Web Front End",
+    "employmentType": "Magang",
+    "startDate": "2023-03",
+    "endDate": "2023-08",
+    "highlights": [
+      "Membuat prototipe antarmuka dan mengembangkan aplikasi web loyalitas pelanggan.",
+      "Menganalisis kebutuhan teknis dan fungsional untuk desain serta implementasi.",
+      "Mengoordinasikan implementasi dan menguji antarmuka serta fungsi yang dihasilkan."
+    ],
+    "technologies": [],
+    "verified": false
+  },
+  {
+    "id": "ccsi-intern",
+    "company": "PT. China ComService Indonesia",
+    "role": "Insinyur Dokumentasi",
+    "employmentType": "Magang",
+    "startDate": "2019-08",
+    "endDate": "2019-12",
+    "highlights": [
+      "Mengumpulkan data dan menyusun laporan pembangunan serta perbaikan BTS.",
+      "Memverifikasi material, jadwal kerja, dan catatan tenaga kerja bersama tim teknis.",
+      "Mengatur laporan untuk membantu manajemen menilai kemajuan dan efisiensi."
+    ],
+    "technologies": [],
+    "verified": false
+  }
+]
