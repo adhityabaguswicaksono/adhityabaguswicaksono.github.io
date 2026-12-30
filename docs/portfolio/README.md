@@ -23,3 +23,4 @@ Inventaris awal dan referensi commit tersedia di [PREPARATION.md](PREPARATION.md
 - Konten dan izin aset yang belum terverifikasi perlu dikonfirmasi sebelum publikasi.
 - Branch pengembangan adalah feature/portfolio-redesign.
 - Status implementasi dicatat di [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md). Pengujian dan gerbang rilis dicatat di [TEST_PLAN.md](TEST_PLAN.md).
+- Aturan kenaikan versi otomatis dan langkah penanganan rilis tersedia di [VERSIONING.md](VERSIONING.md).
