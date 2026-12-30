@@ -94,7 +94,10 @@
           {#if project.layouts.length}
             <div class="layouts">
               {#each project.layouts as layout}
-                <img src={layout.src} alt={layout.alt} loading="lazy" />
+                <figure>
+                  <img src={layout.src} alt={layout.alt} loading="lazy" />
+                  <figcaption>{layout.description}</figcaption>
+                </figure>
               {/each}
             </div>
           {:else}
@@ -212,8 +215,10 @@
   }
 
   .placeholder svg { color: #7097ae; }
-  .layouts { display: flex; flex-wrap: wrap; gap: var(--space-2); }
-  .layouts img { width: 100%; height: auto; border-radius: var(--radius-panel); }
+  .layouts { display: flex; flex-direction: column; gap: var(--space-6); }
+  .layouts figure { width: 100%; margin: 0; }
+  .layouts img { display: block; width: 100%; height: auto; border-radius: var(--radius-panel); }
+  .layouts figcaption { margin-top: var(--space-2); color: var(--color-muted); }
   footer {
     display: flex;
     flex: none;

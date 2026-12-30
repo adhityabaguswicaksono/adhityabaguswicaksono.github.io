@@ -14,6 +14,7 @@ export interface PortfolioProfile {
 export interface ProjectImage {
   src: string;
   alt: string;
+  description: string;
 }
 
 export interface Project {
@@ -24,7 +25,6 @@ export interface Project {
   description: string;
   features: string[];
   technologies: string[];
-  cover: ProjectImage;
   layouts: ProjectImage[];
   layoutDescription: string;
   url?: string;
