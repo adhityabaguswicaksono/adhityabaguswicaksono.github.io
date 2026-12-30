@@ -6,7 +6,7 @@
       "Desain UI"
     ],
     "role": "Desainer UI/UX",
-    "description": "E-CPO adalah platform administrasi berbasis web yang dirancang untuk perusahaan produksi minyak sawit. Desainnya menjawab kebutuhan akan sistem terintegrasi dengan menyatukan absensi karyawan, catatan produksi, kebutuhan pengadaan, pengajuan dana, laporan keuangan, stok gudang, dan transaksi keuangan. Tujuannya adalah membantu proses administrasi menjadi lebih tertata dan transparan.",
+    "description": "E-CPO membantu perusahaan produksi minyak sawit mengelola administrasi dalam satu situs. Desainnya menyatukan absensi, catatan produksi, pengadaan, pengajuan dana, laporan keuangan, stok gudang, dan transaksi agar data lebih tertata dan transparan.",
     "features": [
       "Pengelolaan absensi karyawan",
       "Pendataan hasil produksi sawit mentah dan jadi",
@@ -23,7 +23,7 @@
       {
         "src": "/images/projects/e-cpo/home-page.webp",
         "alt": "E-CPO (Halaman utama)",
-        "description": "Halaman selamat datang memperkenalkan E-CPO dan menyediakan akses ke halaman masuk."
+        "description": "Halaman selamat datang memperkenalkan E-CPO dan membuka akses ke halaman masuk."
       },
       {
         "src": "/images/projects/e-cpo/login-page.webp",
@@ -86,7 +86,7 @@
         "description": "Tabel laporan transaksi menyusun detail transaksi, kuantitas, pemasukan, dan pengeluaran."
       }
     ],
-    "layoutDescription": "Antarmuka dan prototipe interaktif di Figma mengatur alur administrasi bagi pegawai di bidang produksi sawit. Tampilan ini memperlihatkan pendataan produksi, pengajuan dana, laporan keuangan, dan stok gudang.",
+    "layoutDescription": "Prototipe Figma memperlihatkan alur administrasi dari pendataan produksi hingga pengajuan dana, laporan keuangan, dan stok gudang.",
     "verified": false
   },
   {
@@ -97,13 +97,13 @@
       "Pengembangan Mobile"
     ],
     "role": "Desainer UI/UX dan Pengembang Front End Mobile",
-    "description": "LANPU (Lapangan Parkir UMN) adalah aplikasi parkir mobile bagi sivitas akademika Universitas Multimedia Nusantara. Proyek ini menjawab kesulitan sistem parkir yang bergantung pada kartu e-money melalui identitas pengguna berbasis QR, riwayat parkir, dan informasi saldo. Tujuannya mendukung tiket tanpa kertas dan pembayaran elektronik serta mengurangi waktu tunggu saat pembayaran.",
+    "description": "LANPU (Lapangan Parkir UMN) adalah aplikasi parkir mobile untuk sivitas akademika Universitas Multimedia Nusantara. Dengan kode QR, riwayat parkir, dan informasi saldo, desain ini menawarkan alternatif untuk sistem yang bergantung pada kartu e-money serta mendukung pembayaran tanpa tiket kertas.",
     "features": [
       "Identitas kode QR untuk masuk dan keluar parkir",
       "Riwayat parkir",
       "Informasi saldo pembayaran parkir"
     ],
-    "layoutDescription": "Tampilan mobile mencakup akses akun, identitas QR, verifikasi parkir, konfirmasi pembayaran, riwayat, dan pengaturan akun.",
+    "layoutDescription": "Tampilan mobile memperlihatkan akses akun, identitas QR, verifikasi parkir, pembayaran, riwayat, dan pengaturan akun.",
     "technologies": [
       "Figma",
       "Android Studio",
@@ -171,7 +171,7 @@
       "access": "Layar pembuka, sambutan, masuk, dan pendaftaran memperkenalkan aplikasi serta akses akun.",
       "parking-identity": "Halaman utama menampilkan saldo dan identitas QR sebelum dan selama parkir.",
       "parking-payment": "Layar verifikasi tiket dan pembayaran menampilkan detail parkir serta hasil keluar.",
-      "history-account": "Riwayat parkir dan pengaturan akun menyediakan akses ke catatan sebelumnya serta pengaturan profil."
+      "history-account": "Riwayat parkir dan pengaturan akun membuka akses ke catatan sebelumnya serta pengaturan profil."
     }
   },
   {
@@ -182,13 +182,13 @@
       "Pengembangan Mobile"
     ],
     "role": "Desainer UI/UX dan Pengembang Front End Mobile",
-    "description": "LANPU Admin (Admin Lapangan Parkir UMN) adalah aplikasi administrator mobile yang mendukung transaksi parkir LANPU. Aplikasi ini membantu petugas mengidentifikasi pengguna melalui kode QR saat masuk dan keluar, menghitung lama parkir, serta mengisi saldo pengguna. Aplikasi mendukung layanan parkir bagi sivitas akademika Universitas Multimedia Nusantara.",
+    "description": "LANPU Admin mendukung petugas parkir dalam memproses transaksi LANPU. Aplikasi ini membantu petugas memindai kode QR saat pengguna masuk dan keluar, memeriksa durasi parkir, serta mengisi saldo pengguna.",
     "features": [
       "Pemindaian kode QR untuk identifikasi masuk dan keluar parkir",
       "Verifikasi durasi dan tarif parkir",
       "Pengisian ulang saldo pengguna LANPU"
     ],
-    "layoutDescription": "Tampilan mobile mencakup akses admin, identifikasi masuk dan keluar, verifikasi tiket, pengisian saldo, serta konfirmasi transaksi.",
+    "layoutDescription": "Tampilan mobile mencakup akses admin, pemindaian tiket masuk dan keluar, pengisian saldo, serta konfirmasi transaksi.",
     "technologies": [
       "Figma",
       "Android Studio",
@@ -248,7 +248,7 @@
     ],
     "verified": false,
     "layoutGroups": {
-      "admin-access": "Layar pembuka, masuk, dan menu utama menyediakan akses ke fungsi administrator.",
+      "admin-access": "Layar pembuka, masuk, dan menu utama membuka akses ke fungsi administrator.",
       "gate-identification": "Gate In dan Gate Out meminta petugas memindai kode QR pengguna LANPU.",
       "verification-topup": "Verifikasi tiket menampilkan detail parkir, sementara formulir isi saldo memuat ID pengguna dan nominal.",
       "confirmation": "Layar konfirmasi dan sapaan menyampaikan hasil pemrosesan parkir serta pembayaran."
@@ -261,7 +261,7 @@
       "Desain UI"
     ],
     "role": "Desainer UI/UX",
-    "description": "UFOOD adalah aplikasi jual beli kuliner yang dirancang untuk meningkatkan layanan makanan dan minuman bagi sivitas akademika Universitas Multimedia Nusantara. Pembeli dapat menemukan toko terdekat yang sedang buka melalui peta, memesan lebih awal, membayar secara daring, dan menghubungi penjual. Penjual dapat mengelola toko, menu, dan pesanan serta menghubungi pembeli.",
+    "description": "UFOOD adalah aplikasi jual beli makanan dan minuman untuk sivitas akademika Universitas Multimedia Nusantara. Pembeli bisa mencari toko yang sedang buka lewat peta, memesan lebih awal, membayar secara daring, dan menghubungi penjual. Penjual bisa mengelola toko, menu, serta pesanan pelanggan.",
     "features": [
       "Pembeli mencari toko terdekat yang sedang buka melalui peta",
       "Pembeli memesan dan membayar secara daring",
@@ -270,7 +270,7 @@
       "Penjual mengatur pesanan pelanggan",
       "Penjual menghubungi pembeli"
     ],
-    "layoutDescription": "Prototipe interaktif mencakup pencarian toko, pemesanan, pembayaran, dan chat pembeli, serta pengelolaan toko, pesanan, chat, dan akun penjual.",
+    "layoutDescription": "Prototipe interaktif memperlihatkan alur pembeli dari pencarian toko hingga pembayaran dan chat, serta alur penjual untuk mengelola toko dan pesanan.",
     "technologies": [
       "Figma"
     ],
@@ -343,12 +343,12 @@
     ],
     "verified": false,
     "layoutGroups": {
-      "seller-access": "Layar pembuka dan masuk memperkenalkan UFOOD serta menyediakan akses akun penjual.",
+      "seller-access": "Layar pembuka dan masuk memperkenalkan UFOOD serta memberi akses akun penjual.",
       "buyer-discovery": "Peta menampilkan kantin terdekat dan pilihan lokasi tujuan.",
       "buyer-basket": "Keranjang mengelompokkan item pilihan dan total belanja berdasarkan toko.",
       "buyer-checkout": "Pembeli meninjau pesanan, memilih metode pembayaran daring, lalu menerima nomor antrean dan kode QR setelah pembayaran.",
       "buyer-chat": "Halaman chat pembeli mendukung komunikasi langsung dengan penjual.",
-      "seller-store": "Beranda penjual menyediakan akses pengelolaan toko, dan formulir menu mendukung penambahan item.",
+      "seller-store": "Beranda penjual memberi akses pengelolaan toko, dan formulir menu mendukung penambahan item.",
       "seller-orders": "Riwayat transaksi menampilkan detail pesanan dan total belanja.",
       "seller-communication": "Chat dan notifikasi membantu penjual berkomunikasi serta memantau aktivitas."
     }
@@ -361,13 +361,13 @@
       "Pengembangan Web"
     ],
     "role": "Desainer UI/UX dan Pengembang Front End",
-    "description": "POQIR (Pembuat Kode QR) adalah situs untuk membuat kode QR dengan cepat dan mudah tanpa gangguan iklan. Pengguna dapat memasukkan teks atau URL, menyesuaikan warna dasar dan isi, lalu mengunduh kode yang dihasilkan.",
+    "description": "POQIR (Pembuat Kode QR) membantu pengguna membuat kode QR dengan cepat tanpa terganggu iklan. Pengguna bisa memasukkan teks atau URL, memilih warna dasar dan isi kode, lalu mengunduh hasilnya.",
     "features": [
       "Membuat kode QR dari teks atau URL",
       "Mengubah warna dasar dan isi kode QR",
       "Mengunduh kode QR"
     ],
-    "layoutDescription": "Situs responsif menampilkan formulir dan hasil QR berdampingan di desktop serta bertumpuk di mobile.",
+    "layoutDescription": "Di desktop, formulir dan hasil QR tampil berdampingan. Di mobile, keduanya disusun ke bawah agar mudah digunakan.",
     "technologies": [
       "Figma",
       "HTML",
@@ -395,13 +395,13 @@
       "Desain UI"
     ],
     "role": "Desainer UI/UX",
-    "description": "Mega Karya Konstruksi (MKK) adalah perusahaan konstruksi yang membutuhkan media promosi publik. Desain situs profil perusahaan memperkenalkan MKK, layanan, dan proyek yang telah dikerjakan agar calon klien dapat menemukan perusahaan melalui pencarian serta mengenal hasil pekerjaannya.",
+    "description": "Mega Karya Konstruksi (MKK) membutuhkan situs untuk memperkenalkan perusahaan dan hasil pekerjaannya. Desain ini menampilkan profil, layanan, dan portofolio proyek agar calon klien lebih mudah mengenal MKK melalui pencarian web.",
     "features": [
       "Profil perusahaan dan layanan konstruksi",
       "Portofolio proyek yang telah dikerjakan",
       "Pilihan bahasa Indonesia dan Inggris"
     ],
-    "layoutDescription": "Desain responsif menyajikan profil perusahaan dan portofolio proyek pada desktop dan mobile.",
+    "layoutDescription": "Tampilan desktop dan mobile memperkenalkan profil perusahaan serta portofolio proyek konstruksi.",
     "technologies": [
       "Figma"
     ],
@@ -432,13 +432,13 @@
       "Pengembangan Web"
     ],
     "role": "Desainer UI/UX dan Pengembang Front End",
-    "description": "Loyalty Sucor Sekuritas adalah katalog web merchant mitra Sucor Sekuritas. Situs ini membantu pengunjung melihat informasi mitra dan keuntungan bagi nasabah terdaftar sesuai syarat dan ketentuan setiap merchant.",
+    "description": "Loyalty Sucor Sekuritas adalah katalog web yang memperkenalkan merchant mitra Sucor Sekuritas. Nasabah bisa melihat keuntungan yang tersedia serta syarat dan ketentuan dari setiap merchant.",
     "features": [
       "Katalog merchant mitra",
       "Informasi merchant dan keuntungan nasabah",
       "Syarat keuntungan setiap merchant"
     ],
-    "layoutDescription": "Situs responsif menampilkan katalog merchant, detail keuntungan, dan kondisi error pada desktop serta mobile.",
+    "layoutDescription": "Tampilan desktop dan mobile mencakup katalog merchant, detail keuntungan, serta halaman saat terjadi kesalahan.",
     "technologies": [
       "Figma",
       "React JS"
@@ -447,7 +447,7 @@
       {
         "src": "/images/projects/loyalty-sucor/home-desktop.webp",
         "alt": "Katalog desktop",
-        "description": "Katalog desktop menampilkan merchant mitra dan menyediakan akses ke detailnya."
+        "description": "Katalog desktop menampilkan merchant mitra dan membuka akses ke detailnya."
       },
       {
         "src": "/images/projects/loyalty-sucor/detail-desktop.webp",
@@ -485,13 +485,13 @@
       "Pengembangan Web"
     ],
     "role": "Desainer UI/UX dan Pengembang Front End",
-    "description": "SPOT (Sucor Personal Online Trading) adalah aplikasi perdagangan milik Sucor Sekuritas untuk mengakses pasar modal Indonesia. Situs pendukungnya membantu pelanggan menemukan unduhan aplikasi, panduan penggunaan, dan layanan bantuan.",
+    "description": "SPOT (Sucor Personal Online Trading) adalah aplikasi Sucor Sekuritas untuk mengakses pasar modal Indonesia. Situs pendukungnya memudahkan pelanggan menemukan tautan unduhan, panduan penggunaan, dan layanan bantuan.",
     "features": [
       "Mengunduh SPOT untuk desktop, Android, dan iOS",
       "Mengakses panduan penggunaan SPOT",
       "Mencari bantuan dan pertanyaan yang sering diajukan"
     ],
-    "layoutDescription": "Situs mengatur unduhan, panduan pengguna, dan sumber bantuan bagi pengunjung desktop dan mobile.",
+    "layoutDescription": "Tampilan desktop dan mobile menata tautan unduhan, panduan penggunaan, dan bantuan agar mudah ditemukan.",
     "technologies": [
       "Figma",
       "React JS"
@@ -520,7 +520,7 @@
       {
         "src": "/images/projects/spot/faq.webp",
         "alt": "Pertanyaan umum SPOT",
-        "description": "Halaman FAQ mengelompokkan pertanyaan umum dan menyediakan akses ke bantuan lanjutan."
+        "description": "Halaman FAQ mengelompokkan pertanyaan umum dan membuka akses ke bantuan lanjutan."
       },
       {
         "src": "/images/projects/spot/about.webp",
@@ -543,14 +543,14 @@
       "Pengembangan Web"
     ],
     "role": "Desainer UI/UX dan Pengembang Front End",
-    "description": "Fishku Indonesia adalah startup perikanan di bawah program Bangkit yang mendukung digitalisasi dan modernisasi rantai pasok perikanan. Situs profil perusahaan memperkenalkan Fishku dan memperkuat identitas merek melalui lowongan karier, artikel, pusat bantuan, serta kanal kontak.",
+    "description": "Fishku Indonesia adalah startup perikanan di bawah program Bangkit yang berfokus pada digitalisasi dan modernisasi rantai pasok. Situs profilnya memperkenalkan perusahaan melalui informasi karier, artikel, pusat bantuan, dan kanal kontak.",
     "features": [
       "Lowongan dan detail karier",
       "Artikel berdasarkan kategori",
       "Pusat bantuan dengan topik dan jawaban",
       "Kontak perusahaan dan formulir masukan"
     ],
-    "layoutDescription": "Situs responsif menampilkan profil perusahaan, karier, artikel, pusat bantuan, dan informasi kontak pada desktop dan mobile.",
+    "layoutDescription": "Tampilan desktop dan mobile mencakup profil perusahaan, karier, artikel, pusat bantuan, dan kontak.",
     "technologies": [
       "Figma",
       "React JS",
@@ -616,7 +616,7 @@
       {
         "src": "/images/projects/fishku/menu-mobile.webp",
         "alt": "Menu Fishku mobile",
-        "description": "Menu mobile menyediakan akses ke bagian perusahaan dan pilihan bahasa."
+        "description": "Menu mobile membuka akses ke bagian perusahaan dan pilihan bahasa."
       }
     ],
     "verified": false
@@ -629,13 +629,13 @@
       "Pengembangan Web"
     ],
     "role": "Desainer UI/UX dan Pengembang Front End",
-    "description": "SI DOMANI adalah sistem pakar berbasis web untuk mendukung skrining awal malnutrisi pada anak di bawah 60 bulan. Sistem menggunakan Forward Chaining untuk menganalisis jawaban formulir dengan rujukan desain Standar Antropometri Anak dalam Permenkes Nomor 2 Tahun 2020.",
+    "description": "SI DOMANI adalah konsep sistem pakar berbasis web untuk membantu skrining awal malnutrisi pada anak di bawah 60 bulan. Sistem menganalisis jawaban formulir dengan metode Forward Chaining, dengan rujukan desain Standar Antropometri Anak dalam Permenkes Nomor 2 Tahun 2020.",
     "features": [
       "Formulir skrining gizi anak terpandu",
       "Analisis jawaban menggunakan Forward Chaining",
       "Hasil skrining dan ringkasan jawaban"
     ],
-    "layoutDescription": "Antarmuka responsif memandu keluarga dan tenaga kesehatan melalui formulir skrining, hasil, serta petunjuk penggunaan.",
+    "layoutDescription": "Tampilan responsif memandu pengguna melalui formulir skrining, hasil, dan petunjuk penggunaan.",
     "technologies": [
       "Figma",
       "HTML",
@@ -646,7 +646,7 @@
       {
         "src": "/images/projects/si-domani/home.webp",
         "alt": "Beranda SI DOMANI",
-        "description": "Beranda memperkenalkan SI DOMANI dan menyediakan akses ke formulir skrining."
+        "description": "Beranda memperkenalkan SI DOMANI dan membuka akses ke formulir skrining."
       },
       {
         "src": "/images/projects/si-domani/screening-start.webp",
@@ -676,7 +676,7 @@
       {
         "src": "/images/projects/si-domani/home-mobile.webp",
         "alt": "Beranda mobile",
-        "description": "Beranda mobile menyediakan akses ke formulir skrining."
+        "description": "Beranda mobile membuka akses ke formulir skrining."
       },
       {
         "src": "/images/projects/si-domani/menu-mobile.webp",
@@ -704,13 +704,13 @@
       "Pengembangan Web"
     ],
     "role": "Desainer UI/UX dan Pengembang Front End",
-    "description": "AClean adalah pasar daring berbasis web untuk layanan perawatan AC dengan teknologi blockchain. Pelanggan dapat menghubungkan dompet MetaMask untuk mengakses akun, menjelajahi layanan, dan bertransaksi dengan kripto. Penyedia dapat menerbitkan layanan melalui dompet kripto.",
+    "description": "AClean adalah konsep marketplace layanan perawatan AC berbasis web dengan teknologi blockchain. Pelanggan bisa menghubungkan dompet MetaMask untuk mencari layanan dan bertransaksi dengan kripto. Penyedia juga bisa menambahkan layanan melalui dompet kripto.",
     "features": [
       "Daftar atau masuk menggunakan MetaMask",
       "Menambahkan layanan perawatan AC melalui dompet kripto",
       "Memesan dan bertransaksi menggunakan dompet kripto"
     ],
-    "layoutDescription": "Antarmuka mencakup pencarian layanan, workspace penyedia, pemesanan, akses dompet, dan riwayat transaksi.",
+    "layoutDescription": "Tampilan mencakup pencarian layanan, ruang kerja penyedia, pemesanan, akses dompet, dan riwayat transaksi.",
     "technologies": [
       "Figma",
       "React JS",
@@ -772,13 +772,13 @@
       "Desain UI"
     ],
     "role": "Desainer UI/UX",
-    "description": "GoCas adalah layanan penyewaan powerbank di lokasi mitra. Desain situs membantu pengguna menemukan titik penyewaan melalui peta serta mengenal layanan dan perusahaan.",
+    "description": "GoCas adalah layanan penyewaan powerbank di lokasi mitra. Desain situsnya membantu pengguna menemukan lokasi penyewaan melalui peta sekaligus mengenal layanan dan perusahaan.",
     "features": [
       "Informasi layanan penyewaan powerbank",
       "Peta lokasi penyewaan powerbank",
       "Informasi perusahaan, pengguna, dan mitra"
     ],
-    "layoutDescription": "Desain desktop mencakup pengenalan layanan, lokasi penyewaan, informasi perusahaan, dan bantuan.",
+    "layoutDescription": "Tampilan desktop memperkenalkan layanan, lokasi penyewaan, informasi perusahaan, dan bantuan.",
     "technologies": [
       "Figma"
     ],
@@ -833,14 +833,14 @@
       "Desain UI"
     ],
     "role": "Desainer UI/UX",
-    "description": "JOD Indonesia menghubungkan bisnis dengan pekerja gig terampil melalui satu layanan. Desain situs perusahaan memperkenalkan JOD, produk, dan cara menghubungi perusahaan untuk memperluas pengenalan merek.",
+    "description": "JOD Indonesia menghubungkan bisnis dengan pekerja gig terampil melalui satu layanan. Desain situsnya memperkenalkan perusahaan, produk yang ditawarkan, dan cara menghubungi tim JOD.",
     "features": [
       "Informasi produk JOD",
       "Profil perusahaan",
       "Pertanyaan umum mengenai produk",
       "Informasi dan formulir kontak perusahaan"
     ],
-    "layoutDescription": "Desain responsif menampilkan informasi perusahaan dan produk, FAQ, serta pilihan kontak di desktop dan mobile.",
+    "layoutDescription": "Tampilan desktop dan mobile mencakup informasi perusahaan, produk, FAQ, dan pilihan kontak.",
     "technologies": [
       "Figma"
     ],
@@ -883,7 +883,7 @@
       {
         "src": "/images/projects/jod-indonesia/menu-mobile.webp",
         "alt": "Menu JOD mobile",
-        "description": "Menu mobile menyediakan akses ke bagian utama situs perusahaan."
+        "description": "Menu mobile membuka akses ke bagian utama situs perusahaan."
       }
     ],
     "verified": false
@@ -895,7 +895,7 @@
       "Desain UI"
     ],
     "role": "Desainer UI/UX",
-    "description": "Rodja TV adalah saluran televisi swasta bertema Islam yang mengudara melalui satelit dan platform digital. Desain situsnya membantu masyarakat menemukan program, jadwal, artikel, berita, karier, dan siaran langsung.",
+    "description": "Rodja TV adalah saluran televisi swasta bertema Islam yang mengudara melalui satelit dan platform digital. Desain situsnya membantu pengunjung menemukan program, jadwal, artikel, berita, informasi karier, dan siaran langsung.",
     "features": [
       "Daftar dan detail program acara",
       "Jadwal siaran harian",
@@ -903,7 +903,7 @@
       "Artikel dan berita",
       "Akses siaran langsung"
     ],
-    "layoutDescription": "Desain desktop menyusun informasi acara, jadwal, publikasi, karier, dan siaran langsung.",
+    "layoutDescription": "Tampilan desktop menata informasi acara, jadwal, publikasi, karier, dan siaran langsung.",
     "technologies": [
       "Figma"
     ],
@@ -973,13 +973,13 @@
       "Desain UI"
     ],
     "role": "Desainer UI/UX",
-    "description": "Donasi Rodja adalah desain situs yang menyatukan informasi donasi Rodja (Yayasan Cahaya Sunnah). Donatur dapat menemukan program ZIS, Qurban, dan kontribusi lainnya, melihat informasi penyaluran, serta mengakses laporan keuangan dan dokumentasi kegiatan.",
+    "description": "Donasi Rodja menyatukan informasi donasi dari Rodja (Yayasan Cahaya Sunnah). Desain situs ini membantu donatur melihat program ZIS, Qurban, dan kontribusi lainnya, serta mengakses informasi penyaluran, laporan keuangan, dan dokumentasi kegiatan.",
     "features": [
       "Informasi program dan penyaluran donasi",
       "Informasi rekening dan panduan konfirmasi kontribusi",
       "Laporan keuangan dan dokumentasi kegiatan"
     ],
-    "layoutDescription": "Desain desktop menampilkan informasi donasi dan sumber transparansi.",
+    "layoutDescription": "Tampilan desktop menyajikan informasi donasi dan sumber untuk memantau penyalurannya.",
     "technologies": [
       "Figma"
     ],
@@ -1000,15 +1000,15 @@
       "Pengembangan Mobile"
     ],
     "role": "Desainer UI/UX dan Pengembang Front End Mobile",
-    "description": "Attendify adalah aplikasi absensi mobile untuk karyawan dan tim personalia perusahaan. Aplikasi membantu mencatat jam masuk dan keluar, melihat rekap kehadiran bulanan, serta mengajukan izin absen.",
+    "description": "Attendify adalah aplikasi absensi mobile untuk karyawan dan tim personalia. Aplikasi ini membantu mencatat jam masuk dan keluar, menampilkan rekap kehadiran bulanan, serta memfasilitasi pengajuan izin.",
     "features": [
       "Pencatatan jam masuk dan keluar karyawan",
       "Rekap kehadiran bulanan",
       "Pengajuan izin dan pemantauan status"
     ],
-    "layoutDescription": "Antarmuka mobile memandu karyawan mencatat kehadiran, melihat rekap bulanan, dan mengajukan izin.",
+    "layoutDescription": "Tampilan mobile memandu karyawan mencatat kehadiran, melihat rekap bulanan, dan mengajukan izin.",
     "layoutGroups": {
-      "access": "Layar pembuka, masuk, dan dasbor memperkenalkan Attendify serta menyediakan akses ke fitur absensi dan akun.",
+      "access": "Layar pembuka, masuk, dan dasbor memperkenalkan Attendify serta membuka akses ke fitur absensi dan akun.",
       "attendance": "Layar masuk dan keluar mencatat waktu kedatangan dan kepulangan karyawan.",
       "summary": "Rekap bulanan mengelompokkan catatan kehadiran berdasarkan bulan untuk ditinjau.",
       "requests": "Menu perizinan dan formulir membantu karyawan mengirim pengajuan serta melihat konfirmasinya.",
@@ -1093,13 +1093,13 @@
       "Desain UI"
     ],
     "role": "Desainer UI/UX",
-    "description": "Desain situs produk kipas BreezeX menyatukan keunggulan, spesifikasi, dan akses pembelian agar pengunjung mudah mengenal produknya.",
+    "description": "Desain situs produk kipas BreezeX menampilkan keunggulan, spesifikasi, dan pilihan pembelian dalam satu halaman agar pengunjung mudah mengenal produknya.",
     "features": [
       "Informasi produk kipas BreezeX",
       "Keunggulan dan spesifikasi produk",
       "Akses pembelian"
     ],
-    "layoutDescription": "Desain desktop menampilkan kipas, spesifikasi, dan pilihan pembelian.",
+    "layoutDescription": "Tampilan desktop memperlihatkan desain kipas, keunggulan, spesifikasi, dan pilihan pembelian.",
     "technologies": [
       "Figma"
     ],
@@ -1119,7 +1119,7 @@
       "Desain UI"
     ],
     "role": "Desainer UI/UX",
-    "description": "EYD adalah konsep situs referensi untuk membantu pelajar mengakses informasi tentang Ejaan Bahasa Indonesia yang Disempurnakan. Desainnya menyajikan pengantar, sejarah perkembangan ejaan, dan halaman materi dalam tampilan terang dan gelap agar informasi mudah dijelajahi.",
+    "description": "EYD adalah konsep situs referensi untuk membantu pelajar mempelajari Ejaan Bahasa Indonesia yang Disempurnakan. Desainnya mencakup pengantar, sejarah perkembangan ejaan, dan halaman materi dengan mode terang dan gelap.",
     "features": [
       "Halaman utama pengenalan EYD",
       "Halaman sejarah perkembangan ejaan",
@@ -1133,7 +1133,7 @@
       {
         "src": "/images/projects/eyd/home-desktop.webp",
         "alt": "EYD (Beranda desktop)",
-        "description": "Beranda memperkenalkan Ejaan Bahasa Indonesia yang Disempurnakan Edisi V dan menyediakan akses ke materi serta sejarah."
+        "description": "Beranda memperkenalkan Ejaan Bahasa Indonesia yang Disempurnakan Edisi V dan membuka akses ke materi serta sejarah."
       },
       {
         "src": "/images/projects/eyd/history-desktop.webp",
@@ -1191,7 +1191,7 @@
         "group": "mobile-reading"
       }
     ],
-    "layoutDescription": "Desain Figma mencakup halaman utama, sejarah, dan materi dalam susunan desktop dan mobile, termasuk variasi mode terang dan gelap.",
+    "layoutDescription": "Desain Figma mencakup beranda, sejarah, dan materi di desktop dan mobile, dengan pilihan mode terang dan gelap.",
     "verified": false,
     "layoutGroups": {
       "mobile-navigation": "Tampilan mobile memperkenalkan EYD melalui beranda, menu utama, dan daftar topik untuk menjelajahi materi.",
@@ -1205,7 +1205,7 @@
       "Desain UI"
     ],
     "role": "Desainer UI/UX",
-    "description": "Jadwal Salat Indonesia adalah konsep situs untuk memudahkan pengguna mencari jadwal salat berdasarkan kota atau kabupaten. Desain ini berfokus pada akses jadwal yang mudah dibaca dan pencarian yang sederhana, sebagai alternatif bagi pengguna yang kesulitan menemukan informasi tepercaya di situs dengan banyak iklan.",
+    "description": "Jadwal Salat Indonesia adalah konsep situs untuk membantu pengguna menemukan jadwal salat berdasarkan kota atau kabupaten. Desainnya mengutamakan pencarian sederhana dan jadwal yang mudah dibaca, sebagai alternatif bagi pengguna yang kesulitan mencari informasi tepercaya di situs dengan banyak iklan.",
     "features": [
       "Pencarian jadwal berdasarkan kota atau kabupaten",
       "Jadwal salat hari ini",
@@ -1236,7 +1236,7 @@
         "group": "mobile"
       }
     ],
-    "layoutDescription": "Desain Figma tersedia dalam tampilan desktop dan mobile untuk pencarian wilayah serta pembacaan jadwal salat.",
+    "layoutDescription": "Desain Figma menampilkan pencarian wilayah dan jadwal salat di desktop dan mobile.",
     "layoutGroups": {
       "mobile": "Tampilan mobile mengelompokkan pencarian wilayah, jadwal hari ini, dan jadwal bulanan dalam susunan vertikal."
     },
@@ -1249,7 +1249,7 @@
       "Desain UI"
     ],
     "role": "Desainer UI/UX",
-    "description": "UUD RI 1945 adalah konsep desain situs referensi Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Desain ini menyajikan pembukaan, bab, dan pasal secara terstruktur agar pengunjung dapat membaca dan menelusuri ketentuan konstitusi dengan nyaman.",
+    "description": "UUD RI 1945 adalah konsep situs referensi Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Desainnya menata pembukaan, bab, dan pasal agar pengunjung mudah membaca dan menelusuri isi konstitusi.",
     "features": [
       "Akses terstruktur ke isi UUD RI 1945",
       "Pilihan mode terang dan gelap untuk kenyamanan membaca"
@@ -1293,7 +1293,7 @@
       "mobile-reading": "Tampilan mobile mode terang dan gelap menyusun teks konstitusi dalam satu kolom agar mudah dibaca.",
       "mobile-menu": "Menu mobile menyediakan daftar isi untuk berpindah ke bab yang dipilih dalam kedua mode."
     },
-    "layoutDescription": "Desain Figma berfokus pada tipografi, keterbacaan, dan navigasi untuk membaca konstitusi di desktop maupun mobile.",
+    "layoutDescription": "Desain Figma mengutamakan tipografi yang nyaman dibaca dan navigasi konstitusi di desktop maupun mobile.",
     "verified": false
   }
 ]

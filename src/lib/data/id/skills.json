@@ -30,7 +30,7 @@
   },
   {
     "id": "runtime",
-    "label": "Runtime",
+    "label": "Lingkungan runtime",
     "items": [
       "Node.js"
     ]
@@ -56,7 +56,7 @@
     "label": "Keterampilan pengembangan",
     "items": [
       "Integrasi API",
-      "Manajemen State",
+      "Pengelolaan state",
       "Debugging"
     ]
   },
@@ -64,9 +64,9 @@
     "id": "design-skills",
     "label": "Keterampilan desain",
     "items": [
-      "Pembuatan Wireframe",
-      "Pembuatan Prototipe",
-      "Alur Pengguna",
+      "Pembuatan wireframe",
+      "Pembuatan prototipe",
+      "Alur pengguna",
       "Riset UX"
     ]
   },

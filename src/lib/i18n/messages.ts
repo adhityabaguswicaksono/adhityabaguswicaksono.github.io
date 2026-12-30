@@ -81,22 +81,22 @@ const id: Messages = {
     "experience": "Pengalaman",
     "projects": "Proyek",
     "contact": "Kontak",
-    "skip": "Lewati ke konten",
+    "skip": "Langsung ke konten",
     "homeLabel": "Beranda ABW",
     "desktopLabel": "Navigasi utama",
     "mobileLabel": "Navigasi mobile",
-    "openMenu": "Buka menu navigasi",
-    "closeMenu": "Tutup menu navigasi",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
     "languageLabel": "Bahasa",
     "english": "English",
     "indonesian": "Bahasa Indonesia"
   },
   "sections": {
     "about": "Tentang Saya",
-    "skills": "Keahlian dan Alat",
+    "skills": "Keahlian & Alat",
     "experience": "Pengalaman Kerja",
     "projects": "Proyek",
-    "contact": "Kontak"
+    "contact": "Hubungi Saya"
   },
   "actions": {
     "viewProjects": "Lihat Proyek",
@@ -105,7 +105,7 @@ const id: Messages = {
     "viewProjectLabel": "Lihat proyek: {title}",
     "close": "Tutup",
     "closeProject": "Tutup detail proyek",
-    "backToTop": "Kembali ke Atas",
+    "backToTop": "Ke Atas",
     "backToHome": "Kembali ke Beranda",
     "email": "Email",
     "emailMe": "Kirim Email",
@@ -116,7 +116,7 @@ const id: Messages = {
     "information": "Informasi proyek",
     "overview": "Ringkasan",
     "features": "Fitur",
-    "layout": "Tata letak",
+    "layout": "Tampilan",
     "placeholder": "Gambar belum tersedia",
     "tools": "Alat"
   },
@@ -127,12 +127,12 @@ const id: Messages = {
     "present": "Sekarang"
   },
   "status": {
-    "maintenanceTitle": "Segera Kembali.",
-    "maintenanceDescription": "Portofolio sedang diperbarui. Terima kasih atas kesabaran Anda.",
-    "notFoundTitle": "Halaman Tidak Ditemukan.",
-    "notFoundDescription": "Halaman yang Anda cari mungkin telah dipindahkan. Kembali ke portofolio untuk melanjutkan penelusuran.",
-    "errorTitle": "Terjadi Kesalahan.",
-    "errorDescription": "Terjadi masalah tak terduga saat membuka halaman. Kembali ke portofolio dan coba lagi."
+    "maintenanceTitle": "Sebentar lagi kembali.",
+    "maintenanceDescription": "Portofolio ini sedang diperbarui. Terima kasih sudah menunggu.",
+    "notFoundTitle": "Halaman tidak ditemukan.",
+    "notFoundDescription": "Halaman yang dicari mungkin sudah berpindah. Kembali ke beranda untuk menjelajahi portofolio.",
+    "errorTitle": "Ada yang salah.",
+    "errorDescription": "Halaman ini belum bisa dibuka. Silakan kembali ke portofolio dan coba lagi."
   },
   "seo": {
     "title": "Adhitya Bagus Wicaksono | Pengembang Web Front End & Desainer UI/UX",
