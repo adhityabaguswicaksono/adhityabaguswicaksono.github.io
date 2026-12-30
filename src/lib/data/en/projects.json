@@ -825,5 +825,67 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "jod-indonesia",
+    "title": "JOD Indonesia",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "JOD Indonesia connects businesses with skilled gig workers through a single service. The company website design builds brand awareness by introducing JOD, its products, and ways to contact the company.",
+    "features": [
+      "JOD product information",
+      "Company profile",
+      "Frequently asked questions about products",
+      "Company contact information and form"
+    ],
+    "layoutDescription": "The responsive design presents company and product information, FAQs, and contact options on desktop and mobile.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/jod-indonesia/home.webp",
+        "alt": "JOD home",
+        "description": "The home page introduces JOD and its services for connecting businesses with gig workers."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/about.webp",
+        "alt": "About JOD",
+        "description": "The about page presents the company and its purpose."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/faq.webp",
+        "alt": "JOD FAQ",
+        "description": "The FAQ page lists common questions about JOD products."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/faq-results.webp",
+        "alt": "Matching FAQ result",
+        "description": "The FAQ search result view displays a matching question."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/faq-empty.webp",
+        "alt": "Empty FAQ result",
+        "description": "The FAQ empty state informs visitors when no matching question is found."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/contact.webp",
+        "alt": "JOD contact",
+        "description": "The contact page provides a form and company contact information."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/home-mobile.webp",
+        "alt": "JOD mobile home",
+        "description": "The mobile home page stacks product and company information for narrow screens."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/menu-mobile.webp",
+        "alt": "JOD mobile menu",
+        "description": "The mobile menu provides access to the main company sections."
+      }
+    ],
+    "verified": false
   }
 ]

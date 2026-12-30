@@ -825,5 +825,67 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "jod-indonesia",
+    "title": "JOD Indonesia",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "JOD Indonesia menghubungkan bisnis dengan pekerja gig terampil melalui satu layanan. Desain situs perusahaan memperkenalkan JOD, produk, dan cara menghubungi perusahaan untuk memperluas pengenalan merek.",
+    "features": [
+      "Informasi produk JOD",
+      "Profil perusahaan",
+      "Pertanyaan umum mengenai produk",
+      "Informasi dan formulir kontak perusahaan"
+    ],
+    "layoutDescription": "Desain responsif menampilkan informasi perusahaan dan produk, FAQ, serta pilihan kontak di desktop dan mobile.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/jod-indonesia/home.webp",
+        "alt": "Beranda JOD",
+        "description": "Beranda memperkenalkan JOD dan layanannya untuk menghubungkan bisnis dengan pekerja lepas."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/about.webp",
+        "alt": "Tentang JOD",
+        "description": "Halaman tentang JOD menampilkan profil perusahaan dan tujuannya."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/faq.webp",
+        "alt": "FAQ JOD",
+        "description": "Halaman FAQ menampilkan pertanyaan umum mengenai produk JOD."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/faq-results.webp",
+        "alt": "Hasil FAQ yang sesuai",
+        "description": "Tampilan hasil pencarian FAQ menampilkan pertanyaan yang sesuai."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/faq-empty.webp",
+        "alt": "Hasil FAQ kosong",
+        "description": "Tampilan FAQ memberi tahu pengunjung ketika pertanyaan yang sesuai tidak ditemukan."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/contact.webp",
+        "alt": "Kontak JOD",
+        "description": "Halaman kontak menyediakan formulir dan informasi kontak perusahaan."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/home-mobile.webp",
+        "alt": "Beranda JOD mobile",
+        "description": "Beranda mobile menyusun informasi produk dan perusahaan untuk layar sempit."
+      },
+      {
+        "src": "/images/projects/jod-indonesia/menu-mobile.webp",
+        "alt": "Menu JOD mobile",
+        "description": "Menu mobile menyediakan akses ke bagian utama situs perusahaan."
+      }
+    ],
+    "verified": false
   }
 ]

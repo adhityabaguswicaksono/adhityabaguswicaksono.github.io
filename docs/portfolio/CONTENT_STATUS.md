@@ -21,5 +21,6 @@ Data di `src/lib/data/` berasal dari teks frame Penpot yang sudah terbaca dan in
 - SI DOMANI memakai Figma, HTML, CSS, dan Vanilla JavaScript serta memiliki 10 screenshot desktop dan mobile. Deskripsi menyebut Permenkes Nomor 2 Tahun 2020 sebagai rujukan desain untuk skrining awal.
 - AClean memakai Figma, React JS, dan MetaMask serta memiliki sembilan screenshot layanan, pemesanan, dompet, dan transaksi. Deskripsi mencakup penggunaan blockchain dan dompet kripto.
 - GoCas ditambahkan sebagai proyek UI/UX di Figma dengan delapan tampilan desktop untuk layanan, lokasi, mitra, dan kontak.
+- JOD Indonesia ditambahkan sebagai proyek UI/UX di Figma dengan delapan tampilan desktop dan mobile untuk profil, FAQ, dan kontak.
 
 Konten EN dan ID disimpan dalam folder bahasa masing-masing dengan ID proyek yang sama.

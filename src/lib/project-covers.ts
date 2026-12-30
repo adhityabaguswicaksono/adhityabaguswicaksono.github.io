@@ -19,5 +19,6 @@ export const projectCovers: Record<string, ProjectCover> = {
   fishku: { title: 'Fishku', colors: ['#17456b', '#5898ce'], accent: 'stack' },
   'si-domani': { title: 'SI DOMANI', colors: ['#00648a', '#009bd0'], accent: 'lines' },
   aclean: { title: 'AClean', colors: ['#004b42', '#00a58e'], accent: 'circles' },
-  gocas: { title: 'GoCas', colors: ['#15594e', '#d5a31e'], accent: 'lines' }
+  gocas: { title: 'GoCas', colors: ['#15594e', '#d5a31e'], accent: 'lines' },
+  'jod-indonesia': { title: 'JOD Indonesia', colors: ['#874500', '#ef941c'], accent: 'stack' }
 };
