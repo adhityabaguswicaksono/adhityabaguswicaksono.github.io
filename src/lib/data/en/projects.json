@@ -1,7 +1,7 @@
 [
   {
     "id": "e-cpo",
-    "title": "E-CPO — Electronic Crude Palm Oil",
+    "title": "E-CPO (Electronic Crude Palm Oil)",
     "categories": [
       "UI Design"
     ],
@@ -42,47 +42,47 @@
       },
       {
         "src": "/images/projects/e-cpo/pendataan-hasil-mentah-page-1.webp",
-        "alt": "E-CPO Raw production records — page 1",
+        "alt": "E-CPO Raw production records (page 1)",
         "description": "The raw production table lists dates, harvested fruit counts, and weighed quantities for the sector."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-hasil-mentah-page-2.webp",
-        "alt": "E-CPO Raw production records — page 2",
+        "alt": "E-CPO Raw production records (page 2)",
         "description": "The raw production entry form includes the date, fruit count, and weighed quantity."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-hasil-jadi-page-1.webp",
-        "alt": "E-CPO Finished production records — page 1",
+        "alt": "E-CPO Finished production records (page 1)",
         "description": "The finished production table shows dates and total oil production in liters."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-kebutuhan-per-bulan-page-1.webp",
-        "alt": "E-CPO Monthly needs records — page 1",
+        "alt": "E-CPO Monthly needs records (page 1)",
         "description": "The monthly needs table groups requested items by date and sector, with quantities and status."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-pengajuan-dana-page-1.webp",
-        "alt": "E-CPO Funding requests — page 1",
+        "alt": "E-CPO Funding requests (page 1)",
         "description": "The funding proposal list shows the date, purpose, requested amount, and status."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-pengajuan-dana-page-2.webp",
-        "alt": "E-CPO Funding requests — page 2",
+        "alt": "E-CPO Funding requests (page 2)",
         "description": "The funding request form collects the date, requested amount, and purpose of the proposal."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-laporan-keuangan-page-1.webp",
-        "alt": "E-CPO Financial reports — page 1",
+        "alt": "E-CPO Financial reports (page 1)",
         "description": "The financial reports table lists report dates, titles, and attachments."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-laporan-stok-gudang-page-1.webp",
-        "alt": "E-CPO Warehouse inventory — page 1",
+        "alt": "E-CPO Warehouse inventory (page 1)",
         "description": "The warehouse inventory table lists available items and their quantities."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-laporan-transaksi-page-1.webp",
-        "alt": "E-CPO Transaction reports — page 1",
+        "alt": "E-CPO Transaction reports (page 1)",
         "description": "The transaction report table organizes transaction details, quantities, income, and expenses."
       }
     ],
@@ -91,7 +91,7 @@
   },
   {
     "id": "lanpu",
-    "title": "LANPU — Lapangan Parkir UMN",
+    "title": "LANPU (Lapangan Parkir UMN)",
     "categories": [
       "UI Design",
       "Mobile Development"
@@ -176,7 +176,7 @@
   },
   {
     "id": "lanpu-admin",
-    "title": "LANPU Admin — Admin Lapangan Parkir UMN",
+    "title": "LANPU Admin (Admin Lapangan Parkir UMN)",
     "categories": [
       "UI Design",
       "Mobile Development"
@@ -277,67 +277,67 @@
     "layouts": [
       {
         "src": "/images/projects/ufood/splash-screen.webp",
-        "alt": "UFOOD seller — Splash screen",
+        "alt": "UFOOD seller (Splash screen)",
         "group": "seller-access"
       },
       {
         "src": "/images/projects/ufood/login-customer.webp",
-        "alt": "UFOOD seller — Login",
+        "alt": "UFOOD seller (Login)",
         "group": "seller-access"
       },
       {
         "src": "/images/projects/ufood/buyer/proximity-tab-canteen.webp",
-        "alt": "UFOOD buyer — Nearby canteens",
+        "alt": "UFOOD buyer (Nearby canteens)",
         "group": "buyer-discovery"
       },
       {
         "src": "/images/projects/ufood/buyer/basket.webp",
-        "alt": "UFOOD buyer — Basket",
+        "alt": "UFOOD buyer (Basket)",
         "group": "buyer-basket"
       },
       {
         "src": "/images/projects/ufood/buyer/bakmi-umn-tab-2.webp",
-        "alt": "UFOOD buyer — Order confirmation",
+        "alt": "UFOOD buyer (Order confirmation)",
         "group": "buyer-checkout"
       },
       {
         "src": "/images/projects/ufood/buyer/bakmi-umn-tab-3.webp",
-        "alt": "UFOOD buyer — Payment options",
+        "alt": "UFOOD buyer (Payment options)",
         "group": "buyer-checkout"
       },
       {
         "src": "/images/projects/ufood/buyer/bakmi-umn-tab-4.webp",
-        "alt": "UFOOD buyer — Payment result",
+        "alt": "UFOOD buyer (Payment result)",
         "group": "buyer-checkout"
       },
       {
         "src": "/images/projects/ufood/buyer/chat-tab-1.webp",
-        "alt": "UFOOD buyer — Seller chat",
+        "alt": "UFOOD buyer (Seller chat)",
         "group": "buyer-chat"
       },
       {
         "src": "/images/projects/ufood/home-tab.webp",
-        "alt": "UFOOD seller — Seller home",
+        "alt": "UFOOD seller (Seller home)",
         "group": "seller-store"
       },
       {
         "src": "/images/projects/ufood/store-2.webp",
-        "alt": "UFOOD seller — Add menu",
+        "alt": "UFOOD seller (Add menu)",
         "group": "seller-store"
       },
       {
         "src": "/images/projects/ufood/mengatur-pemesanan-1.webp",
-        "alt": "UFOOD seller — Transaction history",
+        "alt": "UFOOD seller (Transaction history)",
         "group": "seller-orders"
       },
       {
         "src": "/images/projects/ufood/chat-tab.webp",
-        "alt": "UFOOD seller — Chat inbox",
+        "alt": "UFOOD seller (Chat inbox)",
         "group": "seller-communication"
       },
       {
         "src": "/images/projects/ufood/notification-tab.webp",
-        "alt": "UFOOD seller — Notifications",
+        "alt": "UFOOD seller (Notifications)",
         "group": "seller-communication"
       }
     ],
@@ -355,7 +355,7 @@
   },
   {
     "id": "poqir",
-    "title": "POQIR — Pembuat Kode QR",
+    "title": "POQIR (Pembuat Kode QR)",
     "categories": [
       "UI Design",
       "Web Development"
@@ -390,7 +390,7 @@
   },
   {
     "id": "mkk",
-    "title": "MKK — Mega Karya Konstruksi",
+    "title": "MKK (Mega Karya Konstruksi)",
     "categories": [
       "UI Design"
     ],
@@ -479,7 +479,7 @@
   },
   {
     "id": "spot",
-    "title": "SPOT — Sucor Personal Online Trading",
+    "title": "SPOT (Sucor Personal Online Trading)",
     "categories": [
       "UI Design",
       "Web Development"
@@ -560,52 +560,52 @@
     "layouts": [
       {
         "src": "/images/projects/fishku/home-desktop.webp",
-        "alt": "Fishku desktop — home",
+        "alt": "Fishku desktop (home)",
         "description": "The home page introduces Fishku, its services, testimonials, articles, and common questions."
       },
       {
         "src": "/images/projects/fishku/about-desktop.webp",
-        "alt": "Fishku desktop — about",
+        "alt": "Fishku desktop (about)",
         "description": "The about page presents the company story, organization, and team."
       },
       {
         "src": "/images/projects/fishku/careers-desktop.webp",
-        "alt": "Fishku desktop — careers",
+        "alt": "Fishku desktop (careers)",
         "description": "The careers page lists job openings and provides filters for finding positions."
       },
       {
         "src": "/images/projects/fishku/career-detail-desktop.webp",
-        "alt": "Fishku desktop — career detail",
+        "alt": "Fishku desktop (career detail)",
         "description": "The career detail page presents information about a selected position."
       },
       {
         "src": "/images/projects/fishku/articles-desktop.webp",
-        "alt": "Fishku desktop — articles",
+        "alt": "Fishku desktop (articles)",
         "description": "The article page organizes publications by category and displays article cards."
       },
       {
         "src": "/images/projects/fishku/article-detail-desktop.webp",
-        "alt": "Fishku desktop — article detail",
+        "alt": "Fishku desktop (article detail)",
         "description": "The article detail page presents the selected article and its discussion area."
       },
       {
         "src": "/images/projects/fishku/help-desktop.webp",
-        "alt": "Fishku desktop — help",
+        "alt": "Fishku desktop (help)",
         "description": "The help center groups topics and frequently asked questions."
       },
       {
         "src": "/images/projects/fishku/help-topic-desktop.webp",
-        "alt": "Fishku desktop — help topic",
+        "alt": "Fishku desktop (help topic)",
         "description": "The help topic page lists questions within the selected topic."
       },
       {
         "src": "/images/projects/fishku/help-detail-desktop.webp",
-        "alt": "Fishku desktop — help detail",
+        "alt": "Fishku desktop (help detail)",
         "description": "The help detail page presents an answer and related support information."
       },
       {
         "src": "/images/projects/fishku/contact-desktop.webp",
-        "alt": "Fishku desktop — contact",
+        "alt": "Fishku desktop (contact)",
         "description": "The contact page provides company contact information and a message form."
       },
       {
@@ -623,7 +623,7 @@
   },
   {
     "id": "si-domani",
-    "title": "SI DOMANI — Sistem Pakar Diagnosis Malnutrisi Anak Balita",
+    "title": "SI DOMANI (Sistem Pakar Diagnosis Malnutrisi Anak Balita)",
     "categories": [
       "UI Design",
       "Web Development"
@@ -1111,5 +1111,91 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "eyd",
+    "title": "EYD (Ejaan Bahasa Indonesia yang Disempurnakan)",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "EYD is a website concept that helps students access information about the Enhanced Indonesian Spelling system. The design presents an introduction, spelling history, and reading pages in light and dark modes to make the information easy to explore.",
+    "features": [
+      "EYD introduction home page",
+      "Spelling history page",
+      "Reading pages with topic navigation",
+      "Light and dark modes"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/eyd/home-desktop.webp",
+        "alt": "EYD (Desktop home)",
+        "description": "The home page introduces EYD Edition V and links to the guide and its history."
+      },
+      {
+        "src": "/images/projects/eyd/history-desktop.webp",
+        "alt": "EYD (Desktop history)",
+        "description": "The history page presents the development of Indonesian spelling as a reading experience."
+      },
+      {
+        "src": "/images/projects/eyd/reading-light.webp",
+        "alt": "EYD (Light reading page)",
+        "description": "The light reading view places topic navigation beside the article and its section links."
+      },
+      {
+        "src": "/images/projects/eyd/reading-focus-light.webp",
+        "alt": "EYD (Light content view)",
+        "description": "The light content view presents the article with links to the previous and next topics."
+      },
+      {
+        "src": "/images/projects/eyd/reading-dark.webp",
+        "alt": "EYD (Dark reading page)",
+        "description": "Dark mode presents the material with side navigation."
+      },
+      {
+        "src": "/images/projects/eyd/reading-focus-dark.webp",
+        "alt": "EYD (Dark content view)",
+        "description": "The dark reading view shows the material and page navigation buttons."
+      },
+      {
+        "src": "/images/projects/eyd/home-mobile.webp",
+        "alt": "EYD (Mobile home)",
+        "group": "mobile-navigation"
+      },
+      {
+        "src": "/images/projects/eyd/menu-mobile.webp",
+        "alt": "EYD (Mobile menu)",
+        "group": "mobile-navigation"
+      },
+      {
+        "src": "/images/projects/eyd/article-mobile.webp",
+        "alt": "EYD (Mobile reading view)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/eyd/topics-mobile.webp",
+        "alt": "EYD (Mobile topic list)",
+        "group": "mobile-navigation"
+      },
+      {
+        "src": "/images/projects/eyd/content-mobile-light.webp",
+        "alt": "EYD (Light mobile content)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/eyd/content-mobile-dark.webp",
+        "alt": "EYD (Dark mobile content)",
+        "group": "mobile-reading"
+      }
+    ],
+    "layoutDescription": "The Figma designs cover home, history, and reading pages for desktop and mobile, including light and dark variations.",
+    "verified": false,
+    "layoutGroups": {
+      "mobile-navigation": "The mobile home, main menu, and topic list introduce EYD and help readers browse the guide.",
+      "mobile-reading": "The mobile reading views fit the material to the screen. Light and dark modes include links between topics at the end of the article."
+    }
   }
 ]

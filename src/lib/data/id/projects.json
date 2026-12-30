@@ -1,7 +1,7 @@
 [
   {
     "id": "e-cpo",
-    "title": "E-CPO — Electronic Crude Palm Oil",
+    "title": "E-CPO (Electronic Crude Palm Oil)",
     "categories": [
       "Desain UI"
     ],
@@ -22,67 +22,67 @@
     "layouts": [
       {
         "src": "/images/projects/e-cpo/home-page.webp",
-        "alt": "E-CPO — Halaman utama",
+        "alt": "E-CPO (Halaman utama)",
         "description": "Halaman selamat datang memperkenalkan E-CPO dan menyediakan akses ke halaman masuk."
       },
       {
         "src": "/images/projects/e-cpo/login-page.webp",
-        "alt": "E-CPO — Halaman masuk",
+        "alt": "E-CPO (Halaman masuk)",
         "description": "Halaman masuk menyediakan kolom nama pengguna dan kata sandi untuk mengakses akun."
       },
       {
         "src": "/images/projects/e-cpo/dashboard-page.webp",
-        "alt": "E-CPO — Dasbor",
+        "alt": "E-CPO (Dasbor)",
         "description": "Dasbor menyambut pengguna dan mengelompokkan modul administrasi dalam menu utama."
       },
       {
         "src": "/images/projects/e-cpo/absensi-page.webp",
-        "alt": "E-CPO — Absensi karyawan",
+        "alt": "E-CPO (Absensi karyawan)",
         "description": "Halaman absensi menampilkan catatan kehadiran karyawan dalam tabel."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-hasil-mentah-page-1.webp",
-        "alt": "E-CPO — Pendataan hasil mentah — halaman 1",
+        "alt": "E-CPO (Pendataan hasil mentah, halaman 1)",
         "description": "Tabel hasil mentah memuat tanggal, jumlah buah yang dipanen, dan hasil timbang per sektor."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-hasil-mentah-page-2.webp",
-        "alt": "E-CPO — Pendataan hasil mentah — halaman 2",
+        "alt": "E-CPO (Pendataan hasil mentah, halaman 2)",
         "description": "Formulir hasil mentah memuat tanggal, jumlah buah, dan hasil timbang."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-hasil-jadi-page-1.webp",
-        "alt": "E-CPO — Pendataan hasil jadi — halaman 1",
+        "alt": "E-CPO (Pendataan hasil jadi, halaman 1)",
         "description": "Tabel hasil jadi menampilkan tanggal dan total produksi minyak dalam liter."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-kebutuhan-per-bulan-page-1.webp",
-        "alt": "E-CPO — Pendataan kebutuhan bulanan — halaman 1",
+        "alt": "E-CPO (Pendataan kebutuhan bulanan, halaman 1)",
         "description": "Tabel kebutuhan bulanan mengelompokkan barang berdasarkan tanggal dan sektor, beserta jumlah dan statusnya."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-pengajuan-dana-page-1.webp",
-        "alt": "E-CPO — Pengajuan dana — halaman 1",
+        "alt": "E-CPO (Pengajuan dana, halaman 1)",
         "description": "Daftar proposal pengajuan dana menampilkan tanggal, keperluan, jumlah dana, dan status."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-pengajuan-dana-page-2.webp",
-        "alt": "E-CPO — Pengajuan dana — halaman 2",
+        "alt": "E-CPO (Pengajuan dana, halaman 2)",
         "description": "Formulir pengajuan dana memuat tanggal, jumlah dana yang diajukan, dan keperluan proposal."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-laporan-keuangan-page-1.webp",
-        "alt": "E-CPO — Laporan keuangan — halaman 1",
+        "alt": "E-CPO (Laporan keuangan, halaman 1)",
         "description": "Tabel laporan keuangan menampilkan tanggal, judul laporan, dan lampiran."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-laporan-stok-gudang-page-1.webp",
-        "alt": "E-CPO — Stok gudang — halaman 1",
+        "alt": "E-CPO (Stok gudang, halaman 1)",
         "description": "Tabel stok gudang menampilkan barang yang tersedia dan jumlahnya."
       },
       {
         "src": "/images/projects/e-cpo/pendataan-laporan-transaksi-page-1.webp",
-        "alt": "E-CPO — Laporan transaksi — halaman 1",
+        "alt": "E-CPO (Laporan transaksi, halaman 1)",
         "description": "Tabel laporan transaksi menyusun detail transaksi, kuantitas, pemasukan, dan pengeluaran."
       }
     ],
@@ -91,7 +91,7 @@
   },
   {
     "id": "lanpu",
-    "title": "LANPU — Lapangan Parkir UMN",
+    "title": "LANPU (Lapangan Parkir UMN)",
     "categories": [
       "Desain UI",
       "Pengembangan Mobile"
@@ -112,57 +112,57 @@
     "layouts": [
       {
         "src": "/images/projects/lanpu/splash-screen.webp",
-        "alt": "LANPU — Layar pembuka",
+        "alt": "LANPU (Layar pembuka)",
         "group": "access"
       },
       {
         "src": "/images/projects/lanpu/login-and-sign-up-screen.webp",
-        "alt": "LANPU — Akses akun",
+        "alt": "LANPU (Akses akun)",
         "group": "access"
       },
       {
         "src": "/images/projects/lanpu/login-screen.webp",
-        "alt": "LANPU — Formulir masuk",
+        "alt": "LANPU (Formulir masuk)",
         "group": "access"
       },
       {
         "src": "/images/projects/lanpu/sign-up-screen.webp",
-        "alt": "LANPU — Formulir pendaftaran",
+        "alt": "LANPU (Formulir pendaftaran)",
         "group": "access"
       },
       {
         "src": "/images/projects/lanpu/home-screen-not-entry.webp",
-        "alt": "LANPU — Halaman sebelum masuk parkir",
+        "alt": "LANPU (Halaman sebelum masuk parkir)",
         "group": "parking-identity"
       },
       {
         "src": "/images/projects/lanpu/home-screen-entry.webp",
-        "alt": "LANPU — Halaman parkir aktif",
+        "alt": "LANPU (Halaman parkir aktif)",
         "group": "parking-identity"
       },
       {
         "src": "/images/projects/lanpu/verification-parking-ticket.webp",
-        "alt": "LANPU — Verifikasi parkir",
+        "alt": "LANPU (Verifikasi parkir)",
         "group": "parking-payment"
       },
       {
         "src": "/images/projects/lanpu/processing-payment-method-completed.webp",
-        "alt": "LANPU — Konfirmasi pembayaran",
+        "alt": "LANPU (Konfirmasi pembayaran)",
         "group": "parking-payment"
       },
       {
         "src": "/images/projects/lanpu/result-parking-ticket-out.webp",
-        "alt": "LANPU — Hasil tiket keluar",
+        "alt": "LANPU (Hasil tiket keluar)",
         "group": "parking-payment"
       },
       {
         "src": "/images/projects/lanpu/history-screen.webp",
-        "alt": "LANPU — Riwayat parkir",
+        "alt": "LANPU (Riwayat parkir)",
         "group": "history-account"
       },
       {
         "src": "/images/projects/lanpu/account-screen.webp",
-        "alt": "LANPU — Pengaturan akun",
+        "alt": "LANPU (Pengaturan akun)",
         "group": "history-account"
       }
     ],
@@ -176,7 +176,7 @@
   },
   {
     "id": "lanpu-admin",
-    "title": "LANPU Admin — Admin Lapangan Parkir UMN",
+    "title": "LANPU Admin (Admin Lapangan Parkir UMN)",
     "categories": [
       "Desain UI",
       "Pengembangan Mobile"
@@ -197,52 +197,52 @@
     "layouts": [
       {
         "src": "/images/projects/lanpu-admin/splash-screen.webp",
-        "alt": "LANPU Admin — Layar pembuka",
+        "alt": "LANPU Admin (Layar pembuka)",
         "group": "admin-access"
       },
       {
         "src": "/images/projects/lanpu-admin/login-screen.webp",
-        "alt": "LANPU Admin — Formulir masuk",
+        "alt": "LANPU Admin (Formulir masuk)",
         "group": "admin-access"
       },
       {
         "src": "/images/projects/lanpu-admin/menu-screen.webp",
-        "alt": "LANPU Admin — Menu utama",
+        "alt": "LANPU Admin (Menu utama)",
         "group": "admin-access"
       },
       {
         "src": "/images/projects/lanpu-admin/gate-in-screen.webp",
-        "alt": "LANPU Admin — Pemindai masuk",
+        "alt": "LANPU Admin (Pemindai masuk)",
         "group": "gate-identification"
       },
       {
         "src": "/images/projects/lanpu-admin/gate-out-screen.webp",
-        "alt": "LANPU Admin — Pemindai keluar",
+        "alt": "LANPU Admin (Pemindai keluar)",
         "group": "gate-identification"
       },
       {
         "src": "/images/projects/lanpu-admin/verification-parking-ticket.webp",
-        "alt": "LANPU Admin — Verifikasi tiket",
+        "alt": "LANPU Admin (Verifikasi tiket)",
         "group": "verification-topup"
       },
       {
         "src": "/images/projects/lanpu-admin/gate-in-screen-1.webp",
-        "alt": "LANPU Admin — Pengisian saldo",
+        "alt": "LANPU Admin (Pengisian saldo)",
         "group": "verification-topup"
       },
       {
         "src": "/images/projects/lanpu-admin/processing-parking-ticket-completed.webp",
-        "alt": "LANPU Admin — Tiket diproses",
+        "alt": "LANPU Admin (Tiket diproses)",
         "group": "confirmation"
       },
       {
         "src": "/images/projects/lanpu-admin/processing-payment-method-completed.webp",
-        "alt": "LANPU Admin — Pembayaran diproses",
+        "alt": "LANPU Admin (Pembayaran diproses)",
         "group": "confirmation"
       },
       {
         "src": "/images/projects/lanpu-admin/greeting-in-to-customer.webp",
-        "alt": "LANPU Admin — Sapaan masuk",
+        "alt": "LANPU Admin (Sapaan masuk)",
         "group": "confirmation"
       }
     ],
@@ -277,67 +277,67 @@
     "layouts": [
       {
         "src": "/images/projects/ufood/splash-screen.webp",
-        "alt": "UFOOD penjual — Layar pembuka",
+        "alt": "UFOOD penjual (Layar pembuka)",
         "group": "seller-access"
       },
       {
         "src": "/images/projects/ufood/login-customer.webp",
-        "alt": "UFOOD penjual — Masuk",
+        "alt": "UFOOD penjual (Masuk)",
         "group": "seller-access"
       },
       {
         "src": "/images/projects/ufood/buyer/proximity-tab-canteen.webp",
-        "alt": "UFOOD pembeli — Kantin terdekat",
+        "alt": "UFOOD pembeli (Kantin terdekat)",
         "group": "buyer-discovery"
       },
       {
         "src": "/images/projects/ufood/buyer/basket.webp",
-        "alt": "UFOOD pembeli — Keranjang",
+        "alt": "UFOOD pembeli (Keranjang)",
         "group": "buyer-basket"
       },
       {
         "src": "/images/projects/ufood/buyer/bakmi-umn-tab-2.webp",
-        "alt": "UFOOD pembeli — Konfirmasi pesanan",
+        "alt": "UFOOD pembeli (Konfirmasi pesanan)",
         "group": "buyer-checkout"
       },
       {
         "src": "/images/projects/ufood/buyer/bakmi-umn-tab-3.webp",
-        "alt": "UFOOD pembeli — Pilihan pembayaran",
+        "alt": "UFOOD pembeli (Pilihan pembayaran)",
         "group": "buyer-checkout"
       },
       {
         "src": "/images/projects/ufood/buyer/bakmi-umn-tab-4.webp",
-        "alt": "UFOOD pembeli — Hasil pembayaran",
+        "alt": "UFOOD pembeli (Hasil pembayaran)",
         "group": "buyer-checkout"
       },
       {
         "src": "/images/projects/ufood/buyer/chat-tab-1.webp",
-        "alt": "UFOOD pembeli — Chat penjual",
+        "alt": "UFOOD pembeli (Chat penjual)",
         "group": "buyer-chat"
       },
       {
         "src": "/images/projects/ufood/home-tab.webp",
-        "alt": "UFOOD penjual — Beranda penjual",
+        "alt": "UFOOD penjual (Beranda penjual)",
         "group": "seller-store"
       },
       {
         "src": "/images/projects/ufood/store-2.webp",
-        "alt": "UFOOD penjual — Tambah menu",
+        "alt": "UFOOD penjual (Tambah menu)",
         "group": "seller-store"
       },
       {
         "src": "/images/projects/ufood/mengatur-pemesanan-1.webp",
-        "alt": "UFOOD penjual — Riwayat transaksi",
+        "alt": "UFOOD penjual (Riwayat transaksi)",
         "group": "seller-orders"
       },
       {
         "src": "/images/projects/ufood/chat-tab.webp",
-        "alt": "UFOOD penjual — Kotak masuk chat",
+        "alt": "UFOOD penjual (Kotak masuk chat)",
         "group": "seller-communication"
       },
       {
         "src": "/images/projects/ufood/notification-tab.webp",
-        "alt": "UFOOD penjual — Notifikasi",
+        "alt": "UFOOD penjual (Notifikasi)",
         "group": "seller-communication"
       }
     ],
@@ -355,7 +355,7 @@
   },
   {
     "id": "poqir",
-    "title": "POQIR — Pembuat Kode QR",
+    "title": "POQIR (Pembuat Kode QR)",
     "categories": [
       "Desain UI",
       "Pengembangan Web"
@@ -390,7 +390,7 @@
   },
   {
     "id": "mkk",
-    "title": "MKK — Mega Karya Konstruksi",
+    "title": "MKK (Mega Karya Konstruksi)",
     "categories": [
       "Desain UI"
     ],
@@ -479,7 +479,7 @@
   },
   {
     "id": "spot",
-    "title": "SPOT — Sucor Personal Online Trading",
+    "title": "SPOT (Sucor Personal Online Trading)",
     "categories": [
       "Desain UI",
       "Pengembangan Web"
@@ -560,52 +560,52 @@
     "layouts": [
       {
         "src": "/images/projects/fishku/home-desktop.webp",
-        "alt": "Fishku desktop — beranda",
+        "alt": "Fishku desktop (beranda)",
         "description": "Beranda memperkenalkan Fishku, layanan, testimoni, artikel, dan pertanyaan umum."
       },
       {
         "src": "/images/projects/fishku/about-desktop.webp",
-        "alt": "Fishku desktop — tentang",
+        "alt": "Fishku desktop (tentang)",
         "description": "Halaman tentang Fishku menampilkan cerita perusahaan, struktur organisasi, dan tim."
       },
       {
         "src": "/images/projects/fishku/careers-desktop.webp",
-        "alt": "Fishku desktop — karier",
+        "alt": "Fishku desktop (karier)",
         "description": "Halaman karier menampilkan lowongan dan filter untuk mencari posisi."
       },
       {
         "src": "/images/projects/fishku/career-detail-desktop.webp",
-        "alt": "Fishku desktop — detail karier",
+        "alt": "Fishku desktop (detail karier)",
         "description": "Halaman detail karier menampilkan informasi posisi yang dipilih."
       },
       {
         "src": "/images/projects/fishku/articles-desktop.webp",
-        "alt": "Fishku desktop — artikel",
+        "alt": "Fishku desktop (artikel)",
         "description": "Halaman artikel mengelompokkan publikasi berdasarkan kategori dan menampilkan kartu artikel."
       },
       {
         "src": "/images/projects/fishku/article-detail-desktop.webp",
-        "alt": "Fishku desktop — detail artikel",
+        "alt": "Fishku desktop (detail artikel)",
         "description": "Halaman detail artikel menampilkan artikel pilihan dan area diskusi."
       },
       {
         "src": "/images/projects/fishku/help-desktop.webp",
-        "alt": "Fishku desktop — pusat bantuan",
+        "alt": "Fishku desktop (pusat bantuan)",
         "description": "Pusat bantuan mengelompokkan topik dan pertanyaan yang sering diajukan."
       },
       {
         "src": "/images/projects/fishku/help-topic-desktop.webp",
-        "alt": "Fishku desktop — topik bantuan",
+        "alt": "Fishku desktop (topik bantuan)",
         "description": "Halaman topik bantuan menampilkan pertanyaan dalam topik yang dipilih."
       },
       {
         "src": "/images/projects/fishku/help-detail-desktop.webp",
-        "alt": "Fishku desktop — detail bantuan",
+        "alt": "Fishku desktop (detail bantuan)",
         "description": "Halaman detail bantuan menampilkan jawaban dan informasi dukungan terkait."
       },
       {
         "src": "/images/projects/fishku/contact-desktop.webp",
-        "alt": "Fishku desktop — kontak",
+        "alt": "Fishku desktop (kontak)",
         "description": "Halaman kontak menyediakan informasi kontak perusahaan dan formulir pesan."
       },
       {
@@ -623,7 +623,7 @@
   },
   {
     "id": "si-domani",
-    "title": "SI DOMANI — Sistem Pakar Diagnosis Malnutrisi Anak Balita",
+    "title": "SI DOMANI (Sistem Pakar Diagnosis Malnutrisi Anak Balita)",
     "categories": [
       "Desain UI",
       "Pengembangan Web"
@@ -1111,5 +1111,91 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "eyd",
+    "title": "EYD (Ejaan Bahasa Indonesia yang Disempurnakan)",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "EYD adalah konsep situs referensi untuk membantu pelajar mengakses informasi tentang Ejaan Bahasa Indonesia yang Disempurnakan. Desainnya menyajikan pengantar, sejarah perkembangan ejaan, dan halaman materi dalam tampilan terang dan gelap agar informasi mudah dijelajahi.",
+    "features": [
+      "Halaman utama pengenalan EYD",
+      "Halaman sejarah perkembangan ejaan",
+      "Halaman materi dengan navigasi topik",
+      "Mode terang dan gelap"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/eyd/home-desktop.webp",
+        "alt": "EYD (Beranda desktop)",
+        "description": "Beranda memperkenalkan Ejaan Bahasa Indonesia yang Disempurnakan Edisi V dan menyediakan akses ke materi serta sejarah."
+      },
+      {
+        "src": "/images/projects/eyd/history-desktop.webp",
+        "alt": "EYD (Sejarah desktop)",
+        "description": "Halaman sejarah menyajikan perkembangan ejaan bahasa Indonesia dalam bentuk bacaan."
+      },
+      {
+        "src": "/images/projects/eyd/reading-light.webp",
+        "alt": "EYD (Halaman isi mode terang)",
+        "description": "Tampilan baca terang menempatkan navigasi materi di samping isi dan daftar bagian."
+      },
+      {
+        "src": "/images/projects/eyd/reading-focus-light.webp",
+        "alt": "EYD (Halaman isi terang)",
+        "description": "Tampilan terang menampilkan isi bacaan serta navigasi ke materi sebelumnya dan berikutnya."
+      },
+      {
+        "src": "/images/projects/eyd/reading-dark.webp",
+        "alt": "EYD (Halaman isi mode gelap)",
+        "description": "Mode gelap menampilkan materi dengan navigasi di sisi halaman."
+      },
+      {
+        "src": "/images/projects/eyd/reading-focus-dark.webp",
+        "alt": "EYD (Halaman isi gelap)",
+        "description": "Tampilan baca gelap menampilkan isi materi dan tombol perpindahan halaman."
+      },
+      {
+        "src": "/images/projects/eyd/home-mobile.webp",
+        "alt": "EYD (Beranda mobile)",
+        "group": "mobile-navigation"
+      },
+      {
+        "src": "/images/projects/eyd/menu-mobile.webp",
+        "alt": "EYD (Menu mobile)",
+        "group": "mobile-navigation"
+      },
+      {
+        "src": "/images/projects/eyd/article-mobile.webp",
+        "alt": "EYD (Bacaan mobile)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/eyd/topics-mobile.webp",
+        "alt": "EYD (Daftar materi mobile)",
+        "group": "mobile-navigation"
+      },
+      {
+        "src": "/images/projects/eyd/content-mobile-light.webp",
+        "alt": "EYD (Isi mobile mode terang)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/eyd/content-mobile-dark.webp",
+        "alt": "EYD (Isi mobile mode gelap)",
+        "group": "mobile-reading"
+      }
+    ],
+    "layoutDescription": "Desain Figma mencakup halaman utama, sejarah, dan materi dalam susunan desktop dan mobile, termasuk variasi mode terang dan gelap.",
+    "verified": false,
+    "layoutGroups": {
+      "mobile-navigation": "Tampilan mobile memperkenalkan EYD melalui beranda, menu utama, dan daftar topik untuk menjelajahi materi.",
+      "mobile-reading": "Tampilan baca mobile menyesuaikan materi dengan lebar layar. Mode terang dan gelap menyediakan navigasi antarmateri di akhir bacaan."
+    }
   }
 ]
