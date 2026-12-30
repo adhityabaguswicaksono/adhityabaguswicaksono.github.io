@@ -39,7 +39,9 @@ Logo, ikon SVG, dan gambar disimpan sebagai aset. Catat sumber dan izin setiap g
 
 ### projects.json
 
-Array proyek. Setiap objek memuat `id`, `title`, `categories`, `role`, `description`, `features`, `technologies`, `layouts`, `layoutDescription`, dan `verified`. `id` berupa slug unik. Kategori, fitur, teknologi, dan layout berupa array. Setiap layout berisi `src`, `alt`, dan `description` yang tampil di bawah gambar. URL proyek bersifat opsional dan hanya ditampilkan jika valid serta boleh dipublikasikan.
+Array proyek. Setiap objek memuat `id`, `title`, `categories`, `role`, `description`, `features`, `technologies`, `layouts`, `layoutDescription`, dan `verified`. `id` berupa slug unik. Kategori, fitur, teknologi, dan layout berupa array. Setiap layout berisi `src`, `alt`, serta `description` atau `group` untuk caption. URL proyek bersifat opsional dan hanya ditampilkan jika valid serta boleh dipublikasikan.
+
+Untuk galeri berkelompok, isi `layouts[].group` dengan ID kelompok dan simpan caption bersama di `layoutGroups` dengan ID yang sama. Gambar dalam kelompok tampil berdampingan dan berbagi satu caption. Layout tanpa kelompok tetap memakai `description` sendiri.
 
 Contoh berikut hanya untuk menguji struktur data.
 

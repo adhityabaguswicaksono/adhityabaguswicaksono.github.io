@@ -1,7 +1,7 @@
 <script lang="ts">
   import { useI18n } from '#lib/i18n/context';
   const i18n = useI18n();
-  import type { Project } from '#lib/types/portfolio';
+  import type { Project, ProjectImage } from '#lib/types/portfolio';
   import Button from './Button.svelte';
   import IconButton from './IconButton.svelte';
 
@@ -15,6 +15,27 @@
   let dialog = $state<HTMLDialogElement>();
   let closeButton = $state<HTMLButtonElement>();
   let closing = $state(false);
+
+  function getLayoutFigures(project: Project) {
+    const figures: { images: ProjectImage[]; description: string; grouped: boolean; group?: string }[] = [];
+    for (const image of project.layouts) {
+      const group = image.group && project.layoutGroups?.[image.group] ? image.group : undefined;
+      const existing = group ? figures.find((figure) => figure.group === group) : undefined;
+      if (existing) {
+        existing.images.push(image);
+      } else {
+        figures.push({
+          images: [image],
+          description: group ? project.layoutGroups![group] : image.description ?? '',
+          grouped: Boolean(group),
+          group
+        });
+      }
+    }
+    return figures;
+  }
+
+  let layoutFigures = $derived(project ? getLayoutFigures(project) : []);
 
   $effect(() => {
     if (!dialog || !project) return;
@@ -93,10 +114,14 @@
           <h3>{i18n.messages.modal.layout}</h3>
           {#if project.layouts.length}
             <div class="layouts">
-              {#each project.layouts as layout}
+              {#each layoutFigures as figure}
                 <figure>
-                  <img src={layout.src} alt={layout.alt} loading="lazy" />
-                  <figcaption>{layout.description}</figcaption>
+                  <div class={figure.grouped ? 'phone-group' : undefined}>
+                    {#each figure.images as layout}
+                      <img src={layout.src} alt={layout.alt} loading="lazy" />
+                    {/each}
+                  </div>
+                  {#if figure.description}<figcaption>{figure.description}</figcaption>{/if}
                 </figure>
               {/each}
             </div>
@@ -218,6 +243,8 @@
   .layouts { display: flex; flex-direction: column; gap: var(--space-6); }
   .layouts figure { width: 100%; margin: 0; }
   .layouts img { display: block; width: 100%; height: auto; border-radius: var(--radius-panel); }
+  .phone-group { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: var(--space-3); }
+  .phone-group img { flex: 1 1 130px; width: 0; max-width: 220px; min-width: min(130px, 100%); }
   .layouts figcaption { margin-top: var(--space-2); color: var(--color-muted); }
   footer {
     display: flex;

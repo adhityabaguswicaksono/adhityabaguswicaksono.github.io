@@ -112,60 +112,66 @@
       {
         "src": "/images/projects/lanpu/splash-screen.webp",
         "alt": "LANPU Splash screen",
-        "description": "The splash screen introduces the LANPU parking app with its logo."
+        "group": "access"
       },
       {
         "src": "/images/projects/lanpu/login-and-sign-up-screen.webp",
         "alt": "LANPU Account access",
-        "description": "The welcome screen offers options to log in or create an account."
+        "group": "access"
       },
       {
         "src": "/images/projects/lanpu/login-screen.webp",
         "alt": "LANPU Login form",
-        "description": "The login form provides email and password fields for account access."
+        "group": "access"
       },
       {
         "src": "/images/projects/lanpu/sign-up-screen.webp",
         "alt": "LANPU Registration form",
-        "description": "The registration form collects a name, email, phone number, and password."
+        "group": "access"
       },
       {
         "src": "/images/projects/lanpu/home-screen-not-entry.webp",
         "alt": "LANPU Home before entry",
-        "description": "The home screen displays the parking balance and a QR code for entry identification."
+        "group": "parking-identity"
       },
       {
         "src": "/images/projects/lanpu/home-screen-entry.webp",
         "alt": "LANPU Home during parking",
-        "description": "The active parking screen shows the QR identity, balance, and parking time information."
+        "group": "parking-identity"
       },
       {
         "src": "/images/projects/lanpu/verification-parking-ticket.webp",
         "alt": "LANPU Parking verification",
-        "description": "The verification screen presents ticket details, parking duration, and price before payment."
+        "group": "parking-payment"
       },
       {
         "src": "/images/projects/lanpu/processing-payment-method-completed.webp",
         "alt": "LANPU Payment processing complete",
-        "description": "A confirmation screen indicates that payment processing has completed."
+        "group": "parking-payment"
       },
       {
         "src": "/images/projects/lanpu/result-parking-ticket-out.webp",
         "alt": "LANPU Exit ticket result",
-        "description": "The exit result summarizes the ticket, parking duration, and price."
+        "group": "parking-payment"
       },
       {
         "src": "/images/projects/lanpu/history-screen.webp",
         "alt": "LANPU Parking history",
-        "description": "The history screen lists parking records and provides a date filter."
+        "group": "history-account"
       },
       {
         "src": "/images/projects/lanpu/account-screen.webp",
         "alt": "LANPU Account settings",
-        "description": "The account screen provides access to password settings, notifications, and logout."
+        "group": "history-account"
       }
     ],
-    "verified": false
+    "verified": false,
+    "layoutGroups": {
+      "access": "The splash, welcome, login, and registration screens introduce the app and account access.",
+      "parking-identity": "The home screens display the parking balance and QR identity before and during parking.",
+      "parking-payment": "The ticket verification and payment screens show parking details and the completed exit result.",
+      "history-account": "Parking history and account settings provide access to past records and profile controls."
+    }
   },
   {
     "id": "lanpu-admin",
@@ -190,54 +196,159 @@
       {
         "src": "/images/projects/lanpu-admin/splash-screen.webp",
         "alt": "LANPU Admin Splash screen",
-        "description": "The splash screen introduces the LANPU Admin application."
+        "group": "admin-access"
       },
       {
         "src": "/images/projects/lanpu-admin/login-screen.webp",
         "alt": "LANPU Admin Login form",
-        "description": "The login form provides email and password fields for administrator access."
+        "group": "admin-access"
       },
       {
         "src": "/images/projects/lanpu-admin/menu-screen.webp",
         "alt": "LANPU Admin Main menu",
-        "description": "The main menu provides access to Gate In, Gate Out, Top Up, and logout."
+        "group": "admin-access"
       },
       {
         "src": "/images/projects/lanpu-admin/gate-in-screen.webp",
         "alt": "LANPU Admin Entry scanner",
-        "description": "The entry screen prompts the administrator to scan the QR code from the LANPU app."
+        "group": "gate-identification"
       },
       {
         "src": "/images/projects/lanpu-admin/gate-out-screen.webp",
         "alt": "LANPU Admin Exit scanner",
-        "description": "The exit screen prompts the administrator to scan the user’s LANPU QR code."
+        "group": "gate-identification"
       },
       {
         "src": "/images/projects/lanpu-admin/verification-parking-ticket.webp",
         "alt": "LANPU Admin Ticket verification",
-        "description": "The verification screen summarizes parking duration, price, and account balance."
+        "group": "verification-topup"
       },
       {
         "src": "/images/projects/lanpu-admin/gate-in-screen-1.webp",
         "alt": "LANPU Admin Balance top-up",
-        "description": "The top-up form provides fields for the user ID and amount to add."
+        "group": "verification-topup"
       },
       {
         "src": "/images/projects/lanpu-admin/processing-parking-ticket-completed.webp",
         "alt": "LANPU Admin Ticket processed",
-        "description": "A confirmation screen indicates that parking ticket processing is complete."
+        "group": "confirmation"
       },
       {
         "src": "/images/projects/lanpu-admin/processing-payment-method-completed.webp",
         "alt": "LANPU Admin Payment processed",
-        "description": "A confirmation screen indicates that payment processing is complete."
+        "group": "confirmation"
       },
       {
         "src": "/images/projects/lanpu-admin/greeting-in-to-customer.webp",
         "alt": "LANPU Admin Entry greeting",
-        "description": "The entry greeting welcomes the parking user after identification."
+        "group": "confirmation"
       }
     ],
-    "verified": false
+    "verified": false,
+    "layoutGroups": {
+      "admin-access": "The splash, login, and main menu screens provide access to administrator functions.",
+      "gate-identification": "Gate In and Gate Out prompt operators to scan the LANPU user’s QR code.",
+      "verification-topup": "Ticket verification shows parking details, while the top-up form collects the user ID and amount.",
+      "confirmation": "Confirmation and greeting screens communicate the result of parking and payment processing."
+    }
+  },
+  {
+    "id": "ufood",
+    "title": "UFOOD",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "UFOOD is a culinary marketplace app designed to improve food and beverage services for the Universitas Multimedia Nusantara academic community. Buyers can discover nearby open stores on a map, order ahead, pay online, and contact sellers. Sellers can manage their stores, menus, and customer orders and communicate with buyers.",
+    "features": [
+      "Buyer: discover nearby open stores on a map",
+      "Buyer: order and pay online",
+      "Buyer: contact sellers",
+      "Seller: manage store profiles and menus",
+      "Seller: manage customer orders",
+      "Seller: contact buyers"
+    ],
+    "layoutDescription": "The interactive prototype covers buyer discovery, ordering, payment, and chat, alongside seller store management, orders, chat, and account settings.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/ufood/splash-screen.webp",
+        "alt": "UFOOD seller — Splash screen",
+        "group": "seller-access"
+      },
+      {
+        "src": "/images/projects/ufood/login-customer.webp",
+        "alt": "UFOOD seller — Login",
+        "group": "seller-access"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/proximity-tab-canteen.webp",
+        "alt": "UFOOD buyer — Nearby canteens",
+        "group": "buyer-discovery"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/basket.webp",
+        "alt": "UFOOD buyer — Basket",
+        "group": "buyer-basket"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/bakmi-umn-tab-2.webp",
+        "alt": "UFOOD buyer — Order confirmation",
+        "group": "buyer-checkout"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/bakmi-umn-tab-3.webp",
+        "alt": "UFOOD buyer — Payment options",
+        "group": "buyer-checkout"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/bakmi-umn-tab-4.webp",
+        "alt": "UFOOD buyer — Payment result",
+        "group": "buyer-checkout"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/chat-tab-1.webp",
+        "alt": "UFOOD buyer — Seller chat",
+        "group": "buyer-chat"
+      },
+      {
+        "src": "/images/projects/ufood/home-tab.webp",
+        "alt": "UFOOD seller — Seller home",
+        "group": "seller-store"
+      },
+      {
+        "src": "/images/projects/ufood/store-2.webp",
+        "alt": "UFOOD seller — Add menu",
+        "group": "seller-store"
+      },
+      {
+        "src": "/images/projects/ufood/mengatur-pemesanan-1.webp",
+        "alt": "UFOOD seller — Transaction history",
+        "group": "seller-orders"
+      },
+      {
+        "src": "/images/projects/ufood/chat-tab.webp",
+        "alt": "UFOOD seller — Chat inbox",
+        "group": "seller-communication"
+      },
+      {
+        "src": "/images/projects/ufood/notification-tab.webp",
+        "alt": "UFOOD seller — Notifications",
+        "group": "seller-communication"
+      }
+    ],
+    "verified": false,
+    "layoutGroups": {
+      "seller-access": "The splash and login screens introduce UFOOD and provide access to the seller account.",
+      "buyer-discovery": "The map shows nearby canteens and lets buyers select a location.",
+      "buyer-basket": "The basket groups selected items and purchase totals by store.",
+      "buyer-checkout": "Buyers review their order, choose an online payment method, and receive a queue number and QR code after payment.",
+      "buyer-chat": "The buyer chat screen supports direct communication with the seller.",
+      "seller-store": "The seller home provides access to store management, and the menu form supports adding an item.",
+      "seller-orders": "The transaction history shows order details and the total purchase amount.",
+      "seller-communication": "Chat and notifications help sellers communicate and follow activity."
+    }
   }
 ]

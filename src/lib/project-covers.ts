@@ -10,5 +10,6 @@ interface ProjectCover {
 export const projectCovers: Record<string, ProjectCover> = {
   'e-cpo': { title: 'E-CPO', colors: ['#17495c', '#246e89'], accent: 'circles' },
   lanpu: { title: 'LANPU', colors: ['#34320b', '#77700d'], accent: 'stack' },
-  'lanpu-admin': { title: 'LANPU Admin', colors: ['#282828', '#6d640c'], accent: 'lines' }
+  'lanpu-admin': { title: 'LANPU Admin', colors: ['#282828', '#6d640c'], accent: 'lines' },
+  ufood: { title: 'UFOOD', colors: ['#702540', '#c24b75'], accent: 'circles' }
 };

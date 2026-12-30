@@ -12,5 +12,6 @@ Data di `src/lib/data/` berasal dari teks frame Penpot yang sudah terbaca dan in
 
 - LANPU memakai Figma dan Android Studio serta 11 layar pilihan dalam format WebP lossless. Periksa izin publikasi identitas dan QR pada layar sebelum deployment.
 - LANPU Admin ditambahkan dengan 10 layar WebP lossless, Figma, dan Android Studio. Peran UI/UX dan pengembangan front end mobile disimpulkan dari scope yang diberikan. Konfirmasi identitas dan QR sebelum publikasi.
+- UFOOD mencakup fitur pembeli dan penjual. Galeri memuat 6 layar pembeli dan 7 layar penjual dalam WebP lossless dengan caption kelompok EN dan ID. Screenshot dengan tinggi lebih dari 800 px dikeluarkan.
 
 Konten EN dan ID disimpan dalam folder bahasa masing-masing dengan ID proyek yang sama.

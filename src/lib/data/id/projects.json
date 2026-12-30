@@ -112,60 +112,66 @@
       {
         "src": "/images/projects/lanpu/splash-screen.webp",
         "alt": "LANPU — Layar pembuka",
-        "description": "Layar pembuka memperkenalkan aplikasi parkir LANPU melalui logo."
+        "group": "access"
       },
       {
         "src": "/images/projects/lanpu/login-and-sign-up-screen.webp",
         "alt": "LANPU — Akses akun",
-        "description": "Halaman awal menyediakan pilihan untuk masuk atau membuat akun."
+        "group": "access"
       },
       {
         "src": "/images/projects/lanpu/login-screen.webp",
         "alt": "LANPU — Formulir masuk",
-        "description": "Formulir masuk menyediakan kolom email dan kata sandi untuk mengakses akun."
+        "group": "access"
       },
       {
         "src": "/images/projects/lanpu/sign-up-screen.webp",
         "alt": "LANPU — Formulir pendaftaran",
-        "description": "Formulir pendaftaran memuat nama, email, nomor telepon, dan kata sandi."
+        "group": "access"
       },
       {
         "src": "/images/projects/lanpu/home-screen-not-entry.webp",
         "alt": "LANPU — Halaman sebelum masuk parkir",
-        "description": "Halaman utama menampilkan saldo parkir dan kode QR sebagai identitas saat masuk."
+        "group": "parking-identity"
       },
       {
         "src": "/images/projects/lanpu/home-screen-entry.webp",
         "alt": "LANPU — Halaman parkir aktif",
-        "description": "Halaman parkir aktif menampilkan identitas QR, saldo, dan informasi waktu parkir."
+        "group": "parking-identity"
       },
       {
         "src": "/images/projects/lanpu/verification-parking-ticket.webp",
         "alt": "LANPU — Verifikasi parkir",
-        "description": "Halaman verifikasi menampilkan detail tiket, durasi, dan tarif parkir sebelum pembayaran."
+        "group": "parking-payment"
       },
       {
         "src": "/images/projects/lanpu/processing-payment-method-completed.webp",
         "alt": "LANPU — Konfirmasi pembayaran",
-        "description": "Layar konfirmasi menunjukkan proses pembayaran telah selesai."
+        "group": "parking-payment"
       },
       {
         "src": "/images/projects/lanpu/result-parking-ticket-out.webp",
         "alt": "LANPU — Hasil tiket keluar",
-        "description": "Hasil tiket keluar merangkum informasi tiket, durasi, dan tarif parkir."
+        "group": "parking-payment"
       },
       {
         "src": "/images/projects/lanpu/history-screen.webp",
         "alt": "LANPU — Riwayat parkir",
-        "description": "Halaman riwayat menampilkan catatan parkir dan filter tanggal."
+        "group": "history-account"
       },
       {
         "src": "/images/projects/lanpu/account-screen.webp",
         "alt": "LANPU — Pengaturan akun",
-        "description": "Halaman akun menyediakan pengaturan kata sandi, notifikasi, dan pilihan keluar."
+        "group": "history-account"
       }
     ],
-    "verified": false
+    "verified": false,
+    "layoutGroups": {
+      "access": "Layar pembuka, sambutan, masuk, dan pendaftaran memperkenalkan aplikasi serta akses akun.",
+      "parking-identity": "Halaman utama menampilkan saldo dan identitas QR sebelum dan selama parkir.",
+      "parking-payment": "Layar verifikasi tiket dan pembayaran menampilkan detail parkir serta hasil keluar.",
+      "history-account": "Riwayat parkir dan pengaturan akun menyediakan akses ke catatan sebelumnya serta pengaturan profil."
+    }
   },
   {
     "id": "lanpu-admin",
@@ -190,54 +196,159 @@
       {
         "src": "/images/projects/lanpu-admin/splash-screen.webp",
         "alt": "LANPU Admin — Layar pembuka",
-        "description": "Layar pembuka memperkenalkan aplikasi LANPU Admin."
+        "group": "admin-access"
       },
       {
         "src": "/images/projects/lanpu-admin/login-screen.webp",
         "alt": "LANPU Admin — Formulir masuk",
-        "description": "Formulir masuk menyediakan kolom email dan kata sandi untuk akses administrator."
+        "group": "admin-access"
       },
       {
         "src": "/images/projects/lanpu-admin/menu-screen.webp",
         "alt": "LANPU Admin — Menu utama",
-        "description": "Menu utama menyediakan akses Gate In, Gate Out, Top Up, dan keluar."
+        "group": "admin-access"
       },
       {
         "src": "/images/projects/lanpu-admin/gate-in-screen.webp",
         "alt": "LANPU Admin — Pemindai masuk",
-        "description": "Halaman masuk meminta admin memindai kode QR dari aplikasi LANPU."
+        "group": "gate-identification"
       },
       {
         "src": "/images/projects/lanpu-admin/gate-out-screen.webp",
         "alt": "LANPU Admin — Pemindai keluar",
-        "description": "Halaman keluar meminta admin memindai kode QR pengguna LANPU."
+        "group": "gate-identification"
       },
       {
         "src": "/images/projects/lanpu-admin/verification-parking-ticket.webp",
         "alt": "LANPU Admin — Verifikasi tiket",
-        "description": "Halaman verifikasi merangkum durasi parkir, tarif, dan saldo akun."
+        "group": "verification-topup"
       },
       {
         "src": "/images/projects/lanpu-admin/gate-in-screen-1.webp",
         "alt": "LANPU Admin — Pengisian saldo",
-        "description": "Formulir pengisian saldo menyediakan kolom ID pengguna dan nominal."
+        "group": "verification-topup"
       },
       {
         "src": "/images/projects/lanpu-admin/processing-parking-ticket-completed.webp",
         "alt": "LANPU Admin — Tiket diproses",
-        "description": "Layar konfirmasi menunjukkan pemrosesan tiket parkir telah selesai."
+        "group": "confirmation"
       },
       {
         "src": "/images/projects/lanpu-admin/processing-payment-method-completed.webp",
         "alt": "LANPU Admin — Pembayaran diproses",
-        "description": "Layar konfirmasi menunjukkan pemrosesan pembayaran telah selesai."
+        "group": "confirmation"
       },
       {
         "src": "/images/projects/lanpu-admin/greeting-in-to-customer.webp",
         "alt": "LANPU Admin — Sapaan masuk",
-        "description": "Layar sapaan masuk menyambut pengguna parkir setelah identifikasi."
+        "group": "confirmation"
       }
     ],
-    "verified": false
+    "verified": false,
+    "layoutGroups": {
+      "admin-access": "Layar pembuka, masuk, dan menu utama menyediakan akses ke fungsi administrator.",
+      "gate-identification": "Gate In dan Gate Out meminta petugas memindai kode QR pengguna LANPU.",
+      "verification-topup": "Verifikasi tiket menampilkan detail parkir, sementara formulir isi saldo memuat ID pengguna dan nominal.",
+      "confirmation": "Layar konfirmasi dan sapaan menyampaikan hasil pemrosesan parkir serta pembayaran."
+    }
+  },
+  {
+    "id": "ufood",
+    "title": "UFOOD",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "UFOOD adalah aplikasi jual beli kuliner yang dirancang untuk meningkatkan layanan makanan dan minuman bagi sivitas akademika Universitas Multimedia Nusantara. Pembeli dapat menemukan toko terdekat yang sedang buka melalui peta, memesan lebih awal, membayar secara daring, dan menghubungi penjual. Penjual dapat mengelola toko, menu, dan pesanan serta menghubungi pembeli.",
+    "features": [
+      "Pembeli mencari toko terdekat yang sedang buka melalui peta",
+      "Pembeli memesan dan membayar secara daring",
+      "Pembeli menghubungi penjual",
+      "Penjual mengelola profil toko dan menu",
+      "Penjual mengatur pesanan pelanggan",
+      "Penjual menghubungi pembeli"
+    ],
+    "layoutDescription": "Prototipe interaktif mencakup pencarian toko, pemesanan, pembayaran, dan chat pembeli, serta pengelolaan toko, pesanan, chat, dan akun penjual.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/ufood/splash-screen.webp",
+        "alt": "UFOOD penjual — Layar pembuka",
+        "group": "seller-access"
+      },
+      {
+        "src": "/images/projects/ufood/login-customer.webp",
+        "alt": "UFOOD penjual — Masuk",
+        "group": "seller-access"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/proximity-tab-canteen.webp",
+        "alt": "UFOOD pembeli — Kantin terdekat",
+        "group": "buyer-discovery"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/basket.webp",
+        "alt": "UFOOD pembeli — Keranjang",
+        "group": "buyer-basket"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/bakmi-umn-tab-2.webp",
+        "alt": "UFOOD pembeli — Konfirmasi pesanan",
+        "group": "buyer-checkout"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/bakmi-umn-tab-3.webp",
+        "alt": "UFOOD pembeli — Pilihan pembayaran",
+        "group": "buyer-checkout"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/bakmi-umn-tab-4.webp",
+        "alt": "UFOOD pembeli — Hasil pembayaran",
+        "group": "buyer-checkout"
+      },
+      {
+        "src": "/images/projects/ufood/buyer/chat-tab-1.webp",
+        "alt": "UFOOD pembeli — Chat penjual",
+        "group": "buyer-chat"
+      },
+      {
+        "src": "/images/projects/ufood/home-tab.webp",
+        "alt": "UFOOD penjual — Beranda penjual",
+        "group": "seller-store"
+      },
+      {
+        "src": "/images/projects/ufood/store-2.webp",
+        "alt": "UFOOD penjual — Tambah menu",
+        "group": "seller-store"
+      },
+      {
+        "src": "/images/projects/ufood/mengatur-pemesanan-1.webp",
+        "alt": "UFOOD penjual — Riwayat transaksi",
+        "group": "seller-orders"
+      },
+      {
+        "src": "/images/projects/ufood/chat-tab.webp",
+        "alt": "UFOOD penjual — Kotak masuk chat",
+        "group": "seller-communication"
+      },
+      {
+        "src": "/images/projects/ufood/notification-tab.webp",
+        "alt": "UFOOD penjual — Notifikasi",
+        "group": "seller-communication"
+      }
+    ],
+    "verified": false,
+    "layoutGroups": {
+      "seller-access": "Layar pembuka dan masuk memperkenalkan UFOOD serta menyediakan akses akun penjual.",
+      "buyer-discovery": "Peta menampilkan kantin terdekat dan pilihan lokasi tujuan.",
+      "buyer-basket": "Keranjang mengelompokkan item pilihan dan total belanja berdasarkan toko.",
+      "buyer-checkout": "Pembeli meninjau pesanan, memilih metode pembayaran daring, lalu menerima nomor antrean dan kode QR setelah pembayaran.",
+      "buyer-chat": "Halaman chat pembeli mendukung komunikasi langsung dengan penjual.",
+      "seller-store": "Beranda penjual menyediakan akses pengelolaan toko, dan formulir menu mendukung penambahan item.",
+      "seller-orders": "Riwayat transaksi menampilkan detail pesanan dan total belanja.",
+      "seller-communication": "Chat dan notifikasi membantu penjual berkomunikasi serta memantau aktivitas."
+    }
   }
 ]
