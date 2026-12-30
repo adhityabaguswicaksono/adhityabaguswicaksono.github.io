@@ -991,5 +991,99 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "attendify",
+    "title": "Attendify",
+    "categories": [
+      "UI Design",
+      "Mobile Development"
+    ],
+    "role": "UI/UX Designer and Mobile Front End Developer",
+    "description": "Attendify is a mobile attendance application for employees and company personnel teams. It helps record check-in and check-out times, review monthly attendance summaries, and submit absence requests.",
+    "features": [
+      "Employee check-in and check-out records",
+      "Monthly attendance summaries",
+      "Absence and leave requests with status tracking"
+    ],
+    "layoutDescription": "The mobile interface guides employees through attendance recording, monthly summaries, and permission requests.",
+    "layoutGroups": {
+      "access": "The splash, login, and dashboard screens introduce Attendify and provide access to attendance and account functions.",
+      "attendance": "Check-in and check-out screens record the employee’s arrival and departure times.",
+      "summary": "The monthly summary groups attendance records by month for review.",
+      "requests": "The permissions menu and request form let employees submit a request and view its confirmation.",
+      "permission-records": "The status and quota screens show request progress and available leave allowances.",
+      "profile": "The account profile presents employee information and account controls."
+    },
+    "technologies": [
+      "Figma",
+      "Capacitor",
+      "React JS",
+      "Firebase",
+      "Ionic"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/attendify/splash.webp",
+        "alt": "Attendify splash",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/attendify/login.webp",
+        "alt": "Login",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/attendify/dashboard.webp",
+        "alt": "Dashboard",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/attendify/check-in.webp",
+        "alt": "Check-in confirmation",
+        "group": "attendance"
+      },
+      {
+        "src": "/images/projects/attendify/check-out.webp",
+        "alt": "Check-out confirmation",
+        "group": "attendance"
+      },
+      {
+        "src": "/images/projects/attendify/monthly-summary.webp",
+        "alt": "Monthly attendance summary",
+        "group": "summary"
+      },
+      {
+        "src": "/images/projects/attendify/permissions.webp",
+        "alt": "Permissions menu",
+        "group": "requests"
+      },
+      {
+        "src": "/images/projects/attendify/request-form.webp",
+        "alt": "Absence request form",
+        "group": "requests"
+      },
+      {
+        "src": "/images/projects/attendify/request-confirmation.webp",
+        "alt": "Request confirmation",
+        "group": "requests"
+      },
+      {
+        "src": "/images/projects/attendify/request-status.webp",
+        "alt": "Request status",
+        "group": "permission-records"
+      },
+      {
+        "src": "/images/projects/attendify/permission-quota.webp",
+        "alt": "Leave quota",
+        "group": "permission-records"
+      },
+      {
+        "src": "/images/projects/attendify/profile.webp",
+        "alt": "Account profile",
+        "group": "profile"
+      }
+    ],
+    "verified": false
   }
 ]

@@ -991,5 +991,99 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "attendify",
+    "title": "Attendify",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Mobile"
+    ],
+    "role": "Desainer UI/UX dan Pengembang Front End Mobile",
+    "description": "Attendify adalah aplikasi absensi mobile untuk karyawan dan tim personalia perusahaan. Aplikasi membantu mencatat jam masuk dan keluar, melihat rekap kehadiran bulanan, serta mengajukan izin absen.",
+    "features": [
+      "Pencatatan jam masuk dan keluar karyawan",
+      "Rekap kehadiran bulanan",
+      "Pengajuan izin dan pemantauan status"
+    ],
+    "layoutDescription": "Antarmuka mobile memandu karyawan mencatat kehadiran, melihat rekap bulanan, dan mengajukan izin.",
+    "layoutGroups": {
+      "access": "Layar pembuka, masuk, dan dasbor memperkenalkan Attendify serta menyediakan akses ke fitur absensi dan akun.",
+      "attendance": "Layar masuk dan keluar mencatat waktu kedatangan dan kepulangan karyawan.",
+      "summary": "Rekap bulanan mengelompokkan catatan kehadiran berdasarkan bulan untuk ditinjau.",
+      "requests": "Menu perizinan dan formulir membantu karyawan mengirim pengajuan serta melihat konfirmasinya.",
+      "permission-records": "Halaman status dan jatah izin menampilkan perkembangan pengajuan serta alokasi izin.",
+      "profile": "Profil akun menampilkan informasi karyawan dan pengaturan akun."
+    },
+    "technologies": [
+      "Figma",
+      "Capacitor",
+      "React JS",
+      "Firebase",
+      "Ionic"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/attendify/splash.webp",
+        "alt": "Layar pembuka",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/attendify/login.webp",
+        "alt": "Masuk",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/attendify/dashboard.webp",
+        "alt": "Dasbor",
+        "group": "access"
+      },
+      {
+        "src": "/images/projects/attendify/check-in.webp",
+        "alt": "Konfirmasi jam masuk",
+        "group": "attendance"
+      },
+      {
+        "src": "/images/projects/attendify/check-out.webp",
+        "alt": "Konfirmasi jam keluar",
+        "group": "attendance"
+      },
+      {
+        "src": "/images/projects/attendify/monthly-summary.webp",
+        "alt": "Rekap kehadiran bulanan",
+        "group": "summary"
+      },
+      {
+        "src": "/images/projects/attendify/permissions.webp",
+        "alt": "Menu perizinan",
+        "group": "requests"
+      },
+      {
+        "src": "/images/projects/attendify/request-form.webp",
+        "alt": "Formulir izin",
+        "group": "requests"
+      },
+      {
+        "src": "/images/projects/attendify/request-confirmation.webp",
+        "alt": "Konfirmasi pengajuan izin",
+        "group": "requests"
+      },
+      {
+        "src": "/images/projects/attendify/request-status.webp",
+        "alt": "Status izin",
+        "group": "permission-records"
+      },
+      {
+        "src": "/images/projects/attendify/permission-quota.webp",
+        "alt": "Jatah izin",
+        "group": "permission-records"
+      },
+      {
+        "src": "/images/projects/attendify/profile.webp",
+        "alt": "Profil akun",
+        "group": "profile"
+      }
+    ],
+    "verified": false
   }
 ]
