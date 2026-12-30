@@ -887,5 +887,83 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "rodja-tv",
+    "title": "Rodja TV Website",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "Rodja TV is a private Islamic television channel broadcasting via satellite and digital platforms. Its website design helps audiences discover programs, schedules, articles, news, careers, and live broadcasts.",
+    "features": [
+      "Program listings and details",
+      "Daily broadcast schedules",
+      "Career information",
+      "Articles and news",
+      "Live streaming access"
+    ],
+    "layoutDescription": "The desktop designs organize broadcast discovery, schedules, editorial content, careers, and live viewing.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/rodja-tv/home.webp",
+        "alt": "Rodja TV home",
+        "description": "The home page features programs, live viewing, articles, and other Rodja TV information."
+      },
+      {
+        "src": "/images/projects/rodja-tv/programs.webp",
+        "alt": "Program listings",
+        "description": "The program page lists broadcasts and links to their details."
+      },
+      {
+        "src": "/images/projects/rodja-tv/program-detail.webp",
+        "alt": "Program details",
+        "description": "The program detail page presents information about the selected broadcast."
+      },
+      {
+        "src": "/images/projects/rodja-tv/schedule.webp",
+        "alt": "Broadcast schedule",
+        "description": "The schedule page organizes broadcast times by day."
+      },
+      {
+        "src": "/images/projects/rodja-tv/careers.webp",
+        "alt": "Career listings",
+        "description": "The careers page lists openings and provides a search field."
+      },
+      {
+        "src": "/images/projects/rodja-tv/career-detail.webp",
+        "alt": "Career details",
+        "description": "The career detail page presents responsibilities and job requirements."
+      },
+      {
+        "src": "/images/projects/rodja-tv/articles.webp",
+        "alt": "Article listings",
+        "description": "The article page lists publications with search access."
+      },
+      {
+        "src": "/images/projects/rodja-tv/article-detail.webp",
+        "alt": "Article details",
+        "description": "The article detail page displays the selected article."
+      },
+      {
+        "src": "/images/projects/rodja-tv/information.webp",
+        "alt": "News listings",
+        "description": "The information page presents Rodja TV news and updates."
+      },
+      {
+        "src": "/images/projects/rodja-tv/information-detail.webp",
+        "alt": "News details",
+        "description": "The information detail page presents the selected news update."
+      },
+      {
+        "src": "/images/projects/rodja-tv/live.webp",
+        "alt": "Live streaming",
+        "description": "The live page provides a player for the current broadcast."
+      }
+    ],
+    "verified": false
   }
 ]

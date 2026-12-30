@@ -887,5 +887,83 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "rodja-tv",
+    "title": "Rodja TV Website",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "Rodja TV adalah saluran televisi swasta bertema Islam yang mengudara melalui satelit dan platform digital. Desain situsnya membantu masyarakat menemukan program, jadwal, artikel, berita, karier, dan siaran langsung.",
+    "features": [
+      "Daftar dan detail program acara",
+      "Jadwal siaran harian",
+      "Informasi karier",
+      "Artikel dan berita",
+      "Akses siaran langsung"
+    ],
+    "layoutDescription": "Desain desktop menyusun informasi acara, jadwal, publikasi, karier, dan siaran langsung.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/rodja-tv/home.webp",
+        "alt": "Beranda Rodja TV",
+        "description": "Beranda menampilkan program, siaran langsung, artikel, dan informasi Rodja TV lainnya."
+      },
+      {
+        "src": "/images/projects/rodja-tv/programs.webp",
+        "alt": "Daftar program",
+        "description": "Halaman program menampilkan daftar acara dan akses ke detailnya."
+      },
+      {
+        "src": "/images/projects/rodja-tv/program-detail.webp",
+        "alt": "Detail program",
+        "description": "Halaman detail program menampilkan informasi acara yang dipilih."
+      },
+      {
+        "src": "/images/projects/rodja-tv/schedule.webp",
+        "alt": "Jadwal acara",
+        "description": "Halaman jadwal menyusun waktu siaran berdasarkan hari."
+      },
+      {
+        "src": "/images/projects/rodja-tv/careers.webp",
+        "alt": "Daftar karier",
+        "description": "Halaman karier menampilkan lowongan dan kolom pencarian."
+      },
+      {
+        "src": "/images/projects/rodja-tv/career-detail.webp",
+        "alt": "Detail karier",
+        "description": "Halaman detail karier menampilkan tanggung jawab dan persyaratan pekerjaan."
+      },
+      {
+        "src": "/images/projects/rodja-tv/articles.webp",
+        "alt": "Daftar artikel",
+        "description": "Halaman artikel menampilkan daftar publikasi dan pencarian."
+      },
+      {
+        "src": "/images/projects/rodja-tv/article-detail.webp",
+        "alt": "Detail artikel",
+        "description": "Halaman detail artikel menampilkan artikel yang dipilih."
+      },
+      {
+        "src": "/images/projects/rodja-tv/information.webp",
+        "alt": "Daftar berita",
+        "description": "Halaman informasi menampilkan berita dan pembaruan Rodja TV."
+      },
+      {
+        "src": "/images/projects/rodja-tv/information-detail.webp",
+        "alt": "Detail berita",
+        "description": "Halaman detail informasi menampilkan pembaruan berita yang dipilih."
+      },
+      {
+        "src": "/images/projects/rodja-tv/live.webp",
+        "alt": "Siaran langsung",
+        "description": "Halaman siaran langsung menyediakan pemutar untuk siaran yang sedang berlangsung."
+      }
+    ],
+    "verified": false
   }
 ]

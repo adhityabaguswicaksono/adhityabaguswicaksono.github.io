@@ -22,5 +22,6 @@ Data di `src/lib/data/` berasal dari teks frame Penpot yang sudah terbaca dan in
 - AClean memakai Figma, React JS, dan MetaMask serta memiliki sembilan screenshot layanan, pemesanan, dompet, dan transaksi. Deskripsi mencakup penggunaan blockchain dan dompet kripto.
 - GoCas ditambahkan sebagai proyek UI/UX di Figma dengan delapan tampilan desktop untuk layanan, lokasi, mitra, dan kontak.
 - JOD Indonesia ditambahkan sebagai proyek UI/UX di Figma dengan delapan tampilan desktop dan mobile untuk profil, FAQ, dan kontak.
+- Rodja TV ditambahkan sebagai proyek UI/UX di Figma dengan 11 tampilan desktop untuk program, jadwal, karier, artikel, berita, dan siaran langsung.
 
 Konten EN dan ID disimpan dalam folder bahasa masing-masing dengan ID proyek yang sama.
