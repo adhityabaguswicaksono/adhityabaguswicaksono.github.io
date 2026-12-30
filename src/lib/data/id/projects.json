@@ -420,5 +420,57 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "loyalty-sucor",
+    "title": "Loyalty Sucor Sekuritas",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Web"
+    ],
+    "role": "Desainer UI/UX dan Pengembang Front End",
+    "description": "Loyalty Sucor Sekuritas adalah katalog web merchant mitra Sucor Sekuritas. Situs ini membantu pengunjung melihat informasi mitra dan keuntungan bagi nasabah terdaftar sesuai syarat dan ketentuan setiap merchant.",
+    "features": [
+      "Katalog merchant mitra",
+      "Informasi merchant dan keuntungan nasabah",
+      "Syarat keuntungan setiap merchant"
+    ],
+    "layoutDescription": "Situs responsif menampilkan katalog merchant, detail keuntungan, dan kondisi error pada desktop serta mobile.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/loyalty-sucor/home-desktop.webp",
+        "alt": "Katalog desktop",
+        "description": "Katalog desktop menampilkan merchant mitra dan menyediakan akses ke detailnya."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/detail-desktop.webp",
+        "alt": "Detail merchant desktop",
+        "description": "Halaman detail menampilkan informasi merchant dan keuntungan bagi nasabah Sucor Sekuritas."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/home-mobile.webp",
+        "alt": "Katalog mobile",
+        "description": "Katalog mobile menyusun daftar merchant agar mudah dijelajahi pada layar sempit."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/detail-mobile.webp",
+        "alt": "Detail merchant mobile",
+        "description": "Halaman detail mobile menyusun informasi merchant dan keuntungan nasabah secara vertikal."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/catalog-error.webp",
+        "alt": "Error katalog",
+        "description": "Halaman error katalog menjelaskan bahwa merchant gagal dimuat dan menyediakan aksi coba lagi."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/merchant-not-found.webp",
+        "alt": "Merchant tidak ditemukan",
+        "description": "Halaman tidak ditemukan memberi tahu pengunjung bahwa merchant yang diminta tidak tersedia."
+      }
+    ],
+    "verified": false
   }
 ]

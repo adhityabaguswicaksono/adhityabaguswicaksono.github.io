@@ -420,5 +420,57 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "loyalty-sucor",
+    "title": "Loyalty Sucor Sekuritas",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer and Front End Developer",
+    "description": "Loyalty Sucor Sekuritas is a web catalog of merchants partnering with Sucor Sekuritas. It helps visitors explore partner information and the benefits available to registered Sucor Sekuritas customers under each merchant’s terms.",
+    "features": [
+      "Partner merchant catalog",
+      "Merchant information and customer benefits",
+      "Benefit terms for each merchant"
+    ],
+    "layoutDescription": "The responsive website presents the merchant catalog, benefit details, and error states on desktop and mobile.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/loyalty-sucor/home-desktop.webp",
+        "alt": "Desktop catalog",
+        "description": "The desktop catalog displays partner merchants and provides access to their details."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/detail-desktop.webp",
+        "alt": "Desktop merchant detail",
+        "description": "The merchant detail page presents merchant information and benefits for Sucor Sekuritas customers."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/home-mobile.webp",
+        "alt": "Mobile catalog",
+        "description": "The mobile catalog arranges merchant entries for browsing on a narrow screen."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/detail-mobile.webp",
+        "alt": "Mobile merchant detail",
+        "description": "The mobile detail page stacks merchant information and customer benefits vertically."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/catalog-error.webp",
+        "alt": "Catalog error",
+        "description": "The catalog error screen explains that merchants could not be loaded and offers a retry action."
+      },
+      {
+        "src": "/images/projects/loyalty-sucor/merchant-not-found.webp",
+        "alt": "Merchant not found",
+        "description": "The not-found screen informs visitors that the requested merchant is unavailable."
+      }
+    ],
+    "verified": false
   }
 ]

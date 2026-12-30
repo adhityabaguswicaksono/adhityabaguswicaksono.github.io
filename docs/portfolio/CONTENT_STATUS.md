@@ -15,5 +15,6 @@ Data di `src/lib/data/` berasal dari teks frame Penpot yang sudah terbaca dan in
 - UFOOD mencakup fitur pembeli dan penjual. Galeri memuat 6 layar pembeli dan 7 layar penjual dalam WebP lossless dengan caption kelompok EN dan ID. Screenshot dengan tinggi lebih dari 800 px dikeluarkan.
 - POQIR ditambahkan dengan HTML, CSS, Vanilla JavaScript, serta tampilan desktop dan mobile dari pemilik dalam WebP lossless.
 - MKK ditambahkan sebagai proyek desain UI/UX di Figma dengan tiga tampilan desktop dan mobile dalam WebP lossless. Nama MKK mengikuti deskripsi dan ZIP yang diberikan.
+- Loyalty Sucor Sekuritas ditambahkan dengan peran UI/UX dan front end, Figma, serta enam screenshot katalog, detail, dan kondisi error. Stack front end belum disebutkan.
 
 Konten EN dan ID disimpan dalam folder bahasa masing-masing dengan ID proyek yang sama.
