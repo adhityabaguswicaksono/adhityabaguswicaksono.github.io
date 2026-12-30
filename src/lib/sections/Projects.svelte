@@ -8,6 +8,7 @@
   import type { Project } from '#lib/types/portfolio';
 
   let { projects }: { projects: Project[] } = $props();
+  let orderedProjects = $derived([...projects].reverse());
   let selected = $state<Project | null>(null);
   let trigger = $state<HTMLButtonElement | null>(null);
 
@@ -25,7 +26,7 @@
     </div>
 
     <div class="project-grid">
-      {#each projects as project, index (project.id)}
+      {#each orderedProjects as project, index (project.id)}
         <div class={['grid-item', { wide: [3, 4, 8, 9].includes(index % 10) }]}
           style:--reveal-delay="{(index % 3) * 70}ms" {@attach reveal}>
           <ProjectCard {project} {index} onOpen={openProject} />
