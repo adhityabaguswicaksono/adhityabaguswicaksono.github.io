@@ -25,5 +25,6 @@ Data di `src/lib/data/` berasal dari teks frame Penpot yang sudah terbaca dan in
 - Rodja TV ditambahkan sebagai proyek UI/UX di Figma dengan 11 tampilan desktop untuk program, jadwal, karier, artikel, berita, dan siaran langsung.
 - Donasi Rodja ditambahkan sebagai proyek UI/UX di Figma dengan tampilan desktop untuk program donasi, konfirmasi, laporan, dan dokumentasi kegiatan.
 - Attendify ditambahkan dengan Figma, Capacitor, React JS, Firebase, dan Ionic. Galeri memuat 12 layar mobile dengan caption kelompok untuk absensi, rekap, dan perizinan.
+- BreezeX ditambahkan sebagai proyek UI/UX di Figma dengan tampilan desktop untuk informasi produk, spesifikasi, dan akses pembelian.
 
 Konten EN dan ID disimpan dalam folder bahasa masing-masing dengan ID proyek yang sama.

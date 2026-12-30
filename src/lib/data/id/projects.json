@@ -1085,5 +1085,31 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "breezex",
+    "title": "Kipas Angin BreezeX Product Website",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "Desain situs produk kipas BreezeX menyatukan keunggulan, spesifikasi, dan akses pembelian agar pengunjung mudah mengenal produknya.",
+    "features": [
+      "Informasi produk kipas BreezeX",
+      "Keunggulan dan spesifikasi produk",
+      "Akses pembelian"
+    ],
+    "layoutDescription": "Desain desktop menampilkan kipas, spesifikasi, dan pilihan pembelian.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/breezex/desktop.webp",
+        "alt": "Situs produk BreezeX desktop",
+        "description": "Halaman desktop menampilkan desain kipas, keunggulan, spesifikasi, dan aksi pembelian."
+      }
+    ],
+    "verified": false
   }
 ]

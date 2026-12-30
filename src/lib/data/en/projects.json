@@ -1085,5 +1085,31 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "breezex",
+    "title": "Kipas Angin BreezeX Product Website",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "The BreezeX fan product website design brings product advantages, specifications, and purchase access together to help visitors learn about the fan.",
+    "features": [
+      "BreezeX fan product information",
+      "Product advantages and specifications",
+      "Purchase access"
+    ],
+    "layoutDescription": "The desktop design presents the fan, its specifications, and purchase options.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/breezex/desktop.webp",
+        "alt": "BreezeX desktop product website",
+        "description": "The desktop page presents the fan design, advantages, specifications, and purchase action."
+      }
+    ],
+    "verified": false
   }
 ]
