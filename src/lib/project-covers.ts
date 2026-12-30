@@ -25,5 +25,6 @@ export const projectCovers: Record<string, ProjectCover> = {
   'rodja-donation': { title: 'Donasi Rodja', colors: ['#801019', '#c82a34'], accent: 'stack' },
   attendify: { title: 'Attendify', colors: ['#087d99', '#16b9d1'], accent: 'circles' },
   breezex: { title: 'BreezeX', colors: ['#222222', '#737373'], accent: 'lines' },
-  eyd: { title: 'EYD', colors: ['#29246a', '#5148a0'], accent: 'lines' }
+  eyd: { title: 'EYD', colors: ['#29246a', '#5148a0'], accent: 'lines' },
+  'jadwal-salat-indonesia': { title: 'Jadwal Salat', colors: ['#00535a', '#008d91'], accent: 'lines' }
 };

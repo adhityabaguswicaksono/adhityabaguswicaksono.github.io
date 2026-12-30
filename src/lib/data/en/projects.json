@@ -1197,5 +1197,49 @@
       "mobile-navigation": "The mobile home, main menu, and topic list introduce EYD and help readers browse the guide.",
       "mobile-reading": "The mobile reading views fit the material to the screen. Light and dark modes include links between topics at the end of the article."
     }
+  },
+  {
+    "id": "jadwal-salat-indonesia",
+    "title": "Jadwal Salat Indonesia",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "Jadwal Salat Indonesia is a website concept that helps users find prayer times by city or regency. The design focuses on readable schedules and a simple search experience for people who struggle to find reliable information on ad-heavy sites.",
+    "features": [
+      "Prayer time search by city or regency",
+      "Today’s prayer times",
+      "Monthly schedules searchable by month and year"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/search-desktop.webp",
+        "alt": "Jadwal Salat Indonesia (Desktop search)",
+        "description": "The landing page provides a city or regency selector to search for prayer times."
+      },
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/schedule-desktop.webp",
+        "alt": "Jadwal Salat Indonesia (Desktop schedule)",
+        "description": "Search results show today’s prayer times and a monthly schedule table for the selected area."
+      },
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/search-mobile.webp",
+        "alt": "Jadwal Salat Indonesia (Mobile search)",
+        "group": "mobile"
+      },
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/schedule-mobile.webp",
+        "alt": "Jadwal Salat Indonesia (Mobile schedule)",
+        "group": "mobile"
+      }
+    ],
+    "layoutDescription": "The Figma designs include desktop and mobile views for area search and reading prayer schedules.",
+    "layoutGroups": {
+      "mobile": "The mobile views arrange area search, today’s prayer times, and the monthly schedule vertically."
+    },
+    "verified": false
   }
 ]

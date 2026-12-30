@@ -27,5 +27,6 @@ Data di `src/lib/data/` berasal dari teks frame Penpot yang sudah terbaca dan in
 - Attendify ditambahkan dengan Figma, Capacitor, React JS, Firebase, dan Ionic. Galeri memuat 12 layar mobile dengan caption kelompok untuk absensi, rekap, dan perizinan.
 - BreezeX ditambahkan sebagai proyek UI/UX di Figma dengan tampilan desktop untuk informasi produk, spesifikasi, dan akses pembelian.
 - EYD ditambahkan sebagai proyek desain UI/UX di Figma dengan tampilan beranda, sejarah, materi, serta mode terang dan gelap untuk desktop dan mobile.
+- Jadwal Salat Indonesia ditambahkan sebagai desain Figma dengan pencarian wilayah, jadwal harian dan bulanan, serta galeri desktop dan mobile.
 
 Konten EN dan ID disimpan dalam folder bahasa masing-masing dengan ID proyek yang sama.

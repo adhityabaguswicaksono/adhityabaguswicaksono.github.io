@@ -1197,5 +1197,49 @@
       "mobile-navigation": "Tampilan mobile memperkenalkan EYD melalui beranda, menu utama, dan daftar topik untuk menjelajahi materi.",
       "mobile-reading": "Tampilan baca mobile menyesuaikan materi dengan lebar layar. Mode terang dan gelap menyediakan navigasi antarmateri di akhir bacaan."
     }
+  },
+  {
+    "id": "jadwal-salat-indonesia",
+    "title": "Jadwal Salat Indonesia",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "Jadwal Salat Indonesia adalah konsep situs untuk memudahkan pengguna mencari jadwal salat berdasarkan kota atau kabupaten. Desain ini berfokus pada akses jadwal yang mudah dibaca dan pencarian yang sederhana, sebagai alternatif bagi pengguna yang kesulitan menemukan informasi tepercaya di situs dengan banyak iklan.",
+    "features": [
+      "Pencarian jadwal berdasarkan kota atau kabupaten",
+      "Jadwal salat hari ini",
+      "Jadwal bulanan dengan pencarian bulan dan tahun"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/search-desktop.webp",
+        "alt": "Jadwal Salat Indonesia (Pencarian desktop)",
+        "description": "Halaman awal menyediakan pilihan kota atau kabupaten untuk mencari jadwal salat."
+      },
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/schedule-desktop.webp",
+        "alt": "Jadwal Salat Indonesia (Jadwal desktop)",
+        "description": "Hasil pencarian menampilkan jadwal hari ini dan tabel jadwal bulanan untuk wilayah pilihan."
+      },
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/search-mobile.webp",
+        "alt": "Jadwal Salat Indonesia (Pencarian mobile)",
+        "group": "mobile"
+      },
+      {
+        "src": "/images/projects/jadwal-salat-indonesia/schedule-mobile.webp",
+        "alt": "Jadwal Salat Indonesia (Jadwal mobile)",
+        "group": "mobile"
+      }
+    ],
+    "layoutDescription": "Desain Figma tersedia dalam tampilan desktop dan mobile untuk pencarian wilayah serta pembacaan jadwal salat.",
+    "layoutGroups": {
+      "mobile": "Tampilan mobile mengelompokkan pencarian wilayah, jadwal hari ini, dan jadwal bulanan dalam susunan vertikal."
+    },
+    "verified": false
   }
 ]
