@@ -695,5 +695,74 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "aclean",
+    "title": "AClean",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer and Front End Developer",
+    "description": "AClean is a blockchain based web marketplace for AC maintenance services. Customers can connect a MetaMask wallet to access their account, explore services, and transact using cryptocurrency. Providers can list services through a crypto wallet.",
+    "features": [
+      "Register or sign in with MetaMask",
+      "Publish AC maintenance services using a crypto wallet",
+      "Order and transact for services using a crypto wallet"
+    ],
+    "layoutDescription": "The interface covers service discovery, provider workspace, ordering, wallet access, and transaction history.",
+    "technologies": [
+      "Figma",
+      "React JS",
+      "MetaMask"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/aclean/home.webp",
+        "alt": "AClean home",
+        "description": "The home page lists AC maintenance services available in the marketplace."
+      },
+      {
+        "src": "/images/projects/aclean/service-detail.webp",
+        "alt": "Service details",
+        "description": "The service detail page presents the selected AC service and its information."
+      },
+      {
+        "src": "/images/projects/aclean/order.webp",
+        "alt": "Order service",
+        "description": "The order form collects the information needed to request a service."
+      },
+      {
+        "src": "/images/projects/aclean/workspace.webp",
+        "alt": "Provider workspace",
+        "description": "The workspace lists the provider’s services and access to service management."
+      },
+      {
+        "src": "/images/projects/aclean/new-service.webp",
+        "alt": "New service",
+        "description": "The new service form provides fields for publishing an AC service listing."
+      },
+      {
+        "src": "/images/projects/aclean/your-service.webp",
+        "alt": "Your service details",
+        "description": "The provider’s service detail page displays the published listing information."
+      },
+      {
+        "src": "/images/projects/aclean/transactions.webp",
+        "alt": "Transaction history",
+        "description": "The transaction history lists service transactions for review."
+      },
+      {
+        "src": "/images/projects/aclean/transaction-detail.webp",
+        "alt": "Transaction details",
+        "description": "The transaction detail page shows the information recorded for a service transaction."
+      },
+      {
+        "src": "/images/projects/aclean/mobile-menu.webp",
+        "alt": "Mobile wallet menu",
+        "description": "The mobile menu provides navigation and a Connect to Wallet action."
+      }
+    ],
+    "verified": false
   }
 ]

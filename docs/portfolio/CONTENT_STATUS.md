@@ -19,5 +19,6 @@ Data di `src/lib/data/` berasal dari teks frame Penpot yang sudah terbaca dan in
 - SPOT memakai Figma dan React JS, dengan tujuh screenshot beranda, unduhan, panduan, FAQ, dan tentang.
 - Fishku Indonesia memakai Figma, React JS, Chakra UI, dan Firebase, dengan sepuluh halaman desktop dari papan desain serta dua tampilan mobile.
 - SI DOMANI memakai Figma, HTML, CSS, dan Vanilla JavaScript serta memiliki 10 screenshot desktop dan mobile. Deskripsi menyebut Permenkes Nomor 2 Tahun 2020 sebagai rujukan desain untuk skrining awal.
+- AClean memakai Figma, React JS, dan MetaMask serta memiliki sembilan screenshot layanan, pemesanan, dompet, dan transaksi. Deskripsi mencakup penggunaan blockchain dan dompet kripto.
 
 Konten EN dan ID disimpan dalam folder bahasa masing-masing dengan ID proyek yang sama.

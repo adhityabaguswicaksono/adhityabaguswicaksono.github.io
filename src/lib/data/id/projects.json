@@ -695,5 +695,74 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "aclean",
+    "title": "AClean",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Web"
+    ],
+    "role": "Desainer UI/UX dan Pengembang Front End",
+    "description": "AClean adalah pasar daring berbasis web untuk layanan perawatan AC dengan teknologi blockchain. Pelanggan dapat menghubungkan dompet MetaMask untuk mengakses akun, menjelajahi layanan, dan bertransaksi dengan kripto. Penyedia dapat menerbitkan layanan melalui dompet kripto.",
+    "features": [
+      "Daftar atau masuk menggunakan MetaMask",
+      "Menambahkan layanan perawatan AC melalui dompet kripto",
+      "Memesan dan bertransaksi menggunakan dompet kripto"
+    ],
+    "layoutDescription": "Antarmuka mencakup pencarian layanan, workspace penyedia, pemesanan, akses dompet, dan riwayat transaksi.",
+    "technologies": [
+      "Figma",
+      "React JS",
+      "MetaMask"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/aclean/home.webp",
+        "alt": "Beranda AClean",
+        "description": "Beranda menampilkan layanan perawatan AC yang tersedia di pasar daring."
+      },
+      {
+        "src": "/images/projects/aclean/service-detail.webp",
+        "alt": "Detail layanan",
+        "description": "Halaman detail menampilkan layanan AC yang dipilih beserta informasinya."
+      },
+      {
+        "src": "/images/projects/aclean/order.webp",
+        "alt": "Pemesanan layanan",
+        "description": "Formulir pesanan mengumpulkan informasi yang diperlukan untuk memesan layanan."
+      },
+      {
+        "src": "/images/projects/aclean/workspace.webp",
+        "alt": "Workspace penyedia",
+        "description": "Workspace menampilkan daftar layanan penyedia dan akses ke pengelolaannya."
+      },
+      {
+        "src": "/images/projects/aclean/new-service.webp",
+        "alt": "Layanan baru",
+        "description": "Formulir layanan baru menyediakan kolom untuk menerbitkan layanan AC."
+      },
+      {
+        "src": "/images/projects/aclean/your-service.webp",
+        "alt": "Detail layanan penyedia",
+        "description": "Halaman detail layanan penyedia menampilkan informasi layanan yang diterbitkan."
+      },
+      {
+        "src": "/images/projects/aclean/transactions.webp",
+        "alt": "Riwayat transaksi",
+        "description": "Riwayat transaksi menampilkan daftar transaksi layanan untuk ditinjau."
+      },
+      {
+        "src": "/images/projects/aclean/transaction-detail.webp",
+        "alt": "Detail transaksi",
+        "description": "Halaman detail transaksi menampilkan informasi yang tercatat untuk transaksi layanan."
+      },
+      {
+        "src": "/images/projects/aclean/mobile-menu.webp",
+        "alt": "Menu dompet mobile",
+        "description": "Menu mobile menyediakan navigasi dan aksi Connect to Wallet."
+      }
+    ],
+    "verified": false
   }
 ]
