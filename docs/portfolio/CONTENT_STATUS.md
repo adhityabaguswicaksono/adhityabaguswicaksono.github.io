@@ -16,5 +16,6 @@ Data di `src/lib/data/` berasal dari teks frame Penpot yang sudah terbaca dan in
 - POQIR ditambahkan dengan HTML, CSS, Vanilla JavaScript, serta tampilan desktop dan mobile dari pemilik dalam WebP lossless.
 - MKK ditambahkan sebagai proyek desain UI/UX di Figma dengan tiga tampilan desktop dan mobile dalam WebP lossless. Nama MKK mengikuti deskripsi dan ZIP yang diberikan.
 - Loyalty Sucor Sekuritas ditambahkan dengan peran UI/UX dan front end, Figma, serta enam screenshot katalog, detail, dan kondisi error. Stack front end belum disebutkan.
+- SPOT ditambahkan dengan peran UI/UX dan front end, Figma, serta tujuh screenshot beranda, unduhan, panduan, FAQ, dan tentang. Stack front end belum disebutkan.
 
 Konten EN dan ID disimpan dalam folder bahasa masing-masing dengan ID proyek yang sama.

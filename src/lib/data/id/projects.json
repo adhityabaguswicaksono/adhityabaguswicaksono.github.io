@@ -472,5 +472,62 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "spot",
+    "title": "SPOT — Sucor Personal Online Trading",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Web"
+    ],
+    "role": "Desainer UI/UX dan Pengembang Front End",
+    "description": "SPOT (Sucor Personal Online Trading) adalah aplikasi perdagangan milik Sucor Sekuritas untuk mengakses pasar modal Indonesia. Situs pendukungnya membantu pelanggan menemukan unduhan aplikasi, panduan penggunaan, dan layanan bantuan.",
+    "features": [
+      "Mengunduh SPOT untuk desktop, Android, dan iOS",
+      "Mengakses panduan penggunaan SPOT",
+      "Mencari bantuan dan pertanyaan yang sering diajukan"
+    ],
+    "layoutDescription": "Situs mengatur unduhan, panduan pengguna, dan sumber bantuan bagi pengunjung desktop dan mobile.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/spot/home.webp",
+        "alt": "Beranda SPOT",
+        "description": "Beranda memperkenalkan SPOT dan mengarahkan pengunjung ke sumber informasi produk."
+      },
+      {
+        "src": "/images/projects/spot/downloads.webp",
+        "alt": "Unduhan aplikasi SPOT",
+        "description": "Halaman unduhan menyediakan aplikasi SPOT untuk desktop, Android, dan iOS."
+      },
+      {
+        "src": "/images/projects/spot/guide-list.webp",
+        "alt": "Pilihan buku panduan SPOT",
+        "description": "Halaman panduan menyediakan pilihan panduan penggunaan desktop dan mobile."
+      },
+      {
+        "src": "/images/projects/spot/guide-reader.webp",
+        "alt": "Pembaca panduan SPOT desktop",
+        "description": "Pembaca panduan menampilkan buku panduan pengguna SPOT desktop."
+      },
+      {
+        "src": "/images/projects/spot/faq.webp",
+        "alt": "Pertanyaan umum SPOT",
+        "description": "Halaman FAQ mengelompokkan pertanyaan umum dan menyediakan akses ke bantuan lanjutan."
+      },
+      {
+        "src": "/images/projects/spot/about.webp",
+        "alt": "Tentang SPOT",
+        "description": "Halaman tentang kami memperkenalkan SPOT dan tujuannya."
+      },
+      {
+        "src": "/images/projects/spot/mobile-downloads.webp",
+        "alt": "Unduhan SPOT mobile",
+        "description": "Halaman unduhan mobile menyusun pilihan sistem operasi secara vertikal untuk layar sempit."
+      }
+    ],
+    "verified": false
   }
 ]

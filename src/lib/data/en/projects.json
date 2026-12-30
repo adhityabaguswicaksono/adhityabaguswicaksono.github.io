@@ -472,5 +472,62 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "spot",
+    "title": "SPOT — Sucor Personal Online Trading",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer and Front End Developer",
+    "description": "SPOT (Sucor Personal Online Trading) is Sucor Sekuritas’s trading application for access to the Indonesian capital market. Its support website helps customers find application downloads, usage guides, and assistance.",
+    "features": [
+      "Download SPOT for desktop, Android, and iOS",
+      "Access SPOT usage guides",
+      "Find help and frequently asked questions"
+    ],
+    "layoutDescription": "The website organizes downloads, user guides, and help resources for desktop and mobile visitors.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/spot/home.webp",
+        "alt": "SPOT home",
+        "description": "The home page introduces SPOT and links visitors to product resources."
+      },
+      {
+        "src": "/images/projects/spot/downloads.webp",
+        "alt": "SPOT application downloads",
+        "description": "The download page presents SPOT applications for desktop, Android, and iOS."
+      },
+      {
+        "src": "/images/projects/spot/guide-list.webp",
+        "alt": "SPOT guide selection",
+        "description": "The guide page offers desktop and mobile usage guides."
+      },
+      {
+        "src": "/images/projects/spot/guide-reader.webp",
+        "alt": "SPOT desktop guide reader",
+        "description": "The guide reader displays the SPOT desktop user manual."
+      },
+      {
+        "src": "/images/projects/spot/faq.webp",
+        "alt": "SPOT frequently asked questions",
+        "description": "The FAQ page groups common questions and offers access to further assistance."
+      },
+      {
+        "src": "/images/projects/spot/about.webp",
+        "alt": "About SPOT",
+        "description": "The about page introduces SPOT and its purpose."
+      },
+      {
+        "src": "/images/projects/spot/mobile-downloads.webp",
+        "alt": "SPOT mobile downloads",
+        "description": "The mobile download page stacks the operating system options for narrow screens."
+      }
+    ],
+    "verified": false
   }
 ]
