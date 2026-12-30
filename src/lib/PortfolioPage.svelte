@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { page } from '$app/state';
+  import { onMount } from 'svelte';
   import type { Locale } from '#lib/i18n/locale';
   import { getPortfolioContent } from '#lib/i18n/content';
   import { messages } from '#lib/i18n/messages';
@@ -18,6 +18,12 @@
   import WorkExperience from '#lib/sections/WorkExperience.svelte';
 
   const maintenanceMode = import.meta.env.VITE_MAINTENANCE_MODE === 'true';
+  let showComponentPreview = $state(false);
+  onMount(() => {
+    if (import.meta.env.DEV || import.meta.env.VITE_COMPONENT_PREVIEW === 'true') {
+      showComponentPreview = new URL(window.location.href).searchParams.has('components');
+    }
+  });
   let seo = $derived(messages[locale].seo);
   let canonicalUrl = $derived(pageUrl(locale));
   let socialImage = $derived(socialImageUrl(locale));
@@ -85,7 +91,7 @@
 </main>
 <Footer />
 
-{#if import.meta.env.DEV && page.url.searchParams.has('components')}
+{#if showComponentPreview}
   <ComponentPreview />
 {/if}
 {/if}

@@ -132,7 +132,7 @@ test.describe('Portfolio interactions', () => {
 
   test('project dialog shows E-CPO and closes on backdrop', async ({ page }) => {
     await openProjects(page);
-    const title = 'E-CPO — Electronic Crude Palm Oil';
+    const title = 'E-CPO (Electronic Crude Palm Oil)';
     const trigger = page.getByRole('button', { name: `View project: ${title}`, exact: true });
     await trigger.click();
     const dialog = page.getByRole('dialog', { name: title });
@@ -188,6 +188,24 @@ test.describe('Portfolio interactions', () => {
 });
 
 test.describe('Multilingual portfolio', () => {
+  test('localized project titles and grouped galleries remain accessible', async ({ page }) => {
+    for (const [path, action, close] of [
+      ['/', 'View project', 'Close project details'],
+      ['/id/', 'Lihat proyek', 'Tutup detail proyek']
+    ]) {
+      await page.goto(path);
+      await expect(page.locator('header.navigation')).toHaveAttribute('data-navigation-ready', 'true');
+      const title = 'UUD RI 1945';
+      await page.getByRole('button', { name: `${action}: ${title}`, exact: true }).click();
+      const dialog = page.getByRole('dialog', { name: title });
+      await expect(dialog).toBeVisible();
+      await expect(dialog.getByRole('img')).toHaveCount(6);
+      await expect(dialog.locator('figure')).toHaveCount(4);
+      await dialog.getByRole('button', { name: close }).click();
+      await expect(dialog).toBeHidden();
+    }
+  });
+
   test.describe('Locale routes', () => {
     test('locale routes render the matching document language and profile', async ({ request }) => {
       const english = await request.get('/');
@@ -200,7 +218,7 @@ test.describe('Multilingual portfolio', () => {
       expect(enHtml).toContain('<html lang="en">');
       expect(idHtml).toContain('<html lang="id">');
       expect(enHtml).toContain('I build responsive web interfaces');
-      expect(idHtml).toContain('Saya membangun antarmuka web responsif');
+      expect(idHtml).toContain('Saya membangun antarmuka web yang responsif');
     });
   });
   test.describe('Language switching', () => {
@@ -221,7 +239,7 @@ test.describe('Multilingual portfolio', () => {
       await dialog.getByRole('button', { name: 'Tutup detail proyek' }).click();
       await expect(dialog).toBeHidden();
 
-      if (isMobile) await page.getByRole('button', { name: 'Buka menu navigasi' }).click();
+      if (isMobile) await page.getByRole('button', { name: 'Buka menu', exact: true }).click();
       await page.getByRole('link', { name: 'English' }).click();
       await expect(page).toHaveURL(/\/#projects$/);
       await expect(page.locator('html')).toHaveAttribute('lang', 'en');
@@ -263,7 +281,7 @@ test.describe('Multilingual portfolio', () => {
     test('maintenance pages are localized and excluded from indexing', async ({ request }) => {
       for (const [path, lang, title] of [
         ['/maintenance/', 'en', 'Back soon.'],
-        ['/id/maintenance/', 'id', 'Segera Kembali.']
+        ['/id/maintenance/', 'id', 'Sebentar lagi kembali.']
       ]) {
         const response = await request.get(path);
         expect(response.ok()).toBeTruthy();
@@ -318,7 +336,7 @@ test.describe('Multilingual portfolio', () => {
       await page.keyboard.press('Enter');
       await expect(page).toHaveURL(/\/id\/$/);
       if (mobile) {
-        await expect(page.getByRole('button', { name: 'Buka menu navigasi' })).toBeFocused();
+        await expect(page.getByRole('button', { name: 'Buka menu', exact: true })).toBeFocused();
       } else {
         await expect(page.getByRole('link', { name: 'Bahasa Indonesia' })).toBeFocused();
       }

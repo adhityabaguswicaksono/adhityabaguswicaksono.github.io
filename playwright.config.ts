@@ -17,10 +17,10 @@ export default defineConfig({
     { name: 'mobile-chromium', use: { ...devices['Pixel 7'] } }
   ],
   webServer: {
-    command: 'npm run dev -- --host 127.0.0.1 --port 4178 --strictPort',
+    command: 'npm run build && npm run preview -- --host 127.0.0.1 --port 4178 --strictPort',
     url: 'http://127.0.0.1:4178',
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
-    env: { VITE_MAINTENANCE_MODE: 'false' }
+    env: { VITE_MAINTENANCE_MODE: 'false', VITE_COMPONENT_PREVIEW: 'true' }
   }
 });

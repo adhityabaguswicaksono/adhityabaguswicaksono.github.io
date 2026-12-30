@@ -21,6 +21,17 @@ Kedua folder memuat profile.json, projects.json, experience.json, dan skills.jso
 
 Logo, ikon SVG, dan gambar disimpan sebagai aset. Catat sumber dan izin setiap gambar sebelum publikasi.
 
+### Gaya bahasa Indonesia
+
+Gunakan gaya profesional yang hangat dan natural. Pakai “saya” untuk narasi pemilik, kalimat pendek, dan kata yang mudah dipahami. Pertahankan istilah teknis yang umum seperti front end, wireframe, dan API. Hindari pengulangan serta ungkapan birokratis seperti “merupakan” atau “guna” jika tersedia pilihan yang lebih sederhana.
+
+Contoh narasi:
+
+- Sebelum: “Saya terbuka terhadap peluang sebagai Pengembang Web Front End.”
+- Sesudah: “Saya terbuka untuk peluang di bidang pengembangan web front end.”
+
+Gunakan label tombol yang singkat dan jelas, seperti “Lihat proyek” dan “Hubungi saya”. Sesuaikan pesan status agar ramah dan membantu pengunjung memahami langkah berikutnya. Jaga makna, fakta, dan placeholder tetap sama pada kedua bahasa. Setelah mengubah teks UI, perbarui ekspektasi Playwright yang terdampak dan jalankan tes terkait.
+
 ## 3. Skema data
 
 ### profile.json

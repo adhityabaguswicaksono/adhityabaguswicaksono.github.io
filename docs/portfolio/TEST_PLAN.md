@@ -101,6 +101,14 @@ Skenario di `tests/e2e/portfolio.spec.ts` berjalan pada Chromium desktop dan emu
 
 Jalankan `npm ci`, lalu `npx playwright install chromium` dan `npm run test:e2e`. Gunakan `npm run test:e2e:ui` untuk mode interaktif. Workflow `playwright.yml` berjalan saat push ke `main`, pull request menuju `main`, atau dipicu manual dari branch mana pun. Workflow memasang dependensi browser dan mengunggah laporan HTML sebagai artifact. Buka laporan yang diunduh dengan `npx playwright show-report`.
 
+### Regresi konten dan lokalisasi
+
+Hasil Playwright setelah revisi bahasa Indonesia menunjukkan ekspektasi lama untuk teks pengantar, judul maintenance, nama tombol menu, dan judul E-CPO. Ekspektasi diperbarui agar sesuai dengan teks yang tampil. Tes tambahan memeriksa judul UUD RI 1945 serta enam gambar dalam empat kelompok galeri pada kedua bahasa.
+
+Pada pengujian ulang pertama, dua tes desktop berhenti saat navigasi belum siap. Pengujian ulang berikutnya menghasilkan 37 tes lulus dan 1 dilewati sesuai skenario menu mobile pada desktop. Penyebab keterlambatan navigasi pada percobaan pertama belum dipastikan. Jika muncul lagi, periksa laporan HTML dan proses hidrasi.
+
+Playwright kini membangun aplikasi dan menjalankan preview hasil build agar pengujian memakai versi produksi. Pratinjau komponen diaktifkan melalui `VITE_COMPONENT_PREVIEW=true` pada build pengujian saja. Parameter `?components` dibaca setelah halaman dipasang di browser agar prerender tetap berjalan. Pengujian dengan `CI=true` lulus 37 tes dan melewati 1 tes menu mobile pada desktop.
+
 ## 7. Kriteria rilis
 
 Semua skenario fungsi utama, aksesibilitas keyboard, validasi konten, dan build harus lulus. Catat masalah visual yang tersisa beserta dampaknya untuk ditinjau pemilik. Jika deployment gagal, gunakan commit stabil sebelumnya sesuai TECHNICAL_SPEC.md.
