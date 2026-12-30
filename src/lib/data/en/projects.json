@@ -1241,5 +1241,59 @@
       "mobile": "The mobile views arrange area search, today’s prayer times, and the monthly schedule vertically."
     },
     "verified": false
+  },
+  {
+    "id": "uud-ri-1945",
+    "title": "UUD RI 1945",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "UUD RI 1945 is a website design concept for the 1945 Constitution of the Republic of Indonesia. It organizes the preamble, chapters, and articles so readers can comfortably browse constitutional provisions.",
+    "features": [
+      "Structured access to the 1945 Constitution of Indonesia",
+      "Light and dark reading modes for visual comfort"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/uud-ri-1945/desktop-light.webp",
+        "alt": "UUD RI 1945 (Light desktop)",
+        "description": "The light desktop view places the table of contents beside the preamble, chapters, and articles."
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/desktop-dark.webp",
+        "alt": "UUD RI 1945 (Dark desktop)",
+        "description": "Dark mode retains the reading layout and navigation."
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/mobile-light.webp",
+        "alt": "UUD RI 1945 (Light mobile)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/mobile-dark.webp",
+        "alt": "UUD RI 1945 (Dark mobile)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/menu-light.webp",
+        "alt": "UUD RI 1945 (Light menu)",
+        "group": "mobile-menu"
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/menu-dark.webp",
+        "alt": "UUD RI 1945 (Dark menu)",
+        "group": "mobile-menu"
+      }
+    ],
+    "layoutGroups": {
+      "mobile-reading": "The light and dark mobile views arrange the constitutional text in a single readable column.",
+      "mobile-menu": "The mobile menu provides a table of contents for jumping to chapters in either mode."
+    },
+    "layoutDescription": "The Figma design focuses on typography, readability, and navigation across desktop and mobile.",
+    "verified": false
   }
 ]

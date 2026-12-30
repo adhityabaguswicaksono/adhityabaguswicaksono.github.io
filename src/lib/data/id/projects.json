@@ -1241,5 +1241,59 @@
       "mobile": "Tampilan mobile mengelompokkan pencarian wilayah, jadwal hari ini, dan jadwal bulanan dalam susunan vertikal."
     },
     "verified": false
+  },
+  {
+    "id": "uud-ri-1945",
+    "title": "UUD RI 1945",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "UUD RI 1945 adalah konsep desain situs referensi Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Desain ini menyajikan pembukaan, bab, dan pasal secara terstruktur agar pengunjung dapat membaca dan menelusuri ketentuan konstitusi dengan nyaman.",
+    "features": [
+      "Akses terstruktur ke isi UUD RI 1945",
+      "Pilihan mode terang dan gelap untuk kenyamanan membaca"
+    ],
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/uud-ri-1945/desktop-light.webp",
+        "alt": "UUD RI 1945 (Desktop mode terang)",
+        "description": "Tampilan desktop terang menempatkan daftar isi di samping pembukaan, bab, dan pasal."
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/desktop-dark.webp",
+        "alt": "UUD RI 1945 (Desktop mode gelap)",
+        "description": "Mode gelap menyediakan susunan bacaan dan navigasi yang sama untuk kenyamanan membaca."
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/mobile-light.webp",
+        "alt": "UUD RI 1945 (Mobile mode terang)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/mobile-dark.webp",
+        "alt": "UUD RI 1945 (Mobile mode gelap)",
+        "group": "mobile-reading"
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/menu-light.webp",
+        "alt": "UUD RI 1945 (Menu terang)",
+        "group": "mobile-menu"
+      },
+      {
+        "src": "/images/projects/uud-ri-1945/menu-dark.webp",
+        "alt": "UUD RI 1945 (Menu gelap)",
+        "group": "mobile-menu"
+      }
+    ],
+    "layoutGroups": {
+      "mobile-reading": "Tampilan mobile mode terang dan gelap menyusun teks konstitusi dalam satu kolom agar mudah dibaca.",
+      "mobile-menu": "Menu mobile menyediakan daftar isi untuk berpindah ke bab yang dipilih dalam kedua mode."
+    },
+    "layoutDescription": "Desain Figma berfokus pada tipografi, keterbacaan, dan navigasi untuk membaca konstitusi di desktop maupun mobile.",
+    "verified": false
   }
 ]
