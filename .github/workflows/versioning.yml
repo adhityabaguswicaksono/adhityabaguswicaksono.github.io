@@ -1,28 +1,46 @@
 name: Release version after merge
 
 on:
-  pull_request_target:
+  push:
     branches: [main]
-    types: [closed]
 
 permissions:
   contents: write
+  pull-requests: read
 
 jobs:
   release:
-    if: github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     steps:
+      - name: Find merged pull request
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in 1 2 3 4 5; do
+            prs=$(gh api --paginate "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/pulls")
+            pr=$(jq -c --arg sha "$GITHUB_SHA" 'map(select(.base.ref == "main" and .merged_at != null and .merge_commit_sha == $sha)) | first // empty' <<< "$prs")
+            if [[ -n "$pr" ]]; then
+              echo "number=$(jq -r .number <<< "$pr")" >> "$GITHUB_OUTPUT"
+              echo "title=$(jq -r .title <<< "$pr")" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            sleep $((attempt * 2))
+          done
+          echo "No merged PR associated with this push; skipping release."
       - uses: actions/checkout@v5
+        if: steps.pr.outputs.number != ''
         with:
           ref: main
           fetch-depth: 0
       - uses: actions/setup-node@v5
+        if: steps.pr.outputs.number != ''
         with:
           node-version: 22
       - name: Bump version and publish release
+        if: steps.pr.outputs.number != ''
         env:
           GH_TOKEN: ${{ github.token }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_NUMBER: ${{ steps.pr.outputs.number }}
+          PR_TITLE: ${{ steps.pr.outputs.title }}
         run: bash .github/scripts/release-version.sh
