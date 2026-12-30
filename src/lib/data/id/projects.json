@@ -965,5 +965,31 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "rodja-donation",
+    "title": "Donasi Rodja Website",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "Donasi Rodja adalah desain situs yang menyatukan informasi donasi Rodja (Yayasan Cahaya Sunnah). Donatur dapat menemukan program ZIS, Qurban, dan kontribusi lainnya, melihat informasi penyaluran, serta mengakses laporan keuangan dan dokumentasi kegiatan.",
+    "features": [
+      "Informasi program dan penyaluran donasi",
+      "Informasi rekening dan panduan konfirmasi kontribusi",
+      "Laporan keuangan dan dokumentasi kegiatan"
+    ],
+    "layoutDescription": "Desain desktop menampilkan informasi donasi dan sumber transparansi.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/donasi-rodja/desktop.webp",
+        "alt": "Halaman Donasi Rodja desktop",
+        "description": "Desain desktop menyatukan program donasi, informasi rekening, laporan keuangan, dan dokumentasi kegiatan."
+      }
+    ],
+    "verified": false
   }
 ]

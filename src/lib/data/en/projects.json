@@ -965,5 +965,31 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "rodja-donation",
+    "title": "Donasi Rodja Website",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "Donasi Rodja is a website design that brings donation information from Rodja (Yayasan Cahaya Sunnah) into one place. Donors can find ZIS, Qurban, and other contribution programs, see distribution information, and access financial reports and activity documentation.",
+    "features": [
+      "Donation program and distribution information",
+      "Bank account details and contribution confirmation guidance",
+      "Financial reports and activity documentation"
+    ],
+    "layoutDescription": "The desktop design presents donation information and transparency resources.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/donasi-rodja/desktop.webp",
+        "alt": "Donasi Rodja desktop page",
+        "description": "The desktop design brings donation programs, bank details, financial reports, and activity documentation together."
+      }
+    ],
+    "verified": false
   }
 ]

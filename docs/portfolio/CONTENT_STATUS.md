@@ -23,5 +23,6 @@ Data di `src/lib/data/` berasal dari teks frame Penpot yang sudah terbaca dan in
 - GoCas ditambahkan sebagai proyek UI/UX di Figma dengan delapan tampilan desktop untuk layanan, lokasi, mitra, dan kontak.
 - JOD Indonesia ditambahkan sebagai proyek UI/UX di Figma dengan delapan tampilan desktop dan mobile untuk profil, FAQ, dan kontak.
 - Rodja TV ditambahkan sebagai proyek UI/UX di Figma dengan 11 tampilan desktop untuk program, jadwal, karier, artikel, berita, dan siaran langsung.
+- Donasi Rodja ditambahkan sebagai proyek UI/UX di Figma dengan tampilan desktop untuk program donasi, konfirmasi, laporan, dan dokumentasi kegiatan.
 
 Konten EN dan ID disimpan dalam folder bahasa masing-masing dengan ID proyek yang sama.
