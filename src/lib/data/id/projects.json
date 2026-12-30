@@ -106,7 +106,8 @@
     "layoutDescription": "Tampilan mobile mencakup akses akun, identitas QR, verifikasi parkir, konfirmasi pembayaran, riwayat, dan pengaturan akun.",
     "technologies": [
       "Figma",
-      "Android Studio"
+      "Android Studio",
+      "Firebase"
     ],
     "layouts": [
       {
@@ -190,7 +191,8 @@
     "layoutDescription": "Tampilan mobile mencakup akses admin, identifikasi masuk dan keluar, verifikasi tiket, pengisian saldo, serta konfirmasi transaksi.",
     "technologies": [
       "Figma",
-      "Android Studio"
+      "Android Studio",
+      "Firebase"
     ],
     "layouts": [
       {
@@ -367,6 +369,7 @@
     ],
     "layoutDescription": "Situs responsif menampilkan formulir dan hasil QR berdampingan di desktop serta bertumpuk di mobile.",
     "technologies": [
+      "Figma",
       "HTML",
       "CSS",
       "Vanilla JavaScript"
@@ -437,7 +440,8 @@
     ],
     "layoutDescription": "Situs responsif menampilkan katalog merchant, detail keuntungan, dan kondisi error pada desktop serta mobile.",
     "technologies": [
-      "Figma"
+      "Figma",
+      "React JS"
     ],
     "layouts": [
       {
@@ -489,7 +493,8 @@
     ],
     "layoutDescription": "Situs mengatur unduhan, panduan pengguna, dan sumber bantuan bagi pengunjung desktop dan mobile.",
     "technologies": [
-      "Figma"
+      "Figma",
+      "React JS"
     ],
     "layouts": [
       {
@@ -547,7 +552,10 @@
     ],
     "layoutDescription": "Situs responsif menampilkan profil perusahaan, karier, artikel, pusat bantuan, dan informasi kontak pada desktop dan mobile.",
     "technologies": [
-      "Figma"
+      "Figma",
+      "React JS",
+      "Chakra UI",
+      "Firebase"
     ],
     "layouts": [
       {
@@ -609,6 +617,81 @@
         "src": "/images/projects/fishku/menu-mobile.webp",
         "alt": "Menu Fishku mobile",
         "description": "Menu mobile menyediakan akses ke bagian perusahaan dan pilihan bahasa."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "si-domani",
+    "title": "SI DOMANI — Sistem Pakar Diagnosis Malnutrisi Anak Balita",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Web"
+    ],
+    "role": "Desainer UI/UX dan Pengembang Front End",
+    "description": "SI DOMANI adalah sistem pakar berbasis web untuk mendukung skrining awal malnutrisi pada anak di bawah 60 bulan. Sistem menggunakan Forward Chaining untuk menganalisis jawaban formulir dengan rujukan desain Standar Antropometri Anak dalam Permenkes Nomor 2 Tahun 2020.",
+    "features": [
+      "Formulir skrining gizi anak terpandu",
+      "Analisis jawaban menggunakan Forward Chaining",
+      "Hasil skrining dan ringkasan jawaban"
+    ],
+    "layoutDescription": "Antarmuka responsif memandu keluarga dan tenaga kesehatan melalui formulir skrining, hasil, serta petunjuk penggunaan.",
+    "technologies": [
+      "Figma",
+      "HTML",
+      "CSS",
+      "Vanilla JavaScript"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/si-domani/home.webp",
+        "alt": "Beranda SI DOMANI",
+        "description": "Beranda memperkenalkan SI DOMANI dan menyediakan akses ke formulir skrining."
+      },
+      {
+        "src": "/images/projects/si-domani/screening-start.webp",
+        "alt": "Pengantar skrining",
+        "description": "Halaman awal menjelaskan cara memulai pertanyaan skrining."
+      },
+      {
+        "src": "/images/projects/si-domani/screening-form.webp",
+        "alt": "Formulir skrining",
+        "description": "Formulir mengumpulkan jawaban melalui serangkaian pertanyaan tentang anak."
+      },
+      {
+        "src": "/images/projects/si-domani/screening-result.webp",
+        "alt": "Hasil skrining",
+        "description": "Halaman hasil menampilkan analisis dan jawaban yang digunakan dalam skrining."
+      },
+      {
+        "src": "/images/projects/si-domani/tutorial.webp",
+        "alt": "Tutorial penggunaan",
+        "description": "Tutorial menjelaskan cara mengisi formulir dan melihat hasil."
+      },
+      {
+        "src": "/images/projects/si-domani/about.webp",
+        "alt": "Tentang SI DOMANI",
+        "description": "Halaman tentang menjelaskan SI DOMANI dan latar belakang pengembangannya."
+      },
+      {
+        "src": "/images/projects/si-domani/home-mobile.webp",
+        "alt": "Beranda mobile",
+        "description": "Beranda mobile menyediakan akses ke formulir skrining."
+      },
+      {
+        "src": "/images/projects/si-domani/menu-mobile.webp",
+        "alt": "Navigasi mobile",
+        "description": "Menu mobile memuat bagian beranda, periksa, tutorial, dan tentang."
+      },
+      {
+        "src": "/images/projects/si-domani/form-mobile.webp",
+        "alt": "Formulir skrining mobile",
+        "description": "Formulir mobile menampilkan pertanyaan skrining dan pilihan jawaban."
+      },
+      {
+        "src": "/images/projects/si-domani/result-mobile.webp",
+        "alt": "Hasil skrining mobile",
+        "description": "Hasil mobile menyajikan analisis dalam tampilan vertikal."
       }
     ],
     "verified": false

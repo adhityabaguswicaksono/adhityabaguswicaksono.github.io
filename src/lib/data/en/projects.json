@@ -106,7 +106,8 @@
     "layoutDescription": "The mobile screens cover account access, QR identification, parking verification, payment confirmation, history, and account settings.",
     "technologies": [
       "Figma",
-      "Android Studio"
+      "Android Studio",
+      "Firebase"
     ],
     "layouts": [
       {
@@ -190,7 +191,8 @@
     "layoutDescription": "The mobile screens cover administrator access, entry and exit identification, ticket verification, balance top-ups, and transaction confirmations.",
     "technologies": [
       "Figma",
-      "Android Studio"
+      "Android Studio",
+      "Firebase"
     ],
     "layouts": [
       {
@@ -367,6 +369,7 @@
     ],
     "layoutDescription": "The responsive website places the QR input and result side by side on desktop and stacks them on mobile.",
     "technologies": [
+      "Figma",
       "HTML",
       "CSS",
       "Vanilla JavaScript"
@@ -437,7 +440,8 @@
     ],
     "layoutDescription": "The responsive website presents the merchant catalog, benefit details, and error states on desktop and mobile.",
     "technologies": [
-      "Figma"
+      "Figma",
+      "React JS"
     ],
     "layouts": [
       {
@@ -489,7 +493,8 @@
     ],
     "layoutDescription": "The website organizes downloads, user guides, and help resources for desktop and mobile visitors.",
     "technologies": [
-      "Figma"
+      "Figma",
+      "React JS"
     ],
     "layouts": [
       {
@@ -547,7 +552,10 @@
     ],
     "layoutDescription": "The responsive website presents the company profile, careers, articles, help center, and contact information on desktop and mobile.",
     "technologies": [
-      "Figma"
+      "Figma",
+      "React JS",
+      "Chakra UI",
+      "Firebase"
     ],
     "layouts": [
       {
@@ -609,6 +617,81 @@
         "src": "/images/projects/fishku/menu-mobile.webp",
         "alt": "Fishku menu mobile",
         "description": "The mobile menu provides access to company sections and language selection."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "si-domani",
+    "title": "SI DOMANI — Sistem Pakar Diagnosis Malnutrisi Anak Balita",
+    "categories": [
+      "UI Design",
+      "Web Development"
+    ],
+    "role": "UI/UX Designer and Front End Developer",
+    "description": "SI DOMANI is a web based expert system designed to support initial malnutrition screening for children under 60 months. It uses Forward Chaining to analyze answers entered through a form, with the 2020 Indonesian child anthropometry standard as the stated design reference.",
+    "features": [
+      "Guided child nutrition screening form",
+      "Forward Chaining analysis of submitted answers",
+      "Screening result and answer summary"
+    ],
+    "layoutDescription": "The responsive interface guides families and health workers through the screening form, results, and usage instructions.",
+    "technologies": [
+      "Figma",
+      "HTML",
+      "CSS",
+      "Vanilla JavaScript"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/si-domani/home.webp",
+        "alt": "SI DOMANI home",
+        "description": "The home page introduces SI DOMANI and links to the screening form."
+      },
+      {
+        "src": "/images/projects/si-domani/screening-start.webp",
+        "alt": "Screening introduction",
+        "description": "The introduction explains how to start the screening questions."
+      },
+      {
+        "src": "/images/projects/si-domani/screening-form.webp",
+        "alt": "Screening form",
+        "description": "The form collects answers through a series of questions about the child."
+      },
+      {
+        "src": "/images/projects/si-domani/screening-result.webp",
+        "alt": "Screening result",
+        "description": "The result page presents the analysis and the answers used in the screening."
+      },
+      {
+        "src": "/images/projects/si-domani/tutorial.webp",
+        "alt": "Usage tutorial",
+        "description": "The tutorial explains how to complete the form and review the result."
+      },
+      {
+        "src": "/images/projects/si-domani/about.webp",
+        "alt": "About SI DOMANI",
+        "description": "The about page describes SI DOMANI and its development background."
+      },
+      {
+        "src": "/images/projects/si-domani/home-mobile.webp",
+        "alt": "Mobile home",
+        "description": "The mobile home page provides access to the screening form."
+      },
+      {
+        "src": "/images/projects/si-domani/menu-mobile.webp",
+        "alt": "Mobile navigation",
+        "description": "The mobile menu lists the home, screening, tutorial, and about sections."
+      },
+      {
+        "src": "/images/projects/si-domani/form-mobile.webp",
+        "alt": "Mobile screening form",
+        "description": "The mobile form displays a screening question and selectable answers."
+      },
+      {
+        "src": "/images/projects/si-domani/result-mobile.webp",
+        "alt": "Mobile screening result",
+        "description": "The mobile result presents the analysis in a vertically arranged view."
       }
     ],
     "verified": false
