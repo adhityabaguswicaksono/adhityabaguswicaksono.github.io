@@ -15,7 +15,7 @@ Tanda `!` sebelum titik dua menandai perubahan breaking. Scope seperti `feat(ui)
 ## Cara kerja
 
 1. Buat PR menuju `main` dan jalankan pemeriksaan seperti biasa.
-2. Setelah PR di-merge, workflow **Release version after merge** berjalan di GitHub Actions. PR yang ditutup tanpa merge tidak memicu rilis.
+2. Setelah PR di-merge, workflow **Release version after merge** berjalan pada push ke `main`. Workflow memeriksa asosiasi SHA dengan PR yang sudah di-merge. Push langsung dan PR yang ditutup tanpa merge tidak menghasilkan rilis.
 3. Workflow memperbarui `package.json` dan `package-lock.json`, lalu mendorong commit versi dan tag bersama-sama.
 4. Workflow membuat GitHub Release dengan catatan perubahan otomatis.
 
@@ -26,5 +26,5 @@ Kenaikan major mereset minor dan patch ke nol. Kenaikan minor mereset patch ke n
 - Izinkan GitHub Actions menulis isi repository melalui **Settings → Actions → General → Workflow permissions**. Workflow meminta `contents: write`.
 - Aturan branch protection atau ruleset harus mengizinkan bot melakukan push commit versi ke `main` dan membuat tag. Jika aturan melarangnya, sesuaikan aturan yang disetujui pemilik repo sebelum memakai alur ini.
 - Periksa tab Actions jika rilis gagal. Setelah izin atau konflik tag diselesaikan, jalankan ulang job yang gagal.
-- Workflow memakai `pull_request_target` dan hanya checkout kode dari `main` yang sudah dipercaya. Jangan mengubahnya untuk menjalankan kode dari branch PR.
+- Workflow memakai `push` ke `main` dan hanya checkout kode yang sudah masuk `main`. Izin `pull-requests: read` dipakai untuk memeriksa asosiasi commit dengan PR.
 - Push menggunakan `GITHUB_TOKEN` umumnya tidak memicu workflow lain. Deploy Pages tetap berjalan dari push merge ke `main`; commit versi hanya mengubah metadata paket.
