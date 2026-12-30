@@ -764,5 +764,66 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "gocas",
+    "title": "GoCas",
+    "categories": [
+      "Desain UI"
+    ],
+    "role": "Desainer UI/UX",
+    "description": "GoCas adalah layanan penyewaan powerbank di lokasi mitra. Desain situs membantu pengguna menemukan titik penyewaan melalui peta serta mengenal layanan dan perusahaan.",
+    "features": [
+      "Informasi layanan penyewaan powerbank",
+      "Peta lokasi penyewaan powerbank",
+      "Informasi perusahaan, pengguna, dan mitra"
+    ],
+    "layoutDescription": "Desain desktop mencakup pengenalan layanan, lokasi penyewaan, informasi perusahaan, dan bantuan.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/gocas/home.webp",
+        "alt": "Beranda GoCas",
+        "description": "Beranda memperkenalkan GoCas dan layanan penyewaan powerbank."
+      },
+      {
+        "src": "/images/projects/gocas/locations.webp",
+        "alt": "Peta lokasi penyewaan",
+        "description": "Halaman lokasi menampilkan titik penyewaan pada peta dan daftar lokasi."
+      },
+      {
+        "src": "/images/projects/gocas/location-detail.webp",
+        "alt": "Detail lokasi penyewaan",
+        "description": "Tampilan detail lokasi menyajikan informasi titik penyewaan yang dipilih."
+      },
+      {
+        "src": "/images/projects/gocas/about.webp",
+        "alt": "Tentang GoCas",
+        "description": "Halaman tentang kami memperkenalkan perusahaan dan layanannya."
+      },
+      {
+        "src": "/images/projects/gocas/users.webp",
+        "alt": "Informasi pengguna",
+        "description": "Halaman pengguna menjelaskan pengalaman penyewaan GoCas bagi pelanggan."
+      },
+      {
+        "src": "/images/projects/gocas/partners.webp",
+        "alt": "Informasi mitra",
+        "description": "Halaman partner memperkenalkan penawaran kerja sama dan mitra yang tersedia."
+      },
+      {
+        "src": "/images/projects/gocas/faq.webp",
+        "alt": "FAQ GoCas",
+        "description": "Halaman FAQ menyusun pertanyaan yang sering diajukan tentang GoCas."
+      },
+      {
+        "src": "/images/projects/gocas/contact.webp",
+        "alt": "Kontak GoCas",
+        "description": "Halaman kontak menyediakan formulir untuk menghubungi GoCas."
+      }
+    ],
+    "verified": false
   }
 ]

@@ -764,5 +764,66 @@
       }
     ],
     "verified": false
+  },
+  {
+    "id": "gocas",
+    "title": "GoCas",
+    "categories": [
+      "UI Design"
+    ],
+    "role": "UI/UX Designer",
+    "description": "GoCas is a power bank rental service available at partner locations. The website design helps people find rental points on a map and learn about the service and company.",
+    "features": [
+      "Power bank rental service information",
+      "Map of power bank rental locations",
+      "Company, customer, and partner information"
+    ],
+    "layoutDescription": "The desktop designs cover service discovery, rental locations, company information, and support.",
+    "technologies": [
+      "Figma"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/gocas/home.webp",
+        "alt": "GoCas home",
+        "description": "The home page introduces GoCas and its power bank rental service."
+      },
+      {
+        "src": "/images/projects/gocas/locations.webp",
+        "alt": "Rental location map",
+        "description": "The location page shows rental points on a map and lists available locations."
+      },
+      {
+        "src": "/images/projects/gocas/location-detail.webp",
+        "alt": "Rental location details",
+        "description": "The location detail view presents information about the selected rental point."
+      },
+      {
+        "src": "/images/projects/gocas/about.webp",
+        "alt": "About GoCas",
+        "description": "The about page introduces the company and its services."
+      },
+      {
+        "src": "/images/projects/gocas/users.webp",
+        "alt": "Customer information",
+        "description": "The user page explains the GoCas rental experience for customers."
+      },
+      {
+        "src": "/images/projects/gocas/partners.webp",
+        "alt": "Partner information",
+        "description": "The partner page introduces the partnership offering and existing partners."
+      },
+      {
+        "src": "/images/projects/gocas/faq.webp",
+        "alt": "GoCas FAQ",
+        "description": "The FAQ page organizes common questions about GoCas."
+      },
+      {
+        "src": "/images/projects/gocas/contact.webp",
+        "alt": "GoCas contact",
+        "description": "The contact page provides a form for contacting GoCas."
+      }
+    ],
+    "verified": false
   }
 ]
