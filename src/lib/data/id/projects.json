@@ -88,5 +88,156 @@
     ],
     "layoutDescription": "Antarmuka dan prototipe interaktif di Figma mengatur alur administrasi bagi pegawai di bidang produksi sawit. Tampilan ini memperlihatkan pendataan produksi, pengajuan dana, laporan keuangan, dan stok gudang.",
     "verified": false
+  },
+  {
+    "id": "lanpu",
+    "title": "LANPU — Lapangan Parkir UMN",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Mobile"
+    ],
+    "role": "Desainer UI/UX dan Pengembang Front End Mobile",
+    "description": "LANPU (Lapangan Parkir UMN) adalah aplikasi parkir mobile bagi sivitas akademika Universitas Multimedia Nusantara. Proyek ini menjawab kesulitan sistem parkir yang bergantung pada kartu e-money melalui identitas pengguna berbasis QR, riwayat parkir, dan informasi saldo. Tujuannya mendukung tiket tanpa kertas dan pembayaran elektronik serta mengurangi waktu tunggu saat pembayaran.",
+    "features": [
+      "Identitas kode QR untuk masuk dan keluar parkir",
+      "Riwayat parkir",
+      "Informasi saldo pembayaran parkir"
+    ],
+    "layoutDescription": "Tampilan mobile mencakup akses akun, identitas QR, verifikasi parkir, konfirmasi pembayaran, riwayat, dan pengaturan akun.",
+    "technologies": [
+      "Figma",
+      "Android Studio"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/lanpu/splash-screen.webp",
+        "alt": "LANPU — Layar pembuka",
+        "description": "Layar pembuka memperkenalkan aplikasi parkir LANPU melalui logo."
+      },
+      {
+        "src": "/images/projects/lanpu/login-and-sign-up-screen.webp",
+        "alt": "LANPU — Akses akun",
+        "description": "Halaman awal menyediakan pilihan untuk masuk atau membuat akun."
+      },
+      {
+        "src": "/images/projects/lanpu/login-screen.webp",
+        "alt": "LANPU — Formulir masuk",
+        "description": "Formulir masuk menyediakan kolom email dan kata sandi untuk mengakses akun."
+      },
+      {
+        "src": "/images/projects/lanpu/sign-up-screen.webp",
+        "alt": "LANPU — Formulir pendaftaran",
+        "description": "Formulir pendaftaran memuat nama, email, nomor telepon, dan kata sandi."
+      },
+      {
+        "src": "/images/projects/lanpu/home-screen-not-entry.webp",
+        "alt": "LANPU — Halaman sebelum masuk parkir",
+        "description": "Halaman utama menampilkan saldo parkir dan kode QR sebagai identitas saat masuk."
+      },
+      {
+        "src": "/images/projects/lanpu/home-screen-entry.webp",
+        "alt": "LANPU — Halaman parkir aktif",
+        "description": "Halaman parkir aktif menampilkan identitas QR, saldo, dan informasi waktu parkir."
+      },
+      {
+        "src": "/images/projects/lanpu/verification-parking-ticket.webp",
+        "alt": "LANPU — Verifikasi parkir",
+        "description": "Halaman verifikasi menampilkan detail tiket, durasi, dan tarif parkir sebelum pembayaran."
+      },
+      {
+        "src": "/images/projects/lanpu/processing-payment-method-completed.webp",
+        "alt": "LANPU — Konfirmasi pembayaran",
+        "description": "Layar konfirmasi menunjukkan proses pembayaran telah selesai."
+      },
+      {
+        "src": "/images/projects/lanpu/result-parking-ticket-out.webp",
+        "alt": "LANPU — Hasil tiket keluar",
+        "description": "Hasil tiket keluar merangkum informasi tiket, durasi, dan tarif parkir."
+      },
+      {
+        "src": "/images/projects/lanpu/history-screen.webp",
+        "alt": "LANPU — Riwayat parkir",
+        "description": "Halaman riwayat menampilkan catatan parkir dan filter tanggal."
+      },
+      {
+        "src": "/images/projects/lanpu/account-screen.webp",
+        "alt": "LANPU — Pengaturan akun",
+        "description": "Halaman akun menyediakan pengaturan kata sandi, notifikasi, dan pilihan keluar."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "lanpu-admin",
+    "title": "LANPU Admin — Admin Lapangan Parkir UMN",
+    "categories": [
+      "Desain UI",
+      "Pengembangan Mobile"
+    ],
+    "role": "Desainer UI/UX dan Pengembang Front End Mobile",
+    "description": "LANPU Admin (Admin Lapangan Parkir UMN) adalah aplikasi administrator mobile yang mendukung transaksi parkir LANPU. Aplikasi ini membantu petugas mengidentifikasi pengguna melalui kode QR saat masuk dan keluar, menghitung lama parkir, serta mengisi saldo pengguna. Aplikasi mendukung layanan parkir bagi sivitas akademika Universitas Multimedia Nusantara.",
+    "features": [
+      "Pemindaian kode QR untuk identifikasi masuk dan keluar parkir",
+      "Verifikasi durasi dan tarif parkir",
+      "Pengisian ulang saldo pengguna LANPU"
+    ],
+    "layoutDescription": "Tampilan mobile mencakup akses admin, identifikasi masuk dan keluar, verifikasi tiket, pengisian saldo, serta konfirmasi transaksi.",
+    "technologies": [
+      "Figma",
+      "Android Studio"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/lanpu-admin/splash-screen.webp",
+        "alt": "LANPU Admin — Layar pembuka",
+        "description": "Layar pembuka memperkenalkan aplikasi LANPU Admin."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/login-screen.webp",
+        "alt": "LANPU Admin — Formulir masuk",
+        "description": "Formulir masuk menyediakan kolom email dan kata sandi untuk akses administrator."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/menu-screen.webp",
+        "alt": "LANPU Admin — Menu utama",
+        "description": "Menu utama menyediakan akses Gate In, Gate Out, Top Up, dan keluar."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/gate-in-screen.webp",
+        "alt": "LANPU Admin — Pemindai masuk",
+        "description": "Halaman masuk meminta admin memindai kode QR dari aplikasi LANPU."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/gate-out-screen.webp",
+        "alt": "LANPU Admin — Pemindai keluar",
+        "description": "Halaman keluar meminta admin memindai kode QR pengguna LANPU."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/verification-parking-ticket.webp",
+        "alt": "LANPU Admin — Verifikasi tiket",
+        "description": "Halaman verifikasi merangkum durasi parkir, tarif, dan saldo akun."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/gate-in-screen-1.webp",
+        "alt": "LANPU Admin — Pengisian saldo",
+        "description": "Formulir pengisian saldo menyediakan kolom ID pengguna dan nominal."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/processing-parking-ticket-completed.webp",
+        "alt": "LANPU Admin — Tiket diproses",
+        "description": "Layar konfirmasi menunjukkan pemrosesan tiket parkir telah selesai."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/processing-payment-method-completed.webp",
+        "alt": "LANPU Admin — Pembayaran diproses",
+        "description": "Layar konfirmasi menunjukkan pemrosesan pembayaran telah selesai."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/greeting-in-to-customer.webp",
+        "alt": "LANPU Admin — Sapaan masuk",
+        "description": "Layar sapaan masuk menyambut pengguna parkir setelah identifikasi."
+      }
+    ],
+    "verified": false
   }
 ]

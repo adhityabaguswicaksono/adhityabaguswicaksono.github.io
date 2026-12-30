@@ -88,5 +88,156 @@
     ],
     "layoutDescription": "The Figma interface and interactive prototype organize administrative workflows for employees in palm oil production. The layouts show production records, funding requests, financial reports, and warehouse inventory.",
     "verified": false
+  },
+  {
+    "id": "lanpu",
+    "title": "LANPU — Lapangan Parkir UMN",
+    "categories": [
+      "UI Design",
+      "Mobile Development"
+    ],
+    "role": "UI/UX Designer and Mobile Front End Developer",
+    "description": "LANPU (Lapangan Parkir UMN) is a mobile parking application for the Universitas Multimedia Nusantara academic community. It addresses the difficulty of a parking system dependent on e-money cards by providing QR-based user identification, parking history, and balance information. The project aims to support paperless parking tickets and electronic payments while reducing waiting time at checkout.",
+    "features": [
+      "QR code identification for parking entry and exit",
+      "Parking history",
+      "Parking payment balance information"
+    ],
+    "layoutDescription": "The mobile screens cover account access, QR identification, parking verification, payment confirmation, history, and account settings.",
+    "technologies": [
+      "Figma",
+      "Android Studio"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/lanpu/splash-screen.webp",
+        "alt": "LANPU Splash screen",
+        "description": "The splash screen introduces the LANPU parking app with its logo."
+      },
+      {
+        "src": "/images/projects/lanpu/login-and-sign-up-screen.webp",
+        "alt": "LANPU Account access",
+        "description": "The welcome screen offers options to log in or create an account."
+      },
+      {
+        "src": "/images/projects/lanpu/login-screen.webp",
+        "alt": "LANPU Login form",
+        "description": "The login form provides email and password fields for account access."
+      },
+      {
+        "src": "/images/projects/lanpu/sign-up-screen.webp",
+        "alt": "LANPU Registration form",
+        "description": "The registration form collects a name, email, phone number, and password."
+      },
+      {
+        "src": "/images/projects/lanpu/home-screen-not-entry.webp",
+        "alt": "LANPU Home before entry",
+        "description": "The home screen displays the parking balance and a QR code for entry identification."
+      },
+      {
+        "src": "/images/projects/lanpu/home-screen-entry.webp",
+        "alt": "LANPU Home during parking",
+        "description": "The active parking screen shows the QR identity, balance, and parking time information."
+      },
+      {
+        "src": "/images/projects/lanpu/verification-parking-ticket.webp",
+        "alt": "LANPU Parking verification",
+        "description": "The verification screen presents ticket details, parking duration, and price before payment."
+      },
+      {
+        "src": "/images/projects/lanpu/processing-payment-method-completed.webp",
+        "alt": "LANPU Payment processing complete",
+        "description": "A confirmation screen indicates that payment processing has completed."
+      },
+      {
+        "src": "/images/projects/lanpu/result-parking-ticket-out.webp",
+        "alt": "LANPU Exit ticket result",
+        "description": "The exit result summarizes the ticket, parking duration, and price."
+      },
+      {
+        "src": "/images/projects/lanpu/history-screen.webp",
+        "alt": "LANPU Parking history",
+        "description": "The history screen lists parking records and provides a date filter."
+      },
+      {
+        "src": "/images/projects/lanpu/account-screen.webp",
+        "alt": "LANPU Account settings",
+        "description": "The account screen provides access to password settings, notifications, and logout."
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": "lanpu-admin",
+    "title": "LANPU Admin — Admin Lapangan Parkir UMN",
+    "categories": [
+      "UI Design",
+      "Mobile Development"
+    ],
+    "role": "UI/UX Designer and Mobile Front End Developer",
+    "description": "LANPU Admin (Admin Lapangan Parkir UMN) is a mobile administrator application supporting LANPU parking transactions. It helps parking operators identify users through QR codes at entry and exit, calculate parking duration, and top up user balances. The application supports parking services for the Universitas Multimedia Nusantara academic community.",
+    "features": [
+      "QR code scanning for parking entry and exit identification",
+      "Parking duration and fee verification",
+      "LANPU user balance top-ups"
+    ],
+    "layoutDescription": "The mobile screens cover administrator access, entry and exit identification, ticket verification, balance top-ups, and transaction confirmations.",
+    "technologies": [
+      "Figma",
+      "Android Studio"
+    ],
+    "layouts": [
+      {
+        "src": "/images/projects/lanpu-admin/splash-screen.webp",
+        "alt": "LANPU Admin Splash screen",
+        "description": "The splash screen introduces the LANPU Admin application."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/login-screen.webp",
+        "alt": "LANPU Admin Login form",
+        "description": "The login form provides email and password fields for administrator access."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/menu-screen.webp",
+        "alt": "LANPU Admin Main menu",
+        "description": "The main menu provides access to Gate In, Gate Out, Top Up, and logout."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/gate-in-screen.webp",
+        "alt": "LANPU Admin Entry scanner",
+        "description": "The entry screen prompts the administrator to scan the QR code from the LANPU app."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/gate-out-screen.webp",
+        "alt": "LANPU Admin Exit scanner",
+        "description": "The exit screen prompts the administrator to scan the user’s LANPU QR code."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/verification-parking-ticket.webp",
+        "alt": "LANPU Admin Ticket verification",
+        "description": "The verification screen summarizes parking duration, price, and account balance."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/gate-in-screen-1.webp",
+        "alt": "LANPU Admin Balance top-up",
+        "description": "The top-up form provides fields for the user ID and amount to add."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/processing-parking-ticket-completed.webp",
+        "alt": "LANPU Admin Ticket processed",
+        "description": "A confirmation screen indicates that parking ticket processing is complete."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/processing-payment-method-completed.webp",
+        "alt": "LANPU Admin Payment processed",
+        "description": "A confirmation screen indicates that payment processing is complete."
+      },
+      {
+        "src": "/images/projects/lanpu-admin/greeting-in-to-customer.webp",
+        "alt": "LANPU Admin Entry greeting",
+        "description": "The entry greeting welcomes the parking user after identification."
+      }
+    ],
+    "verified": false
   }
 ]
