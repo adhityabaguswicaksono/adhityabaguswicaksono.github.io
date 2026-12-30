@@ -135,10 +135,10 @@ const id: Messages = {
     "errorDescription": "Halaman ini belum bisa dibuka. Silakan kembali ke portofolio dan coba lagi."
   },
   "seo": {
-    "title": "Adhitya Bagus Wicaksono | Pengembang Web Front End & Desainer UI/UX",
+    "title": "Adhitya Bagus Wicaksono | Front End Web Developer & Desainer UI/UX",
     "description": "Jelajahi portofolio Adhitya Bagus Wicaksono yang mencakup pengembangan web responsif, desain UI/UX, riset UX, proyek, keahlian, dan pengalaman kerja.",
     "siteName": "Portofolio Adhitya Bagus Wicaksono",
-    "imageAlt": "Adhitya Bagus Wicaksono, Pengembang Web Front End dan Desainer UI/UX",
+    "imageAlt": "Adhitya Bagus Wicaksono, Front End Web Developer dan Desainer UI/UX",
     "twitterImageAlt": "Portofolio Adhitya Bagus Wicaksono"
   }
 };

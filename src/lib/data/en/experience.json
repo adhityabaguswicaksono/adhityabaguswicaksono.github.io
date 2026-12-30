@@ -2,7 +2,7 @@
   {
     "id": "gvj-full-time",
     "company": "PT. Ganda Visi Jayatama (Concise)",
-    "role": "Junior Front End Developer",
+    "role": "Junior Front End Web Developer",
     "employmentType": "Full-time",
     "startDate": "2026-01",
     "endDate": null,
@@ -21,7 +21,7 @@
   {
     "id": "gvj-part-time",
     "company": "PT. Ganda Visi Jayatama (Concise)",
-    "role": "Junior Front End Developer",
+    "role": "Junior Front End Web Developer",
     "employmentType": "Part-time",
     "startDate": "2024-09",
     "endDate": "2026-01",
@@ -40,7 +40,7 @@
   {
     "id": "fishku-intern",
     "company": "Fishku Indonesia",
-    "role": "Front End Developer",
+    "role": "Front End Web Developer",
     "employmentType": "Internship",
     "startDate": "2023-10",
     "endDate": "2023-12",
@@ -58,7 +58,7 @@
   {
     "id": "sucor-intern",
     "company": "Sucor Sekuritas",
-    "role": "Front-End Website Developer",
+    "role": "Front End Web Developer",
     "employmentType": "Internship",
     "startDate": "2023-03",
     "endDate": "2023-08",
@@ -73,14 +73,14 @@
   {
     "id": "ccsi-intern",
     "company": "PT. China ComService Indonesia",
-    "role": "Documentation Engineer",
+    "role": "Documentation Intern",
     "employmentType": "Internship",
     "startDate": "2019-08",
     "endDate": "2019-12",
     "highlights": [
-      "Collect data and prepare reports on BTS construction and repairs.",
-      "Verify materials, work schedules, and workforce records with technical teams.",
-      "Organize reports to help management assess progress and efficiency."
+      "Manage documentation related to BTS construction and repairs.",
+      "Review documents for completeness and consistency with the relevant teams.",
+      "Organize records so documents are easy to find when needed."
     ],
     "technologies": [],
     "verified": false

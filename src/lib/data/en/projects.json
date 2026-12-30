@@ -96,7 +96,7 @@
       "UI Design",
       "Mobile Development"
     ],
-    "role": "UI/UX Designer and Mobile Front End Developer",
+    "role": "UI/UX Designer and Front End Web Developer (Mobile)",
     "description": "LANPU (Lapangan Parkir UMN) is a mobile parking application for the Universitas Multimedia Nusantara academic community. It addresses the difficulty of a parking system dependent on e-money cards by providing QR-based user identification, parking history, and balance information. The project aims to support paperless parking tickets and electronic payments while reducing waiting time at checkout.",
     "features": [
       "QR code identification for parking entry and exit",
@@ -181,7 +181,7 @@
       "UI Design",
       "Mobile Development"
     ],
-    "role": "UI/UX Designer and Mobile Front End Developer",
+    "role": "UI/UX Designer and Front End Web Developer (Mobile)",
     "description": "LANPU Admin (Admin Lapangan Parkir UMN) is a mobile administrator application supporting LANPU parking transactions. It helps parking operators identify users through QR codes at entry and exit, calculate parking duration, and top up user balances. The application supports parking services for the Universitas Multimedia Nusantara academic community.",
     "features": [
       "QR code scanning for parking entry and exit identification",
@@ -360,7 +360,7 @@
       "UI Design",
       "Web Development"
     ],
-    "role": "UI/UX Designer and Front End Developer",
+    "role": "UI/UX Designer and Front End Web Developer",
     "description": "POQIR (Pembuat Kode QR) is a web application for creating QR codes quickly and easily without intrusive ads. Users can enter text or a URL, customize the background and foreground colors, and download the generated code.",
     "features": [
       "Generate QR codes from text or URLs",
@@ -431,7 +431,7 @@
       "UI Design",
       "Web Development"
     ],
-    "role": "UI/UX Designer and Front End Developer",
+    "role": "UI/UX Designer and Front End Web Developer",
     "description": "Loyalty Sucor Sekuritas is a web catalog of merchants partnering with Sucor Sekuritas. It helps visitors explore partner information and the benefits available to registered Sucor Sekuritas customers under each merchant’s terms.",
     "features": [
       "Partner merchant catalog",
@@ -484,7 +484,7 @@
       "UI Design",
       "Web Development"
     ],
-    "role": "UI/UX Designer and Front End Developer",
+    "role": "UI/UX Designer and Front End Web Developer",
     "description": "SPOT (Sucor Personal Online Trading) is Sucor Sekuritas’s trading application for access to the Indonesian capital market. Its support website helps customers find application downloads, usage guides, and assistance.",
     "features": [
       "Download SPOT for desktop, Android, and iOS",
@@ -542,7 +542,7 @@
       "UI Design",
       "Web Development"
     ],
-    "role": "UI/UX Designer and Front End Developer",
+    "role": "UI/UX Designer and Front End Web Developer",
     "description": "Fishku Indonesia is a fisheries startup developed under the Bangkit program to support the digitization and modernization of the fisheries supply chain. Its corporate website introduces the company and strengthens its brand through career listings, articles, help resources, and contact channels.",
     "features": [
       "Career opportunities and job details",
@@ -628,7 +628,7 @@
       "UI Design",
       "Web Development"
     ],
-    "role": "UI/UX Designer and Front End Developer",
+    "role": "UI/UX Designer and Front End Web Developer",
     "description": "SI DOMANI is a web based expert system designed to support initial malnutrition screening for children under 60 months. It uses Forward Chaining to analyze answers entered through a form, with the 2020 Indonesian child anthropometry standard as the stated design reference.",
     "features": [
       "Guided child nutrition screening form",
@@ -703,7 +703,7 @@
       "UI Design",
       "Web Development"
     ],
-    "role": "UI/UX Designer and Front End Developer",
+    "role": "UI/UX Designer and Front End Web Developer",
     "description": "AClean is a blockchain based web marketplace for AC maintenance services. Customers can connect a MetaMask wallet to access their account, explore services, and transact using cryptocurrency. Providers can list services through a crypto wallet.",
     "features": [
       "Register or sign in with MetaMask",
@@ -999,7 +999,7 @@
       "UI Design",
       "Mobile Development"
     ],
-    "role": "UI/UX Designer and Mobile Front End Developer",
+    "role": "UI/UX Designer and Front End Web Developer (Mobile)",
     "description": "Attendify is a mobile attendance application for employees and company personnel teams. It helps record check-in and check-out times, review monthly attendance summaries, and submit absence requests.",
     "features": [
       "Employee check-in and check-out records",

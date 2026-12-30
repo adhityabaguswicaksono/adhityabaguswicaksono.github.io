@@ -2,7 +2,7 @@
   {
     "id": "gvj-full-time",
     "company": "PT. Ganda Visi Jayatama (Concise)",
-    "role": "Pengembang Front End Junior",
+    "role": "Junior Front End Web Developer",
     "employmentType": "Penuh waktu",
     "startDate": "2026-01",
     "endDate": null,
@@ -21,7 +21,7 @@
   {
     "id": "gvj-part-time",
     "company": "PT. Ganda Visi Jayatama (Concise)",
-    "role": "Pengembang Front End Junior",
+    "role": "Junior Front End Web Developer",
     "employmentType": "Paruh waktu",
     "startDate": "2024-09",
     "endDate": "2026-01",
@@ -40,7 +40,7 @@
   {
     "id": "fishku-intern",
     "company": "Fishku Indonesia",
-    "role": "Pengembang Front End",
+    "role": "Front End Web Developer",
     "employmentType": "Magang",
     "startDate": "2023-10",
     "endDate": "2023-12",
@@ -58,7 +58,7 @@
   {
     "id": "sucor-intern",
     "company": "Sucor Sekuritas",
-    "role": "Pengembang Web Front End",
+    "role": "Front End Web Developer",
     "employmentType": "Magang",
     "startDate": "2023-03",
     "endDate": "2023-08",
@@ -73,14 +73,14 @@
   {
     "id": "ccsi-intern",
     "company": "PT. China ComService Indonesia",
-    "role": "Insinyur Dokumentasi",
+    "role": "Staf Dokumentasi",
     "employmentType": "Magang",
     "startDate": "2019-08",
     "endDate": "2019-12",
     "highlights": [
-      "Mengumpulkan data dan menyusun laporan pembangunan serta perbaikan BTS.",
-      "Memeriksa material, jadwal kerja, dan catatan tenaga kerja bersama tim teknis.",
-      "Menata laporan agar manajemen lebih mudah menilai kemajuan dan efisiensi pekerjaan."
+      "Mengelola dokumen terkait pekerjaan pembangunan dan perbaikan BTS.",
+      "Memeriksa kelengkapan dan kesesuaian dokumen bersama tim terkait.",
+      "Menata arsip agar dokumen mudah ditemukan saat dibutuhkan."
     ],
     "technologies": [],
     "verified": false

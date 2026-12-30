@@ -96,7 +96,7 @@
       "Desain UI",
       "Pengembangan Mobile"
     ],
-    "role": "Desainer UI/UX dan Pengembang Front End Mobile",
+    "role": "Desainer UI/UX dan Front End Web Developer (Mobile)",
     "description": "LANPU (Lapangan Parkir UMN) adalah aplikasi parkir mobile untuk sivitas akademika Universitas Multimedia Nusantara. Dengan kode QR, riwayat parkir, dan informasi saldo, desain ini menawarkan alternatif untuk sistem yang bergantung pada kartu e-money serta mendukung pembayaran tanpa tiket kertas.",
     "features": [
       "Identitas kode QR untuk masuk dan keluar parkir",
@@ -181,7 +181,7 @@
       "Desain UI",
       "Pengembangan Mobile"
     ],
-    "role": "Desainer UI/UX dan Pengembang Front End Mobile",
+    "role": "Desainer UI/UX dan Front End Web Developer (Mobile)",
     "description": "LANPU Admin mendukung petugas parkir dalam memproses transaksi LANPU. Aplikasi ini membantu petugas memindai kode QR saat pengguna masuk dan keluar, memeriksa durasi parkir, serta mengisi saldo pengguna.",
     "features": [
       "Pemindaian kode QR untuk identifikasi masuk dan keluar parkir",
@@ -360,7 +360,7 @@
       "Desain UI",
       "Pengembangan Web"
     ],
-    "role": "Desainer UI/UX dan Pengembang Front End",
+    "role": "Desainer UI/UX dan Front End Web Developer",
     "description": "POQIR (Pembuat Kode QR) membantu pengguna membuat kode QR dengan cepat tanpa terganggu iklan. Pengguna bisa memasukkan teks atau URL, memilih warna dasar dan isi kode, lalu mengunduh hasilnya.",
     "features": [
       "Membuat kode QR dari teks atau URL",
@@ -431,7 +431,7 @@
       "Desain UI",
       "Pengembangan Web"
     ],
-    "role": "Desainer UI/UX dan Pengembang Front End",
+    "role": "Desainer UI/UX dan Front End Web Developer",
     "description": "Loyalty Sucor Sekuritas adalah katalog web yang memperkenalkan merchant mitra Sucor Sekuritas. Nasabah bisa melihat keuntungan yang tersedia serta syarat dan ketentuan dari setiap merchant.",
     "features": [
       "Katalog merchant mitra",
@@ -484,7 +484,7 @@
       "Desain UI",
       "Pengembangan Web"
     ],
-    "role": "Desainer UI/UX dan Pengembang Front End",
+    "role": "Desainer UI/UX dan Front End Web Developer",
     "description": "SPOT (Sucor Personal Online Trading) adalah aplikasi Sucor Sekuritas untuk mengakses pasar modal Indonesia. Situs pendukungnya memudahkan pelanggan menemukan tautan unduhan, panduan penggunaan, dan layanan bantuan.",
     "features": [
       "Mengunduh SPOT untuk desktop, Android, dan iOS",
@@ -542,7 +542,7 @@
       "Desain UI",
       "Pengembangan Web"
     ],
-    "role": "Desainer UI/UX dan Pengembang Front End",
+    "role": "Desainer UI/UX dan Front End Web Developer",
     "description": "Fishku Indonesia adalah startup perikanan di bawah program Bangkit yang berfokus pada digitalisasi dan modernisasi rantai pasok. Situs profilnya memperkenalkan perusahaan melalui informasi karier, artikel, pusat bantuan, dan kanal kontak.",
     "features": [
       "Lowongan dan detail karier",
@@ -628,7 +628,7 @@
       "Desain UI",
       "Pengembangan Web"
     ],
-    "role": "Desainer UI/UX dan Pengembang Front End",
+    "role": "Desainer UI/UX dan Front End Web Developer",
     "description": "SI DOMANI adalah konsep sistem pakar berbasis web untuk membantu skrining awal malnutrisi pada anak di bawah 60 bulan. Sistem menganalisis jawaban formulir dengan metode Forward Chaining, dengan rujukan desain Standar Antropometri Anak dalam Permenkes Nomor 2 Tahun 2020.",
     "features": [
       "Formulir skrining gizi anak terpandu",
@@ -703,7 +703,7 @@
       "Desain UI",
       "Pengembangan Web"
     ],
-    "role": "Desainer UI/UX dan Pengembang Front End",
+    "role": "Desainer UI/UX dan Front End Web Developer",
     "description": "AClean adalah konsep marketplace layanan perawatan AC berbasis web dengan teknologi blockchain. Pelanggan bisa menghubungkan dompet MetaMask untuk mencari layanan dan bertransaksi dengan kripto. Penyedia juga bisa menambahkan layanan melalui dompet kripto.",
     "features": [
       "Daftar atau masuk menggunakan MetaMask",
@@ -999,7 +999,7 @@
       "Desain UI",
       "Pengembangan Mobile"
     ],
-    "role": "Desainer UI/UX dan Pengembang Front End Mobile",
+    "role": "Desainer UI/UX dan Front End Web Developer (Mobile)",
     "description": "Attendify adalah aplikasi absensi mobile untuk karyawan dan tim personalia. Aplikasi ini membantu mencatat jam masuk dan keluar, menampilkan rekap kehadiran bulanan, serta memfasilitasi pengajuan izin.",
     "features": [
       "Pencatatan jam masuk dan keluar karyawan",
